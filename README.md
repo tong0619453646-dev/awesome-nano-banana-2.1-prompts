@@ -3,7 +3,7 @@
 <a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="assets/banner.jpg" alt="Awesome Nano Banana 2.1 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-164_cases-111111)](README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-168_cases-111111)](README.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -11,7 +11,6 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](README_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -20,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 Introduction
 
-**Nano Banana 2.1 prompts: 164 copy-ready examples with their results, from product photos and photo edits to multilingual menus, posters and portraits.**
+**Nano Banana 2.1 prompts: 168 copy-ready examples with their results, from product photos and photo edits to multilingual menus, posters and portraits.**
 
 Each prompt comes with the image it produced. Copy it, or send it to the playground and change the details.
 
@@ -83,7 +82,7 @@ Four structures that recur in the prompts on this page.
 <a id="menu"></a>
 ## 📑 Menu
 
-- [🛍️ Products and e-commerce](#product-ecommerce) (35)
+- [🛍️ Products and e-commerce](#product-ecommerce) (36)
   - [Flat lay with exact object counts and a 10:42 clock](#product-ecommerce-01)
   - [Numbered fingertips, a 3:15 watch and knit wool](#product-ecommerce-02)
   - [Stradivarius violin in a museum display case](#product-ecommerce-03)
@@ -119,7 +118,8 @@ Four structures that recur in the prompts on this page.
   - [European street lookbook in espresso knit polo and leather tote](#product-ecommerce-33)
   - [Quiet-luxury menswear portrait in a taupe suede zip overshirt](#product-ecommerce-34)
   - [Winter street look in suede bomber with coffee](#product-ecommerce-35)
-- [✏️ Photo editing](#image-editing) (24)
+  - [Christmas Box Challenge Continuous Wine-Pour Collage](#product-ecommerce-36)
+- [✏️ Photo editing](#image-editing) (25)
   - [Photo dissolving into an ink sketch artbook page](#image-editing-01)
   - [Glass music player on a rainy bus window](#image-editing-02)
   - [Character hurling a mech, Dutch angle](#image-editing-03)
@@ -144,6 +144,7 @@ Four structures that recur in the prompts on this page.
   - [Gouache illustration wallpaper](#image-editing-22)
   - [Minimal gradient wallpaper](#image-editing-23)
   - [Reverse-angle camera view keeping pose and scene consistent](#image-editing-24)
+  - [3x3 Trench Coat Fashion Editorial Storyboard](#image-editing-25)
 - [🔤 Text, menus and posters](#posters-typography) (20)
   - [Chalkboard menu outside a Viennese café](#posters-typography-01)
   - [Maple syrup that spells SUNDAY](#posters-typography-02)
@@ -165,7 +166,7 @@ Four structures that recur in the prompts on this page.
   - [Two-section editorial poster template from photo to artwork](#posters-typography-18)
   - [2D comic page with a 3D clay satire diorama](#posters-typography-19)
   - [Instant-film photo where the shadow acts out a secret wish](#posters-typography-21)
-- [📷 Portraits and photography](#portrait-photography) (37)
+- [📷 Portraits and photography](#portrait-photography) (39)
   - [Jess, an unretouched UGC creator portrait](#portrait-photography-01)
   - [Ana, a mother for a drama commercial](#portrait-photography-02)
   - [Flash street portrait with a bowl of noodles](#portrait-photography-03)
@@ -203,6 +204,8 @@ Four structures that recur in the prompts on this page.
   - [Minimalist profile campaign with sunglasses and motion-blurred hair](#portrait-photography-35)
   - [Mirror selfie with lilac eye patches and an iced coffee](#portrait-photography-36)
   - [Low-angle reference portrait in a red hood and amber sunglasses](#portrait-photography-37)
+  - [Structured JSON K-Pop Idol Beauty Close-Up](#portrait-photography-38)
+  - [Over-the-Shoulder Wire-Frame Glasses Studio Portrait](#portrait-photography-39)
 - [🎨 Illustration and art](#illustration-art) (28)
   - [Headless turnaround sheet with one face close-up](#illustration-art-01)
   - [Fluffy Mothman by a moonlit lake](#illustration-art-02)
@@ -259,7 +262,7 @@ Four structures that recur in the prompts on this page.
 <a id="product-ecommerce"></a>
 ## 🛍️ Products and e-commerce
 
-> Packshots, scene swaps, colorways, try-ons and seasonal sets that keep the product itself unchanged. · 35 cases
+> Packshots, scene swaps, colorways, try-ons and seasonal sets that keep the product itself unchanged. · 36 cases
 
 <a id="product-ecommerce-01"></a>
 ### 1. Flat lay with exact object counts and a 10:42 clock
@@ -872,13 +875,37 @@ by [@pictsbyai](https://x.com/pictsbyai) · 2:3 · **[▶ Run on APIKO](https://
 A realistic, straight-on, eye-level medium-full street fashion editorial portrait captures a young man from the thighs up, centrally positioned and caught mid-stride with his weight shifted forward onto his left leg, his body angled fifteen degrees to the right with level, relaxed shoulders. He features medium-length wavy light brown hair styled in a center part with curtain bangs extending to his cheekbones and nape, showcasing natural textured layers with slight flyaways held back by rectangular sunglasses resting on top of his head. His expression is calm, focused, and aloof in a posed candid manner, with relaxed neutral eyebrows, lowered eyelids gazing down at his coffee cup, and a closed, neutral mouth with relaxed lips. He is dressed in a sophisticated layered winter ensemble consisting of a jet-black turtleneck underneath a dark espresso brown leather collared shirt, topped with a cropped brown suede bomber jacket and paired with wide-leg black trousers. Both of his hands are clad in cool slate-gray leather gloves and raised to chest level with natural, functional tension; his right hand wraps firmly around the middle of a black disposable coffee cup featuring a subtle, partial bold modern sans-serif white logo while his right arm pins a new, folded white newspaper displaying regular editorial serif black text and a small visible image tightly against his ribs, and his left hand hovers with fingers curled lightly near the coffee lid as if about to adjust or open it. He walks along an outdoor European city street in winter, stepping across a dark charcoal-gray stone sidewalk and asphalt street covered in irregular patches of melting white snow, slush, and tire and foot tracks. In the bottom left midground, the rear bumper of a used black sedan is partially visible, showing dark paint, a red taillight, and a partial white license plate ending in the numbers 88. Directly behind him, a clean, well-maintained classic European building facade balances the symmetric composition, featuring a matte, rough-grained off-white stucco plaster wall with cool gray undertones, uniform color variation, carved horizontal and arched faux stone block grooves, decorative keystones above the arches, and a small metal basement grate on the lower left. Within the facade, the center and left background showcase medium-sized arched stone window frames fitted with pulled-down light gray horizontal slatted metal roller shutters, while the right background is dominated by a well-maintained vintage arched double entrance door crafted from warm medium-brown stained wood with four vertical rectangular glass panels in the upper section and an arched transom window above. The chilly, curated urban morning atmosphere is illuminated by moderate, soft, diffused natural overcast daylight from a single overhead sky source, supplemented by natural ambient bounce fill reflecting off the white building and snow. This cool-toned lighting creates a flat, low-contrast ratio with short, soft-edged gray shadows tucked under his chin, beneath the jacket folds, and slightly under the architectural ledges, alongside subtle highlights catching on his cheekbones, nose bridge, leather gloves, and snow patches. The color profile relies on a desaturated, medium-contrast palette of neutral earth tones and monochromatic darks, blending the off-white stucco, jet black, dark espresso brown, warm wood brown, and cool slate gray. Captured as tack-sharp digital photography using a 35mm or 50mm lens at f/4.0, 1/250s, and ISO 200 with a natural overcast white balance and deep depth of field that keeps both the subject and the architectural background in clear focus without any grain, the clean visual style channel influences of European menswear street style, old money aesthetics, and contemporary social media fashion, finished with post-processing that applies slight background desaturation, rich contrast in the blacks and browns, and a cool winter tone curve, all framed in a 2:3 aspect ratio.
 ```
 
+<a id="product-ecommerce-36"></a>
+### 36. Christmas Box Challenge Continuous Wine-Pour Collage
+
+by [@Adam38363368936](https://x.com/Adam38363368936) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-36#product-ecommerce-36)** · [Original post](https://x.com/Adam38363368936/status/2003025725675204789)
+
+A 2x2 festive cardboard-box photo grid featuring red wine pouring seamlessly from the top-right panel into the glass below.
+
+<a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-36#product-ecommerce-36"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/product-ecommerce-36.webp" width="320" alt="Christmas Box Challenge Continuous Wine-Pour Collage – Nano Banana 2.1"></a>
+
+**Prompt:**
+
+```text
+Use the face without any  change.A high-quality 2x2 creative photo collage of a young woman with long wavy black hair , posing inside cardboard boxes for a Christmas-themed challenge. She wears a cream, red, and green Fair Isle knit sweater.
+Layout & Interaction (Crucial):The right side features a continuous action across two panels. Red wine is poured from the top-right panel and flows vertically down into the bottom-right panel.
+Panel Details:
+
+Top Left: She blows artificial snow from her palms towards the camera.
+Bottom Left: She holds glowing fairy lights and a red bauble, smiling warmly.
+Top Right: She leans on the box edge, holding a wine bottle, pouring red wine downwards so the liquid stream exits the bottom of this frame.
+Bottom Right: She is positioned below, holding a wine glass that catches the stream of wine pouring down from the panel above. She is looking up, watching the wine flow into her glass.
+
+Style: Creative box challenge photography, seamless cross-panel interaction, festive mood, soft studio lighting, ultra-realistic textures.
+```
+
 <a id="image-editing"></a>
 ## ✏️ Photo editing
 
-> Retouching, restoration, style changes and wallpapers made from a photo you upload. · 24 cases
+> Retouching, restoration, style changes and wallpapers made from a photo you upload. · 25 cases
 
 <a id="image-editing-01"></a>
-### 36. Photo dissolving into an ink sketch artbook page
+### 37. Photo dissolving into an ink sketch artbook page
 
 by [@Just_sharon7](https://x.com/Just_sharon7) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-01#image-editing-01)** · [Original post](https://x.com/Just_sharon7/status/2107574724041769179)
 
@@ -911,7 +938,7 @@ Maintain realistic anatomy, natural body proportions, recognizable faces, believ
 ```
 
 <a id="image-editing-02"></a>
-### 37. Glass music player on a rainy bus window
+### 38. Glass music player on a rainy bus window
 
 by [@kaanakz](https://x.com/kaanakz) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-02#image-editing-02)** · [Original post](https://x.com/kaanakz/status/2107540710912033099)
 
@@ -987,7 +1014,7 @@ by [@kaanakz](https://x.com/kaanakz) · 1:1 · **[▶ Run on APIKO](https://apik
 ```
 
 <a id="image-editing-03"></a>
-### 38. Character hurling a mech, Dutch angle
+### 39. Character hurling a mech, Dutch angle
 
 by [@Nokosu_kansoku](https://x.com/Nokosu_kansoku) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-03#image-editing-03)** · [Original post](https://x.com/Nokosu_kansoku/status/2107668460012802467)
 
@@ -1002,7 +1029,7 @@ image1がimage2を持ち上げてダイナミックにぶん投げている画�
 ```
 
 <a id="image-editing-04"></a>
-### 39. Secret shadow on an instant photo
+### 40. Secret shadow on an instant photo
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-04#image-editing-04)** · [Original post](https://x.com/AIWithRaza/status/2107548617687130522)
 
@@ -1033,7 +1060,7 @@ Negative: No extra subjects or props, no colored or detailed shadows, no glow or
 ```
 
 <a id="image-editing-05"></a>
-### 40. Banknote edit: banana phone and new wording
+### 41. Banknote edit: banana phone and new wording
 
 by [@ibexdream](https://x.com/ibexdream) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-05#image-editing-05)** · [Original post](https://x.com/ibexdream/status/2107520955153076621)
 
@@ -1048,7 +1075,7 @@ Edit this image while preserving the antique engraved banknote style, the philos
 ```
 
 <a id="image-editing-06"></a>
-### 41. Engraved banknote repainted as an oil painting
+### 42. Engraved banknote repainted as an oil painting
 
 by [@ibexdream](https://x.com/ibexdream) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-06#image-editing-06)** · [Original post](https://x.com/ibexdream/status/2107520960370790593)
 
@@ -1063,7 +1090,7 @@ Transform this image into an ultra-realistic oil painting while preserving the p
 ```
 
 <a id="image-editing-07"></a>
-### 42. Any photo rebuilt from newspaper scraps
+### 43. Any photo rebuilt from newspaper scraps
 
 by [@aimikoda](https://x.com/aimikoda) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-07#image-editing-07)** · [Original post](https://x.com/aimikoda/status/2108682052665290854)
 
@@ -1078,7 +1105,7 @@ recreate this image as a collage made from newspaper parts.
 ```
 
 <a id="image-editing-08"></a>
-### 43. Natural skin retouch
+### 44. Natural skin retouch
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-08#image-editing-08)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#natural-skin-retouch)
 
@@ -1095,7 +1122,7 @@ Retouch the skin on the face: reduce temporary redness and small blemishes while
 ```
 
 <a id="image-editing-09"></a>
-### 44. Casual photo to business headshot
+### 45. Casual photo to business headshot
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-09#image-editing-09)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#casual-photo-to-business-headshot)
 
@@ -1112,7 +1139,7 @@ Turn this into a professional business headshot. Keep the person's face, feature
 ```
 
 <a id="image-editing-10"></a>
-### 45. ID photo on a white background
+### 46. ID photo on a white background
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-10#image-editing-10)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#id-photo-with-white-background)
 
@@ -1129,7 +1156,7 @@ Turn this into a passport-style ID photo: a front-facing head-and-shoulders crop
 ```
 
 <a id="image-editing-11"></a>
-### 46. Restore a faded old photo
+### 47. Restore a faded old photo
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-11#image-editing-11)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#restore-a-faded-old-photo)
 
@@ -1146,7 +1173,7 @@ Restore this old photograph: remove the yellow age cast, dust spots, scratches a
 ```
 
 <a id="image-editing-12"></a>
-### 47. Colorize a black-and-white photo
+### 48. Colorize a black-and-white photo
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-12#image-editing-12)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#colorize-a-black-and-white-photo)
 
@@ -1163,7 +1190,7 @@ Colorize this black-and-white photo with natural, period-accurate colors: realis
 ```
 
 <a id="image-editing-13"></a>
-### 48. Fix blur and noise
+### 49. Fix blur and noise
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-13#image-editing-13)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#fix-blur-and-noise)
 
@@ -1180,7 +1207,7 @@ Sharpen this blurry, noisy photo: remove motion blur and grain, and recover cris
 ```
 
 <a id="image-editing-14"></a>
-### 49. Brighten an underexposed photo
+### 50. Brighten an underexposed photo
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-14#image-editing-14)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#brighten-an-underexposed-photo)
 
@@ -1197,7 +1224,7 @@ Fix this underexposed photo: raise the exposure so the faces and the table are c
 ```
 
 <a id="image-editing-15"></a>
-### 50. Your pet as a collectible figure
+### 51. Your pet as a collectible figure
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-15#image-editing-15)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#turn-your-pet-into-a-collectible-figure)
 
@@ -1214,7 +1241,7 @@ Turn the animal in this photo into a 1/7 scale collectible figure standing on a 
 ```
 
 <a id="image-editing-16"></a>
-### 51. Photo to watercolor illustration
+### 52. Photo to watercolor illustration
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-16#image-editing-16)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#photo-to-watercolor-illustration)
 
@@ -1231,7 +1258,7 @@ Redraw this photo as a loose watercolor illustration on textured paper, with sof
 ```
 
 <a id="image-editing-17"></a>
-### 52. Photo to 3D clay character
+### 53. Photo to 3D clay character
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-17#image-editing-17)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#photo-to-3d-clay-character)
 
@@ -1248,7 +1275,7 @@ Transform this photo into a handmade 3D clay animation style, with soft rounded 
 ```
 
 <a id="image-editing-18"></a>
-### 53. Pencil sketch to product render
+### 54. Pencil sketch to product render
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-18#image-editing-18)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#sketch-to-product-render)
 
@@ -1265,7 +1292,7 @@ Turn this pencil sketch into a photorealistic product render. Follow the sketch'
 ```
 
 <a id="image-editing-19"></a>
-### 54. Borrow the style of a reference image
+### 55. Borrow the style of a reference image
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-19#image-editing-19)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#borrow-the-style-of-a-reference-image)
 
@@ -1282,7 +1309,7 @@ Redraw IMG_1 in the visual style of IMG_2: use its color palette, texture and br
 ```
 
 <a id="image-editing-20"></a>
-### 55. Widen a photo into a 3:2 wallpaper
+### 56. Widen a photo into a 3:2 wallpaper
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:2 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-20#image-editing-20)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#widen-a-photo-into-a-phone-wallpaper)
 
@@ -1299,7 +1326,7 @@ Turn this photo into a wide 3:2 landscape. Keep the main subject exactly as it i
 ```
 
 <a id="image-editing-21"></a>
-### 56. Cinematic film-still wallpaper
+### 57. Cinematic film-still wallpaper
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:2 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-21#image-editing-21)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#cinematic-film-still-wallpaper)
 
@@ -1316,7 +1343,7 @@ Turn this photo into a wide 3:2 film still: soft directional light, light haze, 
 ```
 
 <a id="image-editing-22"></a>
-### 57. Gouache illustration wallpaper
+### 58. Gouache illustration wallpaper
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:2 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-22#image-editing-22)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#gouache-illustration-wallpaper)
 
@@ -1333,7 +1360,7 @@ Repaint this photo as a wide 3:2 gouache illustration with visible brush strokes
 ```
 
 <a id="image-editing-23"></a>
-### 58. Minimal gradient wallpaper
+### 59. Minimal gradient wallpaper
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:2 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-23#image-editing-23)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#minimal-gradient-wallpaper)
 
@@ -1350,7 +1377,7 @@ Turn this photo into a calm, minimal wide 3:2 image. Keep the main subject exact
 ```
 
 <a id="image-editing-24"></a>
-### 59. Reverse-angle camera view keeping pose and scene consistent
+### 60. Reverse-angle camera view keeping pose and scene consistent
 
 by [@ai_artworkgen](https://x.com/ai_artworkgen) · 4:5 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-24#image-editing-24)** · [Original post](https://x.com/ai_artworkgen/status/2116217421077848340)
 
@@ -1362,13 +1389,36 @@ by [@ai_artworkgen](https://x.com/ai_artworkgen) · 4:5 · **[▶ Run on APIKO](
 show me the reverse angle shot of this exact scene. keep the subject's position and pose identical. maintain subject, outfit, and environment consistency.
 ```
 
+<a id="image-editing-25"></a>
+### 61. 3x3 Trench Coat Fashion Editorial Storyboard
+
+by [@LiEvanna85716](https://x.com/LiEvanna85716) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-25#image-editing-25)** · [Original post](https://x.com/LiEvanna85716/status/1995842040731762845)
+
+Produces a 3x3 luxury e-commerce contact sheet keeping one female model and French trench coat consistent across nine angles.
+
+<a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-25#image-editing-25"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/image-editing-25.webp" width="480" alt="3x3 Trench Coat Fashion Editorial Storyboard – Nano Banana 2.1"></a>
+
+**Prompt:**
+
+```text
+Generate a 3x3 cinematic storyboard grid.  
+One consistent female model, same outfit, same lighting.  
+Theme: French high-end double-breasted trench coat.  
+Camera shots sequence:  
+Row1: ELS, LS, MLS  
+Row2: MS, MCU, CU  
+Row3: ECU (details), Low Angle Shot, High Angle Shot  
+Ultra-detailed face, natural skin texture, clear pupil highlights.  
+Premium fashion editorial tone, clean background, luxury e-commerce style.
+```
+
 <a id="posters-typography"></a>
 ## 🔤 Text, menus and posters
 
 > Chalkboards, newspapers, shop signs and posters where every word and price has to come out right. · 20 cases
 
 <a id="posters-typography-01"></a>
-### 60. Chalkboard menu outside a Viennese café
+### 62. Chalkboard menu outside a Viennese café
 
 by [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-01#posters-typography-01)** · [Original post](https://x.com/EmilioSchwaiger/status/2107639572918124553)
 
@@ -1381,7 +1431,7 @@ A chalkboard menu outside a tiny Viennese café, handwritten in chalk: "Melange 
 ```
 
 <a id="posters-typography-02"></a>
-### 61. Maple syrup that spells SUNDAY
+### 63. Maple syrup that spells SUNDAY
 
 by [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-02#posters-typography-02)** · [Original post](https://x.com/EmilioSchwaiger/status/2107579187888287942)
 
@@ -1394,7 +1444,7 @@ A photo of a tall stack of fluffy pancakes on a diner plate, the maple syrup dri
 ```
 
 <a id="posters-typography-03"></a>
-### 62. Chalkboard menu in four scripts
+### 64. Chalkboard menu in four scripts
 
 by [@Dheepanratnam](https://x.com/Dheepanratnam) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-03#posters-typography-03)** · [Original post](https://x.com/Dheepanratnam/status/2107534300044316830)
 
@@ -1424,7 +1474,7 @@ by [@Dheepanratnam](https://x.com/Dheepanratnam) · 3:4 · **[▶ Run on APIKO](
 ```
 
 <a id="posters-typography-04"></a>
-### 63. Readable newspaper front page
+### 65. Readable newspaper front page
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-04#posters-typography-04)** · [Original post](https://x.com/AIWithRaza/status/2107533856601751752)
 
@@ -1437,7 +1487,7 @@ A photorealistic close-up of a printed newspaper front page lying on a wooden de
 ```
 
 <a id="posters-typography-05"></a>
-### 64. Magical-girl anime key visual with a title logo
+### 66. Magical-girl anime key visual with a title logo
 
 by [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-05#posters-typography-05)** · [Original post](https://x.com/SSSS_CRYPTOMAN/status/2107617855906975865)
 
@@ -1450,7 +1500,7 @@ by [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN) · 2:3 · **[▶ Run on APIKO
 ```
 
 <a id="posters-typography-06"></a>
-### 65. Launch poster built from a web search
+### 67. Launch poster built from a web search
 
 by [@nicekate8888](https://x.com/nicekate8888) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-06#posters-typography-06)** · [Original post](https://x.com/nicekate8888/status/2107507607183478923)
 
@@ -1463,7 +1513,7 @@ Nano Banana 2.1 已推出，请搜索信息，并生成适合小红书的海报�
 ```
 
 <a id="posters-typography-07"></a>
-### 66. Rainy night market with signs in six scripts
+### 68. Rainy night market with signs in six scripts
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-07#posters-typography-07)** · [Original post](https://x.com/AIWithRaza/status/2107532529070985393)
 
@@ -1476,7 +1526,7 @@ A photorealistic night photo of a crowded street market in the rain, neon and la
 ```
 
 <a id="posters-typography-08"></a>
-### 67. Magazine spread: bonsai couture on a Paris runway
+### 69. Magazine spread: bonsai couture on a Paris runway
 
 by [@PElfines71321](https://x.com/PElfines71321) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-08#posters-typography-08)** · [Original post](https://x.com/PElfines71321/status/2107531113384345668)
 
@@ -1489,7 +1539,7 @@ by [@PElfines71321](https://x.com/PElfines71321) · 16:9 · **[▶ Run on APIKO]
 ```
 
 <a id="posters-typography-09"></a>
-### 68. Swiss-grid gallery poster with wide negative space
+### 70. Swiss-grid gallery poster with wide negative space
 
 by [@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-09#posters-typography-09)** · [Original post](https://x.com/ProofOfVibe_HQ/status/2107808924871389588)
 
@@ -1505,7 +1555,7 @@ Avant-garde editorial exhibition poster, 9:16 vertical. Swiss Modernism layout. 
 ```
 
 <a id="posters-typography-10"></a>
-### 69. Half face plus a name spelled in face details
+### 71. Half face plus a name spelled in face details
 
 by [@Emmma___0](https://x.com/Emmma___0) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-10#posters-typography-10)** · [Original post](https://x.com/Emmma___0/status/2108777847800426542)
 
@@ -1522,7 +1572,7 @@ Transform the uploaded image into a modern studio portrait. Preserve the subject
 ```
 
 <a id="posters-typography-11"></a>
-### 70. Product photo turned into a sale poster
+### 72. Product photo turned into a sale poster
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-11#posters-typography-11)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#turn-a-product-photo-into-a-sale-poster)
 
@@ -1539,7 +1589,7 @@ Turn this product photo into a sale poster. Keep the product unchanged and cente
 ```
 
 <a id="posters-typography-12"></a>
-### 71. Update the discount on a promo graphic
+### 73. Update the discount on a promo graphic
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-12#posters-typography-12)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#update-the-discount-on-a-promo-graphic)
 
@@ -1556,7 +1606,7 @@ Change the discount to "35% OFF" wherever it appears. Keep the typeface, colors,
 ```
 
 <a id="posters-typography-13"></a>
-### 72. 2×2 comic infographic and 3D metaphor explainer poster
+### 74. 2×2 comic infographic and 3D metaphor explainer poster
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-13#posters-typography-13)** · [Original post](https://x.com/Gdgtify/status/2112129130799968578)
 
@@ -1628,7 +1678,7 @@ A hybrid concept-poster for $ SUBJECT that combines infographic clarity, editori
 ```
 
 <a id="posters-typography-14"></a>
-### 73. Japanese YouTube thumbnail pairing bold text with an anime girl
+### 75. Japanese YouTube thumbnail pairing bold text with an anime girl
 
 by [@komaki_s60](https://x.com/komaki_s60) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-14#posters-typography-14)** · [Original post](https://x.com/komaki_s60/status/2112453261861191791)
 
@@ -1641,7 +1691,7 @@ by [@komaki_s60](https://x.com/komaki_s60) · 1:1 · **[▶ Run on APIKO](https:
 ```
 
 <a id="posters-typography-15"></a>
-### 74. Split poster turning a photo above into an illustration below
+### 76. Split poster turning a photo above into an illustration below
 
 by [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-15#posters-typography-15)** · [Original post](https://x.com/ChillaiKalan__/status/2111332272670417236)
 
@@ -1662,7 +1712,7 @@ Avoid clutter, excessive text, distorted anatomy, inconsistent facial features, 
 ```
 
 <a id="posters-typography-16"></a>
-### 75. Vintage country travel posters with sepia collage and one accent
+### 77. Vintage country travel posters with sepia collage and one accent
 
 by [@iamrealsnow](https://x.com/iamrealsnow) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-16#posters-typography-16)** · [Original post](https://x.com/iamrealsnow/status/2109137161828401408)
 
@@ -1681,7 +1731,7 @@ Vintage travel poster, tall portrait 4:5. Sand-colored aged paper with grain and
 ```
 
 <a id="posters-typography-17"></a>
-### 76. Magazine poster transitioning lifestyle photography into pastel painting
+### 78. Magazine poster transitioning lifestyle photography into pastel painting
 
 by [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-17#posters-typography-17)** · [Original post](https://x.com/saniaspeaks_/status/2113118463824671218)
 
@@ -1706,7 +1756,7 @@ Do not introduce unnecessary text, dramatic borders, oversaturated colors, visua
 ```
 
 <a id="posters-typography-18"></a>
-### 77. Two-section editorial poster template from photo to artwork
+### 79. Two-section editorial poster template from photo to artwork
 
 by [@Aqsahere_](https://x.com/Aqsahere_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-18#posters-typography-18)** · [Original post](https://x.com/Aqsahere_/status/2113482539570716831)
 
@@ -1731,7 +1781,7 @@ Avoid visual clutter, excessive typography, thick borders, harsh saturation, dis
 ```
 
 <a id="posters-typography-19"></a>
-### 78. 2D comic page with a 3D clay satire diorama
+### 80. 2D comic page with a 3D clay satire diorama
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-19#posters-typography-19)** · [Original post](https://x.com/Gdgtify/status/2109953794931134838)
 
@@ -1768,7 +1818,7 @@ SEMANTIC_VARIABLES (AI infers from {{SUBJECT}}):
 ```
 
 <a id="posters-typography-21"></a>
-### 79. Instant-film photo where the shadow acts out a secret wish
+### 81. Instant-film photo where the shadow acts out a secret wish
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-21#posters-typography-21)** · [Original post](https://x.com/AIWithRaza/status/2107548877629088059)
 
@@ -1799,10 +1849,10 @@ Negative: No extra subjects or props, no colored or detailed shadows, no glow or
 <a id="portrait-photography"></a>
 ## 📷 Portraits and photography
 
-> Phone snapshots, editorials and film-look portraits, some locked to the face in a reference photo. · 37 cases
+> Phone snapshots, editorials and film-look portraits, some locked to the face in a reference photo. · 39 cases
 
 <a id="portrait-photography-01"></a>
-### 80. Jess, an unretouched UGC creator portrait
+### 82. Jess, an unretouched UGC creator portrait
 
 by [@jackson99ai](https://x.com/jackson99ai) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-01#portrait-photography-01)** · [Original post](https://x.com/jackson99ai/status/2107636549927985231)
 
@@ -1815,7 +1865,7 @@ Character: Jess, 26, UGC content creator, authentic smartphone-camera realism, n
 ```
 
 <a id="portrait-photography-02"></a>
-### 81. Ana, a mother for a drama commercial
+### 83. Ana, a mother for a drama commercial
 
 by [@jackson99ai](https://x.com/jackson99ai) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-02#portrait-photography-02)** · [Original post](https://x.com/jackson99ai/status/2107636141109153812)
 
@@ -1828,7 +1878,7 @@ Character: Ana, 38, Brazilian mother, realistic photographic, for an emotional d
 ```
 
 <a id="portrait-photography-03"></a>
-### 82. Flash street portrait with a bowl of noodles
+### 84. Flash street portrait with a bowl of noodles
 
 by [@hardik_lut83675](https://x.com/hardik_lut83675) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-03#portrait-photography-03)** · [Original post](https://x.com/hardik_lut83675/status/2107577134919127195)
 
@@ -1887,7 +1937,7 @@ by [@hardik_lut83675](https://x.com/hardik_lut83675) · 9:16 · **[▶ Run on AP
 ```
 
 <a id="portrait-photography-04"></a>
-### 83. City street portrait holding a skull skateboard
+### 85. City street portrait holding a skull skateboard
 
 by [@dreamydigiarts](https://x.com/dreamydigiarts) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-04#portrait-photography-04)** · [Original post](https://x.com/dreamydigiarts/status/2107561535531016504)
 
@@ -1916,7 +1966,7 @@ Style Details: High-resolution photography with vibrant colors and a modern stre
 ```
 
 <a id="portrait-photography-05"></a>
-### 84. Red dress and hat on an autumn sidewalk
+### 86. Red dress and hat on an autumn sidewalk
 
 by [@dreamydigiarts](https://x.com/dreamydigiarts) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-05#portrait-photography-05)** · [Original post](https://x.com/dreamydigiarts/status/2107547341851070950)
 
@@ -1941,7 +1991,7 @@ Lighting: Bright natural sunlight streaming from above through the branches crea
 ```
 
 <a id="portrait-photography-06"></a>
-### 85. Four friends at the Shibuya crossing at night
+### 87. Four friends at the Shibuya crossing at night
 
 by [@Yuupapa_free](https://x.com/Yuupapa_free) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-06#portrait-photography-06)** · [Original post](https://x.com/Yuupapa_free/status/2107644949730869493)
 
@@ -1963,7 +2013,7 @@ by [@Yuupapa_free](https://x.com/Yuupapa_free) · 1:1 · **[▶ Run on APIKO](ht
 ```
 
 <a id="portrait-photography-07"></a>
-### 86. Amateur selfie in a haunted abandoned house
+### 88. Amateur selfie in a haunted abandoned house
 
 by [@blitast_studio](https://x.com/blitast_studio) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-07#portrait-photography-07)** · [Original post](https://x.com/blitast_studio/status/2107588543493329088)
 
@@ -1976,7 +2026,7 @@ by [@blitast_studio](https://x.com/blitast_studio) · 9:16 · **[▶ Run on APIK
 ```
 
 <a id="portrait-photography-08"></a>
-### 87. Night portrait beside a gas-station drinks cooler
+### 89. Night portrait beside a gas-station drinks cooler
 
 by [@DanjiTosaka](https://x.com/DanjiTosaka) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-08#portrait-photography-08)** · [Original post](https://x.com/DanjiTosaka/status/2107551234366537916)
 
@@ -1991,7 +2041,7 @@ A photorealistic full-length side profile of a tall young Korean woman with a sl
 ```
 
 <a id="portrait-photography-09"></a>
-### 88. Overhead street-style shot on a crosswalk
+### 90. Overhead street-style shot on a crosswalk
 
 by [@hardik_lut83675](https://x.com/hardik_lut83675) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-09#portrait-photography-09)** · [Original post](https://x.com/hardik_lut83675/status/2108332864999661910)
 
@@ -2075,7 +2125,7 @@ by [@hardik_lut83675](https://x.com/hardik_lut83675) · 9:16 · **[▶ Run on AP
 ```
 
 <a id="portrait-photography-10"></a>
-### 89. 1980s fantasy film still of a blonde witch
+### 91. 1980s fantasy film still of a blonde witch
 
 by [@nonameoasis](https://x.com/nonameoasis) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-10#portrait-photography-10)** · [Original post](https://x.com/nonameoasis/status/2108234166114341071)
 
@@ -2090,7 +2140,7 @@ hq quality film scene of a classic blonde witch. 1980s fantasy film, 35 mm film 
 ```
 
 <a id="portrait-photography-11"></a>
-### 90. Chiaroscuro close-up from an uploaded photo
+### 92. Chiaroscuro close-up from an uploaded photo
 
 by [@rovvmut_](https://x.com/rovvmut_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-11#portrait-photography-11)** · [Original post](https://x.com/rovvmut_/status/2107691827323392159)
 
@@ -2105,7 +2155,7 @@ A hyper-realistic, 8K resolution cinematic close-up portrait of the person in th
 ```
 
 <a id="portrait-photography-12"></a>
-### 91. Vintage-film portrait among hibiscus flowers
+### 93. Vintage-film portrait among hibiscus flowers
 
 by [@ZaraIrahh](https://x.com/ZaraIrahh) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-12#portrait-photography-12)** · [Original post](https://x.com/ZaraIrahh/status/2107705937012142393)
 
@@ -2144,7 +2194,7 @@ center part, middle part, ribbons, bows, headwear, hat, full body, waist-down, s
 ```
 
 <a id="portrait-photography-13"></a>
-### 92. iPhone flash candid tying a ponytail on steps
+### 94. iPhone flash candid tying a ponytail on steps
 
 by [@MahiraEhan](https://x.com/MahiraEhan) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-13#portrait-photography-13)** · [Original post](https://x.com/MahiraEhan/status/2107702956258685009)
 
@@ -2185,7 +2235,7 @@ Do not use 8K, ultra sharp, HDR, beauty filters, airbrushing, plastic skin, arti
 ```
 
 <a id="portrait-photography-14"></a>
-### 93. B&W porthole frame on a concrete stairwell
+### 95. B&W porthole frame on a concrete stairwell
 
 by [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-14#portrait-photography-14)** · [Original post](https://x.com/ChillaiKalan__/status/2107688620081738000)
 
@@ -2204,7 +2254,7 @@ Shot on an 85mm f/1.4 portrait lens, shallow depth of field, the stairs, handrai
 ```
 
 <a id="portrait-photography-15"></a>
-### 94. 1960s editorial seen in a car's side mirror
+### 96. 1960s editorial seen in a car's side mirror
 
 by [@mehvishs25](https://x.com/mehvishs25) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-15#portrait-photography-15)** · [Original post](https://x.com/mehvishs25/status/2107858748882690121)
 
@@ -2231,7 +2281,7 @@ The overall mood should feel chic, nostalgic, elegant, and slightly mysterious �
 ```
 
 <a id="portrait-photography-16"></a>
-### 95. Executive portrait template with fill-in slots
+### 97. Executive portrait template with fill-in slots
 
 by [@westkast](https://x.com/westkast) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-16#portrait-photography-16)** · [Original post](https://x.com/westkast/status/2107911336298500547)
 
@@ -2249,7 +2299,7 @@ Change the words between brackets.
 ```
 
 <a id="portrait-photography-17"></a>
-### 96. Bearded man in blue and orange cinematic light
+### 98. Bearded man in blue and orange cinematic light
 
 by [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-17#portrait-photography-17)** · [Original post](https://x.com/iamsofiaijaz/status/2108033000432906246)
 
@@ -2262,7 +2312,7 @@ Photorealistic cinematic portrait of a handsome adult man with thick, naturally 
 ```
 
 <a id="portrait-photography-18"></a>
-### 97. Fairy on a jade terrace above the clouds
+### 99. Fairy on a jade terrace above the clouds
 
 by [@hiwise_aigc](https://x.com/hiwise_aigc) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-18#portrait-photography-18)** · [Original post](https://x.com/hiwise_aigc/status/2107874526050890003)
 
@@ -2282,7 +2332,7 @@ by [@hiwise_aigc](https://x.com/hiwise_aigc) · 16:9 · **[▶ Run on APIKO](htt
 ```
 
 <a id="portrait-photography-19"></a>
-### 98. Japanese film snapshot series of one face
+### 100. Japanese film snapshot series of one face
 
 by [@Tomw852](https://x.com/Tomw852) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-19#portrait-photography-19)** · [Original post](https://x.com/Tomw852/status/2108357829153132776)
 
@@ -2301,7 +2351,7 @@ by [@Tomw852](https://x.com/Tomw852) · 3:4 · **[▶ Run on APIKO](https://apik
 ```
 
 <a id="portrait-photography-20"></a>
-### 99. Elderly potter at the wheel in window light
+### 101. Elderly potter at the wheel in window light
 
 by [@BernieCheuinbf](https://x.com/BernieCheuinbf) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-20#portrait-photography-20)** · [Original post](https://x.com/BernieCheuinbf/status/2108198584231358468)
 
@@ -2314,7 +2364,7 @@ Ultra-realistic cinematic portrait: an elderly Asian ceramic artist sitting in a
 ```
 
 <a id="portrait-photography-21"></a>
-### 100. Platinum bob inside a cobalt ring set
+### 102. Platinum bob inside a cobalt ring set
 
 by [@Emmma___0](https://x.com/Emmma___0) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-21#portrait-photography-21)** · [Original post](https://x.com/Emmma___0/status/2109146295252459682)
 
@@ -2345,7 +2395,7 @@ Vertical portrait composition, 2:3 aspect ratio.
 ```
 
 <a id="portrait-photography-22"></a>
-### 101. 1990s café mirror selfie through a fisheye
+### 103. 1990s café mirror selfie through a fisheye
 
 by [@TheVirtualMuse](https://x.com/TheVirtualMuse) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-22#portrait-photography-22)** · [Original post](https://x.com/TheVirtualMuse/status/2108762311251116034)
 
@@ -2376,7 +2426,7 @@ FINAL LOOK: A beautiful, effortlessly candid vintage café mirror selfie that lo
 ```
 
 <a id="portrait-photography-23"></a>
-### 102. Luxury editorial with an oversized bouquet
+### 104. Luxury editorial with an oversized bouquet
 
 by [@TheVirtualMuse](https://x.com/TheVirtualMuse) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-23#portrait-photography-23)** · [Original post](https://x.com/TheVirtualMuse/status/2109224903732089215)
 
@@ -2475,7 +2525,7 @@ Aspect Ratio: 9:16 vertical.
 ```
 
 <a id="portrait-photography-24"></a>
-### 103. B&W low-angle menswear portrait in an oversized plaid blazer
+### 105. B&W low-angle menswear portrait in an oversized plaid blazer
 
 by [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-24#portrait-photography-24)** · [Original post](https://x.com/harboriis/status/2112907381470539803)
 
@@ -2500,7 +2550,7 @@ Important: Maintain a natural, unretouched appearance. Avoid exaggerated facial 
 ```
 
 <a id="portrait-photography-25"></a>
-### 104. Botanical conservatory portrait framed by monstera leaves
+### 106. Botanical conservatory portrait framed by monstera leaves
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-25#portrait-photography-25)** · [Original post](https://x.com/bmx_ai13/status/2114613454292283394)
 
@@ -2513,7 +2563,7 @@ Inside a hyper realistic, lush botanical conservatory. Face is partially obscure
 ```
 
 <a id="portrait-photography-26"></a>
-### 105. Penthouse morning editorial with pearl-trimmed satin sleep masks
+### 107. Penthouse morning editorial with pearl-trimmed satin sleep masks
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-26#portrait-photography-26)** · [Original post](https://x.com/bmx_ai13/status/2115259504862597255)
 
@@ -2526,7 +2576,7 @@ A 2026 high fashion editorial morning portrait of a Gen Z Korean female model we
 ```
 
 <a id="portrait-photography-27"></a>
-### 106. Over-the-shoulder beauty portrait in a burgundy satin gown
+### 108. Over-the-shoulder beauty portrait in a burgundy satin gown
 
 by [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-27#portrait-photography-27)** · [Original post](https://x.com/MissDelulu9/status/2109630710642528421)
 
@@ -2549,7 +2599,7 @@ Photography style: Luxury beauty campaign, Vogue-inspired editorial photography,
 ```
 
 <a id="portrait-photography-28"></a>
-### 107. B&W close-up lighting only the eyes in darkness
+### 109. B&W close-up lighting only the eyes in darkness
 
 by [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-28#portrait-photography-28)** · [Original post](https://x.com/Faeiz4Ai/status/2120108002648694809)
 
@@ -2568,7 +2618,7 @@ FOCUS: Extreme close-up emphasizing the natural beauty of the eyes, intricate ir
 ```
 
 <a id="portrait-photography-29"></a>
-### 108. Golden-hour rooftop menswear portrait in a charcoal overcoat
+### 110. Golden-hour rooftop menswear portrait in a charcoal overcoat
 
 by [@pictsbyai](https://x.com/pictsbyai) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-29#portrait-photography-29)** · [Original post](https://x.com/pictsbyai/status/2114270237004628019)
 
@@ -2583,7 +2633,7 @@ A candid, medium-full editorial photograph of a confident young handsome male mo
 ```
 
 <a id="portrait-photography-30"></a>
-### 109. Studio portrait in knit beanie and red zip jacket
+### 111. Studio portrait in knit beanie and red zip jacket
 
 by [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-30#portrait-photography-30)** · [Original post](https://x.com/harboriis/status/2116049356562587715)
 
@@ -2614,7 +2664,7 @@ Important Details: Maintain natural facial proportions, realistic wavy hair, det
 ```
 
 <a id="portrait-photography-31"></a>
-### 110. Real-life reference portrait playing with a matching 2D anime chibi
+### 112. Real-life reference portrait playing with a matching 2D anime chibi
 
 by [@July_AI_Creator](https://x.com/July_AI_Creator) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-31#portrait-photography-31)** · [Original post](https://x.com/July_AI_Creator/status/2112838116532953568)
 
@@ -2653,7 +2703,7 @@ by [@July_AI_Creator](https://x.com/July_AI_Creator) · 9:16 · **[▶ Run on AP
 ```
 
 <a id="portrait-photography-32"></a>
-### 111. Golden-hour woodland cottagecore portrait reading against a tree
+### 113. Golden-hour woodland cottagecore portrait reading against a tree
 
 by [@TheVirtualMuse](https://x.com/TheVirtualMuse) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-32#portrait-photography-32)** · [Original post](https://x.com/TheVirtualMuse/status/2110737749733195788)
 
@@ -2718,7 +2768,7 @@ Extremely beautiful yet believable, emotionally captivating, naturally elegant, 
 ```
 
 <a id="portrait-photography-33"></a>
-### 112. 3×3 portrait grid in round sunglasses and red light
+### 114. 3×3 portrait grid in round sunglasses and red light
 
 by [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 4:5 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-33#portrait-photography-33)** · [Original post](https://x.com/iamsofiaijaz/status/2107778017401647325)
 
@@ -2740,7 +2790,7 @@ Option 3: Profile / Looking Away Pose
 ```
 
 <a id="portrait-photography-34"></a>
-### 113. Three-quarter reference portrait framed by burgundy and gold smoke
+### 115. Three-quarter reference portrait framed by burgundy and gold smoke
 
 by [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-34#portrait-photography-34)** · [Original post](https://x.com/Faeiz4Ai/status/2115359737654988865)
 
@@ -2757,7 +2807,7 @@ STRICT IDENTITY LOCK: No facial changes, no wardrobe or accessory alterations, n
 ```
 
 <a id="portrait-photography-35"></a>
-### 114. Minimalist profile campaign with sunglasses and motion-blurred hair
+### 116. Minimalist profile campaign with sunglasses and motion-blurred hair
 
 by [@weiinberg](https://x.com/weiinberg) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-35#portrait-photography-35)** · [Original post](https://x.com/weiinberg/status/2112776041064476736)
 
@@ -2770,7 +2820,7 @@ MINIMALIST MODERN LUXURY CAMPAIGN, FEMALE  MODEL as in <<<image_1>>> IN PROFILE,
 ```
 
 <a id="portrait-photography-36"></a>
-### 115. Mirror selfie with lilac eye patches and an iced coffee
+### 117. Mirror selfie with lilac eye patches and an iced coffee
 
 by [@Emmma___0](https://x.com/Emmma___0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-36#portrait-photography-36)** · [Original post](https://x.com/Emmma___0/status/2116021471957201018)
 
@@ -2783,7 +2833,7 @@ Create an aesthetic, close-up mirror selfie of a young woman. She has long, beau
 ```
 
 <a id="portrait-photography-37"></a>
-### 116. Low-angle reference portrait in a red hood and amber sunglasses
+### 118. Low-angle reference portrait in a red hood and amber sunglasses
 
 by [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-37#portrait-photography-37)** · [Original post](https://x.com/Faeiz4Ai/status/2120764072652087579)
 
@@ -2807,13 +2857,155 @@ PHOTOGRAPHY: Ultra-realistic cinematic fashion photography, natural skin texture
 STRICT RULE: The reference image controls facial identity exclusively. Never change, replace, or reinterpret the subject's identity.
 ```
 
+<a id="portrait-photography-38"></a>
+### 119. Structured JSON K-Pop Idol Beauty Close-Up
+
+by [@IamEmily2050](https://x.com/IamEmily2050) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-38#portrait-photography-38)** · [Original post](https://x.com/IamEmily2050/status/1985682978182480251)
+
+A detailed JSON prompt specifying soft beauty lighting, glass-skin texture, playful expression, and 85mm close-up framing.
+
+<a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-38#portrait-photography-38"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/portrait-photography-38.webp" width="320" alt="Structured JSON K-Pop Idol Beauty Close-Up – Nano Banana 2.1"></a>
+
+**Prompt:**
+
+```text
+{
+    "style_mode": "raw_photoreal_high_fidelity",
+    "look": "K-Pop idol aesthetic, flawless complexion, high-resolution digital photography, trendy",
+    "camera": {
+      "vantage": "slightly high angle (selfie perspective), direct address",
+      "framing": "extreme close-up (ECU), tight framing on the face and shoulders",
+      "lens_behavior": "portrait lens (e.g., 85mm prime), extremely shallow depth of field (DoF), sharp focus on the eyes",
+      "sensor_quality": "high fidelity, no digital noise"
+    }
+  },
+  "scene": {
+    "environment": {
+      "setting": "indoor studio or simple interior",
+      "lighting": "soft, even beauty lighting (e.g., large softbox or beauty dish), minimizing shadows, creating clear catchlights in the eyes, emphasizing glossy highlights"
+    },
+    "subject": {
+      "description": "young East Asian female, K-Pop idol styling",
+      "hair": "long, dark brown, wavy, glossy finish",
+      "expression": {
+        "mood": "playful, confident, slightly sultry",
+        "action": "looking directly into the lens, mouth slightly open, tongue slightly sticking out over the lower lip"
+      },
+      "makeup": {
+        "style": "contemporary K-beauty trends",
+        "complexion": "flawless, 'glass skin' effect, dewy/glossy finish, realistic micro-texture",
+        "cheeks": "rosy blush, high application",
+        "lips": "glossy, pink tint"
+      },
+      "attire": {
+        "top": "grey pinstriped halter top, structured design",
+        "details": "white contrasting collar lapel with silver snap buttons and circular metal hardware"
+      },
+      "accessories": {
+        "hair_clip": "decorative silver/rhinestone clip on her left side",
+        "earrings": "dangling silver earrings (heart motif)"
+      }
+    },
+    "background": {
+      "description": "plain, neutral grey or white wall, blurred (bokeh)"
+    }
+  },
+  "aesthetic_controls": {
+    "render_intent": "high-quality digital photograph suitable for promotional material or social media",
+    "material_fidelity": [
+      "realistic skin micro-texture (pores, gloss, makeup interaction)",
+      "individual hair strand detail",
+      "fabric texture of the pinstripe material",
+      "metallic shine of accessories"
+    ],
+    "color_grade": {
+      "overall": "neutral, slightly warm, vibrant skin tones, high clarity",
+      "contrast": "balanced"
+    }
+  },
+  "negative_prompt": {
+    "forbidden_elements": ["skin imperfections", "blemishes", "wrinkles", "harsh shadows", "textured/matte skin", "dry lips", "outdoor setting", "distorted features", "motion blur", "digital artifacts"],
+    "forbidden_style": ["anime", "painting", "illustration", "CGI render", "low resolution", "gritty realism", "vintage photography", "uncanny valley", "overly airbrushed/plastic skin"]
+  }
+}
+```
+
+<a id="portrait-photography-39"></a>
+### 120. Over-the-Shoulder Wire-Frame Glasses Studio Portrait
+
+by [@qisi_ai](https://x.com/qisi_ai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-39#portrait-photography-39)** · [Original post](https://x.com/qisi_ai/status/1999375955622789516)
+
+A ten-part Chinese studio prompt crafting a cool, creamy-skinned over-the-shoulder portrait with thin metal glasses.
+
+<a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-39#portrait-photography-39"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/portrait-photography-39.webp" width="320" alt="Over-the-Shoulder Wire-Frame Glasses Studio Portrait – Nano Banana 2.1"></a>
+
+**Prompt:**
+
+```text
+一、画面主题
+1 人物类型：年轻女性单人半身近景肖像
+2 姿态视角：侧身回眸，肩背朝向镜头外侧，头部微转看向镜头
+3 取景范围：头部到上背部与肩部，人物占画面主体，留少量背景空间
+4 画面比例：竖幅，人物略偏左，眼睛位于上三分线附近
+
+二、五官与表情
+1 表情气质：清冷克制，略带疏离感，不露齿
+2 眼部特征：大眼比例，睫毛清晰，眼神聚焦镜头，眼下轻微卧蚕与柔和阴影
+3 唇部特征：饱满水润，边缘柔和，带明显高光与果冻质感
+4 肤感特征：极致细腻平滑，毛孔弱化，整体偏白净通透
+
+三、妆容风格
+1 底妆：高遮瑕与柔雾磨皮结合，局部保留自然高光
+2 腮红：从颧骨到眼下扩散的粉色晕染，轻薄但可见
+3 眼妆：细致上眼线与自然加深眼尾，浅棕灰系过渡，整体干净
+4 唇妆：粉豆沙到浅玫瑰的渐变，叠加强光泽感
+
+四、发型与配饰
+1 发型：深色直发，低马尾或低位扎发，头顶蓬松自然
+2 刘海：中分，细碎发丝垂落两侧贴近脸颊
+3 眼镜：金属细框透明镜片，椭圆偏方的镜框，镜腿有金属装饰
+4 耳饰：耳廓位置小型耳钉，低调点缀
+
+五、服装与肌肤细节
+1 服装：红色细肩带，露背设计，肩带在画面右侧清晰可见
+2 皮肤光泽：肩背处有柔和反光，呈现细腻奶油肌质感
+
+六、光线与影调
+1 主光方向：左前上方柔光，覆盖面大，阴影非常软
+2 补光：正前方弱补光，压低对比度，使面部几乎无硬阴影
+3 高光控制：鼻梁、上唇、下唇与眼镜边缘有小面积亮点高光
+4 整体影调：低对比、柔雾感、层次细腻，暗部不死黑
+
+七、背景与环境
+1 背景：纯净单色浅粉灰渐变墙面，无纹理无杂物
+2 景深：背景强虚化或本身极简，使人物轮廓更突出
+3 氛围：干净、静谧、带轻微甜冷感
+
+八、镜头与画面质感模拟
+1 焦距感觉：中长焦近景压缩感，脸部比例自然不夸张
+2 景深表现：眼睛清晰，耳后与背景明显虚化
+3 清晰度：五官边缘清晰但不过锐，整体偏柔
+4 噪点：几乎无颗粒，呈现干净的商业人像质感
+
+九、后期处理要点
+1 磨皮：强但自然，保留少量面部结构与阴影过渡
+2 色彩：整体偏冷白肤色，腮红与唇色偏粉，红肩带饱和但不过分
+3 光晕：轻微柔光扩散效果，让高光更圆润
+4 统一性：控制对比与锐度，保持通透、柔和、清洁的画面一致性
+
+十、反向提示词
+1 画面问题：过度锐化、强对比、硬阴影、背景杂乱、噪点颗粒明显
+2 人物问题：夸张表情、露齿大笑、皮肤粗糙毛孔明显、油光满面、脸部畸变
+3 风格偏离：浓重舞台妆、强烈复古色偏、复杂服饰、夸张饰品、强烈环境光源干扰
+```
+
 <a id="illustration-art"></a>
 ## 🎨 Illustration and art
 
 > Character sheets, comics, picture-book creatures, embroidery, paper craft and optical illusions. · 28 cases
 
 <a id="illustration-art-01"></a>
-### 117. Headless turnaround sheet with one face close-up
+### 121. Headless turnaround sheet with one face close-up
 
 by [@jackson99ai](https://x.com/jackson99ai) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-01#illustration-art-01)** · [Original post](https://x.com/jackson99ai/status/2107635724480610563)
 
@@ -2826,7 +3018,7 @@ Wide 16:9 character model sheet in HEADLESS TURNAROUND layout. Left third: ONE l
 ```
 
 <a id="illustration-art-02"></a>
-### 118. Fluffy Mothman by a moonlit lake
+### 122. Fluffy Mothman by a moonlit lake
 
 by [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-02#illustration-art-02)** · [Original post](https://x.com/heathergreen/status/2107591740647416041)
 
@@ -2839,7 +3031,7 @@ An adorably cute Mothman cryptid creature with soft, fluffy details and oversize
 ```
 
 <a id="illustration-art-03"></a>
-### 119. Christmas dinosaur tangled in fairy lights
+### 123. Christmas dinosaur tangled in fairy lights
 
 by [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-03#illustration-art-03)** · [Original post](https://x.com/heathergreen/status/2107577675304853789)
 
@@ -2852,7 +3044,7 @@ A cute green dinosaur wearing a Santa hat is sitting and tangled in colorful Chr
 ```
 
 <a id="illustration-art-04"></a>
-### 120. Philosopher opening into a labyrinth banknote
+### 124. Philosopher opening into a labyrinth banknote
 
 by [@ibexdream](https://x.com/ibexdream) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-04#illustration-art-04)** · [Original post](https://x.com/ibexdream/status/2107520949557875182)
 
@@ -2867,7 +3059,7 @@ Copperplate engraving, muted ivory stock, deep navy and fluorescent coral inks, 
 ```
 
 <a id="illustration-art-05"></a>
-### 121. Human history inside a nautilus shell
+### 125. Human history inside a nautilus shell
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-05#illustration-art-05)** · [Original post](https://x.com/AIWithRaza/status/2107539621169016910)
 
@@ -2880,7 +3072,7 @@ A breathtaking macro photograph of a chambered nautilus shell cut in half, resti
 ```
 
 <a id="illustration-art-06"></a>
-### 122. Four-panel comic with the same four characters
+### 126. Four-panel comic with the same four characters
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-06#illustration-art-06)** · [Original post](https://x.com/AIWithRaza/status/2107534561685221433)
 
@@ -2893,7 +3085,7 @@ A 4-panel comic strip in a clean modern style. The same four characters appear i
 ```
 
 <a id="illustration-art-07"></a>
-### 123. Paint tubes squeezing out four relief paintings
+### 127. Paint tubes squeezing out four relief paintings
 
 by [@Gdgtify](https://x.com/Gdgtify) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-07#illustration-art-07)** · [Original post](https://x.com/Gdgtify/status/2108132040474280332)
 
@@ -2910,7 +3102,7 @@ Output: 2x2 grid, each grid with a different painting
 ```
 
 <a id="illustration-art-08"></a>
-### 124. Optical line-field illusions in a 2×2 grid
+### 128. Optical line-field illusions in a 2×2 grid
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-08#illustration-art-08)** · [Original post](https://x.com/Gdgtify/status/2108231697171169618)
 
@@ -2973,7 +3165,7 @@ maximize(
 ```
 
 <a id="illustration-art-09"></a>
-### 125. Glowing mushrooms in a moonlit forest
+### 129. Glowing mushrooms in a moonlit forest
 
 by [@Shinebynous](https://x.com/Shinebynous) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-09#illustration-art-09)** · [Original post](https://x.com/Shinebynous/status/2108096230211412085)
 
@@ -2986,7 +3178,7 @@ Mysterious mushroom-shaped creatures, glowing pink spores, a fantasy forest sett
 ```
 
 <a id="illustration-art-10"></a>
-### 126. Embroidered night train through snowy mountains
+### 130. Embroidered night train through snowy mountains
 
 by [@Aki_LIG](https://x.com/Aki_LIG) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-10#illustration-art-10)** · [Original post](https://x.com/Aki_LIG/status/2107842447577321841)
 
@@ -2999,7 +3191,7 @@ An exquisite original hand-embroidered textile artwork photographed in rich macr
 ```
 
 <a id="illustration-art-11"></a>
-### 127. Girl on a galaxy lake among aurora lotuses
+### 131. Girl on a galaxy lake among aurora lotuses
 
 by [@ryoiwa24](https://x.com/ryoiwa24) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-11#illustration-art-11)** · [Original post](https://x.com/ryoiwa24/status/2107776204766134593)
 
@@ -3014,7 +3206,7 @@ by [@ryoiwa24](https://x.com/ryoiwa24) · 1:1 · **[▶ Run on APIKO](https://ap
 ```
 
 <a id="illustration-art-12"></a>
-### 128. Fortress-building game screen with a HUD
+### 132. Fortress-building game screen with a HUD
 
 by [@LeeLeepenkman](https://x.com/LeeLeepenkman) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-12#illustration-art-12)** · [Original post](https://x.com/LeeLeepenkman/status/2107707838365872365)
 
@@ -3027,7 +3219,7 @@ game where you design fortresses nice cool aesthetic peaceful nice castle nice g
 ```
 
 <a id="illustration-art-13"></a>
-### 129. Gentle Bigfoot with a yellow songbird
+### 133. Gentle Bigfoot with a yellow songbird
 
 by [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-13#illustration-art-13)** · [Original post](https://x.com/heathergreen/status/2107954121550750088)
 
@@ -3040,7 +3232,7 @@ An adorably cute, gentle Bigfoot peeks playfully from behind a moss-covered tree
 ```
 
 <a id="illustration-art-14"></a>
-### 130. Maximalist armillary sphere in cloisonné and gold
+### 134. Maximalist armillary sphere in cloisonné and gold
 
 by [@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-14#illustration-art-14)** · [Original post](https://x.com/ProofOfVibe_HQ/status/2107808924871389588)
 
@@ -3056,7 +3248,7 @@ Maximalist imperial mechanical armillary sphere sculpture, 9:16 vertical poster.
 ```
 
 <a id="illustration-art-15"></a>
-### 131. Geometric fashion illustration in a green hoodie
+### 135. Geometric fashion illustration in a green hoodie
 
 by [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-15#illustration-art-15)** · [Original post](https://x.com/ChillaiKalan__/status/2109123213351632977)
 
@@ -3071,7 +3263,7 @@ Use a warm ivory background with plenty of negative space, soft ground shadows, 
 ```
 
 <a id="illustration-art-16"></a>
-### 132. Palm-sized autumn dollhouse themed to an attached character
+### 136. Palm-sized autumn dollhouse themed to an attached character
 
 by [@OoChihiroOO](https://x.com/OoChihiroOO) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-16#illustration-art-16)** · [Original post](https://x.com/OoChihiroOO/status/2113056534397956149)
 
@@ -3094,7 +3286,7 @@ by [@OoChihiroOO](https://x.com/OoChihiroOO) · 1:1 · **[▶ Run on APIKO](http
 ```
 
 <a id="illustration-art-17"></a>
-### 133. Alcohol-marker illustration of a hand holding an autumn mug
+### 137. Alcohol-marker illustration of a hand holding an autumn mug
 
 by [@heathergreen](https://x.com/heathergreen) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-17#illustration-art-17)** · [Original post](https://x.com/heathergreen/status/2114886547958804844)
 
@@ -3111,7 +3303,7 @@ Drawn entirely with alcohol art markers on lightly textured paper, featuring bol
 ```
 
 <a id="illustration-art-18"></a>
-### 134. Overhead soft-matte 3D flat-lay of autumn pumpkins and maple leaves
+### 138. Overhead soft-matte 3D flat-lay of autumn pumpkins and maple leaves
 
 by [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-18#illustration-art-18)** · [Original post](https://x.com/heathergreen/status/2115247182060380565)
 
@@ -3130,7 +3322,7 @@ Straight-down overhead camera angle, evenly distributed composition, soft cinema
 ```
 
 <a id="illustration-art-19"></a>
-### 135. 3D paper-cut fashion illustration in color-blocked patterns
+### 139. 3D paper-cut fashion illustration in color-blocked patterns
 
 by [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-19#illustration-art-19)** · [Original post](https://x.com/ChillaiKalan__/status/2109534297367724221)
 
@@ -3143,7 +3335,7 @@ Create a high-end editorial fashion illustration of a stylish woman wearing a bo
 ```
 
 <a id="illustration-art-20"></a>
-### 136. Layered paper-cut fashion figure with sunglasses and structured bag
+### 140. Layered paper-cut fashion figure with sunglasses and structured bag
 
 by [@Tech_Apex0](https://x.com/Tech_Apex0) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-20#illustration-art-20)** · [Original post](https://x.com/Tech_Apex0/status/2109687049666347113)
 
@@ -3156,7 +3348,7 @@ Create a high-end editorial fashion illustration of a stylish woman wearing a bo
 ```
 
 <a id="illustration-art-21"></a>
-### 137. Mixed-media storybook close-up with oversized head and matching animal
+### 141. Mixed-media storybook close-up with oversized head and matching animal
 
 by [@MissDelulu9](https://x.com/MissDelulu9) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-21#illustration-art-21)** · [Original post](https://x.com/MissDelulu9/status/2112461761266032799)
 
@@ -3169,7 +3361,7 @@ Extreme close-up mixed-media storybook illustration of [HUMAN] with [ANIMAL] bes
 ```
 
 <a id="illustration-art-22"></a>
-### 138. Geometric fashion illustration of two friends pointing at the camera
+### 142. Geometric fashion illustration of two friends pointing at the camera
 
 by [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-22#illustration-art-22)** · [Original post](https://x.com/saniaspeaks_/status/2110940513209549117)
 
@@ -3196,7 +3388,7 @@ No coffee cup, no drink, no object in the left girl's free hand, no extra people
 ```
 
 <a id="illustration-art-23"></a>
-### 139. Storybook animal trio in hooded and collared capes
+### 143. Storybook animal trio in hooded and collared capes
 
 by [@iamrealsnow](https://x.com/iamrealsnow) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-23#illustration-art-23)** · [Original post](https://x.com/iamrealsnow/status/2113141068929826897)
 
@@ -3216,7 +3408,7 @@ A cute cream-colored rabbit character with tall ears, wearing a simple plum cape
 ```
 
 <a id="illustration-art-25"></a>
-### 140. Giant sky turtle carrying a floating film-studio island
+### 144. Giant sky turtle carrying a floating film-studio island
 
 by [@wilzap](https://x.com/wilzap) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-25#illustration-art-25)** · [Original post](https://x.com/wilzap/status/2112169111291908222)
 
@@ -3229,7 +3421,7 @@ A stylized 3D cartoon fantasy scene of a giant ancient sea turtle swimming throu
 ```
 
 <a id="illustration-art-26"></a>
-### 141. Painterly anime character sheet with platinum hair and expressions
+### 145. Painterly anime character sheet with platinum hair and expressions
 
 by [@0xjaimes_](https://x.com/0xjaimes_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-26#illustration-art-26)** · [Original post](https://x.com/0xjaimes_/status/2109529856731935196)
 
@@ -3282,7 +3474,7 @@ STRICT CONSISTENCY RULES
 ```
 
 <a id="illustration-art-28"></a>
-### 142. Pencil-and-watercolor owl with an autumn leaf on its head
+### 146. Pencil-and-watercolor owl with an autumn leaf on its head
 
 by [@heathergreen](https://x.com/heathergreen) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-28#illustration-art-28)** · [Original post](https://x.com/heathergreen/status/2115609565324845383)
 
@@ -3295,7 +3487,7 @@ A charming hand-drawn owl perched on a delicate branch, gazing upward as a singl
 ```
 
 <a id="illustration-art-29"></a>
-### 143. Folk-art gouache stack of six patterned cats
+### 147. Folk-art gouache stack of six patterned cats
 
 by [@heathergreen](https://x.com/heathergreen) · 4:5 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-29#illustration-art-29)** · [Original post](https://x.com/heathergreen/status/2121392669242863664)
 
@@ -3308,7 +3500,7 @@ A whimsical, folk-art style illustration featuring a vertical stack of six styli
 ```
 
 <a id="illustration-art-30"></a>
-### 144. 1950s holiday comic of a raccoon stealing Christmas cookies
+### 148. 1950s holiday comic of a raccoon stealing Christmas cookies
 
 by [@heathergreen](https://x.com/heathergreen) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-30#illustration-art-30)** · [Original post](https://x.com/heathergreen/status/2113556045121384836)
 
@@ -3328,7 +3520,7 @@ PROMPT: Illustrate a hilariously untrustworthy raccoon dressed as a Christmas el
 > Landscapes, streets and interiors, plus scenes built to test counting, clocks and hands. · 20 cases
 
 <a id="scenes-places-01"></a>
-### 145. Red umbrella on a mirror salt flat
+### 149. Red umbrella on a mirror salt flat
 
 by [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-01#scenes-places-01)** · [Original post](https://x.com/EmilioSchwaiger/status/2107669756845191508)
 
@@ -3341,7 +3533,7 @@ A minimal photograph of a single red umbrella on an endless pale salt flat under
 ```
 
 <a id="scenes-places-02"></a>
-### 146. Lone figure under an indigo dusk sky
+### 150. Lone figure under an indigo dusk sky
 
 by [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-02#scenes-places-02)** · [Original post](https://x.com/EmilioSchwaiger/status/2107609368434754002)
 
@@ -3354,7 +3546,7 @@ A vast gradient sky from deep indigo to soft apricot at dusk, a tiny lone figure
 ```
 
 <a id="scenes-places-03"></a>
-### 147. Earth's horizon over India from space
+### 151. Earth's horizon over India from space
 
 by [@vedthinks](https://x.com/vedthinks) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-03#scenes-places-03)** · [Original post](https://x.com/vedthinks/status/2107556452651118988)
 
@@ -3367,7 +3559,7 @@ Create the high quality 4k res picture of a earth horizon short from the space a
 ```
 
 <a id="scenes-places-04"></a>
-### 148. Köfte caravan on the Bosphorus at night
+### 152. Köfte caravan on the Bosphorus at night
 
 by [@ozansihay](https://x.com/ozansihay) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-04#scenes-places-04)** · [Original post](https://x.com/ozansihay/status/2107544398531637407)
 
@@ -3380,7 +3572,7 @@ Ultra-realistic night street photograph on the Istanbul Bosphorus waterfront. A 
 ```
 
 <a id="scenes-places-05"></a>
-### 149. Boy leaving a flower beneath a faded mural
+### 153. Boy leaving a flower beneath a faded mural
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-05#scenes-places-05)** · [Original post](https://x.com/bmx_ai13/status/2107528919838867531)
 
@@ -3393,7 +3585,7 @@ At sunrise in an old Indian neighborhood, a young barefoot boy sits on a low sto
 ```
 
 <a id="scenes-places-06"></a>
-### 150. Tulip park that forms a skull from above
+### 154. Tulip park that forms a skull from above
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-06#scenes-places-06)** · [Original post](https://x.com/AIWithRaza/status/2107541381153493327)
 
@@ -3406,7 +3598,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="scenes-places-07"></a>
-### 151. Café scene: left-handed writing and a brim-full glass
+### 155. Café scene: left-handed writing and a brim-full glass
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-07#scenes-places-07)** · [Original post](https://x.com/AIWithRaza/status/2107533432154964187)
 
@@ -3419,7 +3611,7 @@ A photorealistic photo of a cozy café interior in soft afternoon window light, 
 ```
 
 <a id="scenes-places-08"></a>
-### 152. Giant origami koi in an empty arcade
+### 156. Giant origami koi in an empty arcade
 
 by [@Aki_LIG](https://x.com/Aki_LIG) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-08#scenes-places-08)** · [Original post](https://x.com/Aki_LIG/status/2107971985640956014)
 
@@ -3432,7 +3624,7 @@ Photograph an extraordinary original art installation in an empty old Japanese s
 ```
 
 <a id="scenes-places-09"></a>
-### 153. Rowboat on a misty lake with a small caption
+### 157. Rowboat on a misty lake with a small caption
 
 by [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-09#scenes-places-09)** · [Original post](https://x.com/EmilioSchwaiger/status/2107790561126010965)
 
@@ -3445,7 +3637,7 @@ A tiny wooden rowing boat on a perfectly still misty lake at blue hour, muted gr
 ```
 
 <a id="scenes-places-10"></a>
-### 154. Three centaurs doing backflips
+### 158. Three centaurs doing backflips
 
 by [@HarshithLucky3](https://x.com/HarshithLucky3) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-10#scenes-places-10)** · [Original post](https://x.com/HarshithLucky3/status/2107215302320947424)
 
@@ -3458,7 +3650,7 @@ by [@HarshithLucky3](https://x.com/HarshithLucky3) · 16:9 · **[▶ Run on APIK
 ```
 
 <a id="scenes-places-11"></a>
-### 155. Chess shadows forming a city skyline
+### 159. Chess shadows forming a city skyline
 
 by [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-11#scenes-places-11)** · [Original post](https://x.com/EmilioSchwaiger/status/2107699973869494754)
 
@@ -3471,7 +3663,7 @@ A top-down photo of a chessboard mid-game, the long shadows of the pieces cast b
 ```
 
 <a id="scenes-places-12"></a>
-### 156. Café clock reading exactly 4:37
+### 160. Café clock reading exactly 4:37
 
 by [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-12#scenes-places-12)** · [Original post](https://x.com/EmilioSchwaiger/status/2107916406498984411)
 
@@ -3484,7 +3676,7 @@ A sunlit Viennese café wall with a brass station clock reading exactly 4:37, a 
 ```
 
 <a id="scenes-places-13"></a>
-### 157. Cowboy under a sunlit cumulus on the plains
+### 161. Cowboy under a sunlit cumulus on the plains
 
 by [@im_shahid7](https://x.com/im_shahid7) · 4:5 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-13#scenes-places-13)** · [Original post](https://x.com/im_shahid7/status/2109289268107776324)
 
@@ -3497,7 +3689,7 @@ Vertical landscape photography, vast grassland horizon, a cowboy with black wide
 ```
 
 <a id="scenes-places-14"></a>
-### 158. Early-2000s webcam photo of a couple in an internet café
+### 162. Early-2000s webcam photo of a couple in an internet café
 
 by [@favprompt](https://x.com/favprompt) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-14#scenes-places-14)** · [Original post](https://x.com/favprompt/status/2112947693710360593)
 
@@ -3520,7 +3712,7 @@ Format: "4:3 landscape"
 ```
 
 <a id="scenes-places-15"></a>
-### 159. Golden-hour tuxedo portrait sipping espresso by Lake Como
+### 163. Golden-hour tuxedo portrait sipping espresso by Lake Como
 
 by [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-15#scenes-places-15)** · [Original post](https://x.com/pictsbyai/status/2114995012962234778)
 
@@ -3535,7 +3727,7 @@ A young handsome man with light stubble along his jawline stands in profile on t
 ```
 
 <a id="scenes-places-16"></a>
-### 160. Anamorphic thriller still spinning inside a warm-lit hotel suite
+### 164. Anamorphic thriller still spinning inside a warm-lit hotel suite
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-16#scenes-places-16)** · [Original post](https://x.com/bmx_ai13/status/2108420943857029552)
 
@@ -3548,7 +3740,7 @@ Cinematic film still, a Korean woman in a luxury hotel suite, head tilted back, 
 ```
 
 <a id="scenes-places-17"></a>
-### 161. Rainy night market with six legible multilingual shop signs
+### 165. Rainy night market with six legible multilingual shop signs
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-17#scenes-places-17)** · [Original post](https://x.com/AIWithRaza/status/2107532293732790541)
 
@@ -3561,7 +3753,7 @@ A photorealistic night photo of a crowded street market in the rain, neon and la
 ```
 
 <a id="scenes-places-18"></a>
-### 162. Halved nautilus shell holding eight eras of human history
+### 166. Halved nautilus shell holding eight eras of human history
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-18#scenes-places-18)** · [Original post](https://x.com/AIWithRaza/status/2107539688760222070)
 
@@ -3574,7 +3766,7 @@ A breathtaking macro photograph of a chambered nautilus shell cut in half, resti
 ```
 
 <a id="scenes-places-19"></a>
-### 163. Drone view of a tulip park forming a skull
+### 167. Drone view of a tulip park forming a skull
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-19#scenes-places-19)** · [Original post](https://x.com/AIWithRaza/status/2107541646686740941)
 
@@ -3587,7 +3779,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="scenes-places-20"></a>
-### 164. Press photo of a Stradivarius in a glass case
+### 168. Press photo of a Stradivarius in a glass case
 
 by [@PElfines71321](https://x.com/PElfines71321) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-20#scenes-places-20)** · [Original post](https://x.com/PElfines71321/status/2107522248508850395)
 
@@ -3682,6 +3874,7 @@ Start with 2.1 for most new projects, especially text on posters, long banners a
 
 **More prompt collections**
 
+- [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts)
 - [Awesome Kling 4.0 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.0-prompts)

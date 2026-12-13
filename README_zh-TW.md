@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="assets/banner.jpg" alt="Awesome Nano Banana 2.1 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-164_cases-111111)](README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-168_cases-111111)](README_zh-TW.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -11,7 +11,6 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](README_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -20,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 簡介
 
-**Nano Banana 2.1 提示詞：164 則可直接複製的範例，附效果圖，涵蓋電商商品圖、照片編輯、多語言菜單、海報和人像。**
+**Nano Banana 2.1 提示詞：168 則可直接複製的範例，附效果圖，涵蓋電商商品圖、照片編輯、多語言菜單、海報和人像。**
 
 每則提示詞都附上它生成的圖片：直接複製，或送到試用台改幾處細節再跑。
 
@@ -83,7 +82,7 @@ done
 <a id="menu"></a>
 ## 📑 目錄
 
-- [🛍️ 商品與電商](#product-ecommerce) (35)
+- [🛍️ 商品與電商](#product-ecommerce) (36)
   - [指定數量與位置的俯拍靜物，時鐘 10:42](#product-ecommerce-01)
   - [指尖寫數字、手錶 3:15 與毛衣袖](#product-ecommerce-02)
   - [博物館展櫃裡的史特拉第瓦里小提琴](#product-ecommerce-03)
@@ -119,7 +118,8 @@ done
   - [深棕針織衫配皮革托特包街拍](#product-ecommerce-33)
   - [砂岩牆前的灰褐麂皮拉鍊外套男裝穿搭](#product-ecommerce-34)
   - [雪天街拍：麂皮夾克、咖啡與報紙](#product-ecommerce-35)
-- [✏️ 照片編輯](#image-editing) (24)
+  - [聖誕紙箱挑戰跨格倒紅酒四宮格](#product-ecommerce-36)
+- [✏️ 照片編輯](#image-editing) (25)
   - [照片漸變成鋼筆速寫的手帳頁](#image-editing-01)
   - [雨天車窗上的玻璃音樂播放器](#image-editing-02)
   - [角色掄起機甲甩出：傾斜構圖](#image-editing-03)
@@ -144,6 +144,7 @@ done
   - [水粉插畫桌布](#image-editing-22)
   - [極簡漸層桌布](#image-editing-23)
   - [人物姿勢與環境不變的反打鏡位重繪](#image-editing-24)
+  - [法式風衣九宮格時尚大片分鏡圖](#image-editing-25)
 - [🔤 文字、菜單與海報](#posters-typography) (20)
   - [維也納咖啡館門口的粉筆菜單](#posters-typography-01)
   - [楓糖漿淋出 SUNDAY 字樣](#posters-typography-02)
@@ -165,7 +166,7 @@ done
   - [實拍過渡到水彩插畫的雜誌海報範本](#posters-typography-18)
   - [2D 漫畫頁長出 3D 黏土微縮](#posters-typography-19)
   - [拍立得照片：影子演出了內心隱藏的願望](#posters-typography-21)
-- [📷 人像與攝影](#portrait-photography) (37)
+- [📷 人像與攝影](#portrait-photography) (39)
   - [未修圖的 UGC 創作者 Jess](#portrait-photography-01)
   - [劇情廣告裡的母親 Ana](#portrait-photography-02)
   - [直閃街拍：大口吃麵的女生](#portrait-photography-03)
@@ -203,6 +204,8 @@ done
   - [冷調漸層背景下的墨鏡側影寫真](#portrait-photography-35)
   - [貼著淡紫眼膜喝冰咖啡的對鏡自拍](#portrait-photography-36)
   - [紅色連帽夾克配琥珀圓墨鏡的仰拍人像](#portrait-photography-37)
+  - [JSON韓系偶像美妝近景人像](#portrait-photography-38)
+  - [金屬細框眼鏡清冷回眸棚拍肖像](#portrait-photography-39)
 - [🎨 插畫與藝術](#illustration-art) (28)
   - [只有一張臉的無頭三視圖設定](#illustration-art-01)
   - [月夜湖邊的毛茸茸天蛾人](#illustration-art-02)
@@ -259,7 +262,7 @@ done
 <a id="product-ecommerce"></a>
 ## 🛍️ 商品與電商
 
-> 白底主圖、換場景、配色預覽、虛擬試穿和節日場景，商品本身保持不變。 · 35 則
+> 白底主圖、換場景、配色預覽、虛擬試穿和節日場景，商品本身保持不變。 · 36 則
 
 <a id="product-ecommerce-01"></a>
 ### 1. 指定數量與位置的俯拍靜物，時鐘 10:42
@@ -872,13 +875,37 @@ Negative prompt: cartoon, illustration, CGI, plastic skin, excessive retouching,
 A realistic, straight-on, eye-level medium-full street fashion editorial portrait captures a young man from the thighs up, centrally positioned and caught mid-stride with his weight shifted forward onto his left leg, his body angled fifteen degrees to the right with level, relaxed shoulders. He features medium-length wavy light brown hair styled in a center part with curtain bangs extending to his cheekbones and nape, showcasing natural textured layers with slight flyaways held back by rectangular sunglasses resting on top of his head. His expression is calm, focused, and aloof in a posed candid manner, with relaxed neutral eyebrows, lowered eyelids gazing down at his coffee cup, and a closed, neutral mouth with relaxed lips. He is dressed in a sophisticated layered winter ensemble consisting of a jet-black turtleneck underneath a dark espresso brown leather collared shirt, topped with a cropped brown suede bomber jacket and paired with wide-leg black trousers. Both of his hands are clad in cool slate-gray leather gloves and raised to chest level with natural, functional tension; his right hand wraps firmly around the middle of a black disposable coffee cup featuring a subtle, partial bold modern sans-serif white logo while his right arm pins a new, folded white newspaper displaying regular editorial serif black text and a small visible image tightly against his ribs, and his left hand hovers with fingers curled lightly near the coffee lid as if about to adjust or open it. He walks along an outdoor European city street in winter, stepping across a dark charcoal-gray stone sidewalk and asphalt street covered in irregular patches of melting white snow, slush, and tire and foot tracks. In the bottom left midground, the rear bumper of a used black sedan is partially visible, showing dark paint, a red taillight, and a partial white license plate ending in the numbers 88. Directly behind him, a clean, well-maintained classic European building facade balances the symmetric composition, featuring a matte, rough-grained off-white stucco plaster wall with cool gray undertones, uniform color variation, carved horizontal and arched faux stone block grooves, decorative keystones above the arches, and a small metal basement grate on the lower left. Within the facade, the center and left background showcase medium-sized arched stone window frames fitted with pulled-down light gray horizontal slatted metal roller shutters, while the right background is dominated by a well-maintained vintage arched double entrance door crafted from warm medium-brown stained wood with four vertical rectangular glass panels in the upper section and an arched transom window above. The chilly, curated urban morning atmosphere is illuminated by moderate, soft, diffused natural overcast daylight from a single overhead sky source, supplemented by natural ambient bounce fill reflecting off the white building and snow. This cool-toned lighting creates a flat, low-contrast ratio with short, soft-edged gray shadows tucked under his chin, beneath the jacket folds, and slightly under the architectural ledges, alongside subtle highlights catching on his cheekbones, nose bridge, leather gloves, and snow patches. The color profile relies on a desaturated, medium-contrast palette of neutral earth tones and monochromatic darks, blending the off-white stucco, jet black, dark espresso brown, warm wood brown, and cool slate gray. Captured as tack-sharp digital photography using a 35mm or 50mm lens at f/4.0, 1/250s, and ISO 200 with a natural overcast white balance and deep depth of field that keeps both the subject and the architectural background in clear focus without any grain, the clean visual style channel influences of European menswear street style, old money aesthetics, and contemporary social media fashion, finished with post-processing that applies slight background desaturation, rich contrast in the blacks and browns, and a cool winter tone curve, all framed in a 2:3 aspect ratio.
 ```
 
+<a id="product-ecommerce-36"></a>
+### 36. 聖誕紙箱挑戰跨格倒紅酒四宮格
+
+作者 [@Adam38363368936](https://x.com/Adam38363368936) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-36#product-ecommerce-36)** · [原帖](https://x.com/Adam38363368936/status/2003025725675204789)
+
+2x2 創意聖誕紙箱攝影拼貼，實現右上格倒出的紅酒水流無縫落入右下格酒杯。
+
+<a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-36#product-ecommerce-36"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/product-ecommerce-36.webp" width="320" alt="聖誕紙箱挑戰跨格倒紅酒四宮格 – Nano Banana 2.1"></a>
+
+**提示詞:**
+
+```text
+Use the face without any  change.A high-quality 2x2 creative photo collage of a young woman with long wavy black hair , posing inside cardboard boxes for a Christmas-themed challenge. She wears a cream, red, and green Fair Isle knit sweater.
+Layout & Interaction (Crucial):The right side features a continuous action across two panels. Red wine is poured from the top-right panel and flows vertically down into the bottom-right panel.
+Panel Details:
+
+Top Left: She blows artificial snow from her palms towards the camera.
+Bottom Left: She holds glowing fairy lights and a red bauble, smiling warmly.
+Top Right: She leans on the box edge, holding a wine bottle, pouring red wine downwards so the liquid stream exits the bottom of this frame.
+Bottom Right: She is positioned below, holding a wine glass that catches the stream of wine pouring down from the panel above. She is looking up, watching the wine flow into her glass.
+
+Style: Creative box challenge photography, seamless cross-panel interaction, festive mood, soft studio lighting, ultra-realistic textures.
+```
+
 <a id="image-editing"></a>
 ## ✏️ 照片編輯
 
-> 上傳一張照片，做修圖、老照片修復、風格轉換或桌布。 · 24 則
+> 上傳一張照片，做修圖、老照片修復、風格轉換或桌布。 · 25 則
 
 <a id="image-editing-01"></a>
-### 36. 照片漸變成鋼筆速寫的手帳頁
+### 37. 照片漸變成鋼筆速寫的手帳頁
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-01#image-editing-01)** · [原帖](https://x.com/Just_sharon7/status/2107574724041769179)
 
@@ -911,7 +938,7 @@ Maintain realistic anatomy, natural body proportions, recognizable faces, believ
 ```
 
 <a id="image-editing-02"></a>
-### 37. 雨天車窗上的玻璃音樂播放器
+### 38. 雨天車窗上的玻璃音樂播放器
 
 作者 [@kaanakz](https://x.com/kaanakz) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-02#image-editing-02)** · [原帖](https://x.com/kaanakz/status/2107540710912033099)
 
@@ -987,7 +1014,7 @@ Maintain realistic anatomy, natural body proportions, recognizable faces, believ
 ```
 
 <a id="image-editing-03"></a>
-### 38. 角色掄起機甲甩出：傾斜構圖
+### 39. 角色掄起機甲甩出：傾斜構圖
 
 作者 [@Nokosu_kansoku](https://x.com/Nokosu_kansoku) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-03#image-editing-03)** · [原帖](https://x.com/Nokosu_kansoku/status/2107668460012802467)
 
@@ -1002,7 +1029,7 @@ image1がimage2を持ち上げてダイナミックにぶん投げている画�
 ```
 
 <a id="image-editing-04"></a>
-### 39. 拍立得上的秘密影子
+### 40. 拍立得上的秘密影子
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-04#image-editing-04)** · [原帖](https://x.com/AIWithRaza/status/2107548617687130522)
 
@@ -1033,7 +1060,7 @@ Negative: No extra subjects or props, no colored or detailed shadows, no glow or
 ```
 
 <a id="image-editing-05"></a>
-### 40. 紙鈔改圖：香蕉電話與新文字
+### 41. 紙鈔改圖：香蕉電話與新文字
 
 作者 [@ibexdream](https://x.com/ibexdream) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-05#image-editing-05)** · [原帖](https://x.com/ibexdream/status/2107520955153076621)
 
@@ -1048,7 +1075,7 @@ Edit this image while preserving the antique engraved banknote style, the philos
 ```
 
 <a id="image-editing-06"></a>
-### 41. 雕版紙鈔重繪成油畫
+### 42. 雕版紙鈔重繪成油畫
 
 作者 [@ibexdream](https://x.com/ibexdream) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-06#image-editing-06)** · [原帖](https://x.com/ibexdream/status/2107520960370790593)
 
@@ -1063,7 +1090,7 @@ Transform this image into an ultra-realistic oil painting while preserving the p
 ```
 
 <a id="image-editing-07"></a>
-### 42. 用報紙碎片拼出原圖
+### 43. 用報紙碎片拼出原圖
 
 作者 [@aimikoda](https://x.com/aimikoda) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-07#image-editing-07)** · [原帖](https://x.com/aimikoda/status/2108682052665290854)
 
@@ -1078,7 +1105,7 @@ recreate this image as a collage made from newspaper parts.
 ```
 
 <a id="image-editing-08"></a>
-### 43. 自然膚質修圖
+### 44. 自然膚質修圖
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-08#image-editing-08)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#natural-skin-retouch)
 
@@ -1095,7 +1122,7 @@ Retouch the skin on the face: reduce temporary redness and small blemishes while
 ```
 
 <a id="image-editing-09"></a>
-### 44. 生活照變職業形象照
+### 45. 生活照變職業形象照
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-09#image-editing-09)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#casual-photo-to-business-headshot)
 
@@ -1112,7 +1139,7 @@ Turn this into a professional business headshot. Keep the person's face, feature
 ```
 
 <a id="image-editing-10"></a>
-### 45. 白底證件照
+### 46. 白底證件照
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-10#image-editing-10)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#id-photo-with-white-background)
 
@@ -1129,7 +1156,7 @@ Turn this into a passport-style ID photo: a front-facing head-and-shoulders crop
 ```
 
 <a id="image-editing-11"></a>
-### 46. 修復褪色老照片
+### 47. 修復褪色老照片
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-11#image-editing-11)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#restore-a-faded-old-photo)
 
@@ -1146,7 +1173,7 @@ Restore this old photograph: remove the yellow age cast, dust spots, scratches a
 ```
 
 <a id="image-editing-12"></a>
-### 47. 黑白照片上色
+### 48. 黑白照片上色
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-12#image-editing-12)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#colorize-a-black-and-white-photo)
 
@@ -1163,7 +1190,7 @@ Colorize this black-and-white photo with natural, period-accurate colors: realis
 ```
 
 <a id="image-editing-13"></a>
-### 48. 去模糊與降噪
+### 49. 去模糊與降噪
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-13#image-editing-13)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#fix-blur-and-noise)
 
@@ -1180,7 +1207,7 @@ Sharpen this blurry, noisy photo: remove motion blur and grain, and recover cris
 ```
 
 <a id="image-editing-14"></a>
-### 49. 提亮曝光不足的照片
+### 50. 提亮曝光不足的照片
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-14#image-editing-14)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#brighten-an-underexposed-photo)
 
@@ -1197,7 +1224,7 @@ Fix this underexposed photo: raise the exposure so the faces and the table are c
 ```
 
 <a id="image-editing-15"></a>
-### 50. 寵物變成收藏公仔
+### 51. 寵物變成收藏公仔
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-15#image-editing-15)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#turn-your-pet-into-a-collectible-figure)
 
@@ -1214,7 +1241,7 @@ Turn the animal in this photo into a 1/7 scale collectible figure standing on a 
 ```
 
 <a id="image-editing-16"></a>
-### 51. 照片轉水彩插畫
+### 52. 照片轉水彩插畫
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-16#image-editing-16)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#photo-to-watercolor-illustration)
 
@@ -1231,7 +1258,7 @@ Redraw this photo as a loose watercolor illustration on textured paper, with sof
 ```
 
 <a id="image-editing-17"></a>
-### 52. 照片轉 3D 黏土角色
+### 53. 照片轉 3D 黏土角色
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-17#image-editing-17)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#photo-to-3d-clay-character)
 
@@ -1248,7 +1275,7 @@ Transform this photo into a handmade 3D clay animation style, with soft rounded 
 ```
 
 <a id="image-editing-18"></a>
-### 53. 鉛筆草圖轉產品渲染
+### 54. 鉛筆草圖轉產品渲染
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-18#image-editing-18)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#sketch-to-product-render)
 
@@ -1265,7 +1292,7 @@ Turn this pencil sketch into a photorealistic product render. Follow the sketch'
 ```
 
 <a id="image-editing-19"></a>
-### 54. 借用參考圖的畫風
+### 55. 借用參考圖的畫風
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-19#image-editing-19)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#borrow-the-style-of-a-reference-image)
 
@@ -1282,7 +1309,7 @@ Redraw IMG_1 in the visual style of IMG_2: use its color palette, texture and br
 ```
 
 <a id="image-editing-20"></a>
-### 55. 照片延伸成 3:2 桌布
+### 56. 照片延伸成 3:2 桌布
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-20#image-editing-20)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#widen-a-photo-into-a-phone-wallpaper)
 
@@ -1299,7 +1326,7 @@ Turn this photo into a wide 3:2 landscape. Keep the main subject exactly as it i
 ```
 
 <a id="image-editing-21"></a>
-### 56. 電影劇照風桌布
+### 57. 電影劇照風桌布
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-21#image-editing-21)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#cinematic-film-still-wallpaper)
 
@@ -1316,7 +1343,7 @@ Turn this photo into a wide 3:2 film still: soft directional light, light haze, 
 ```
 
 <a id="image-editing-22"></a>
-### 57. 水粉插畫桌布
+### 58. 水粉插畫桌布
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-22#image-editing-22)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#gouache-illustration-wallpaper)
 
@@ -1333,7 +1360,7 @@ Repaint this photo as a wide 3:2 gouache illustration with visible brush strokes
 ```
 
 <a id="image-editing-23"></a>
-### 58. 極簡漸層桌布
+### 59. 極簡漸層桌布
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-23#image-editing-23)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#minimal-gradient-wallpaper)
 
@@ -1350,7 +1377,7 @@ Turn this photo into a calm, minimal wide 3:2 image. Keep the main subject exact
 ```
 
 <a id="image-editing-24"></a>
-### 59. 人物姿勢與環境不變的反打鏡位重繪
+### 60. 人物姿勢與環境不變的反打鏡位重繪
 
 作者 [@ai_artworkgen](https://x.com/ai_artworkgen) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-24#image-editing-24)** · [原帖](https://x.com/ai_artworkgen/status/2116217421077848340)
 
@@ -1362,13 +1389,36 @@ Turn this photo into a calm, minimal wide 3:2 image. Keep the main subject exact
 show me the reverse angle shot of this exact scene. keep the subject's position and pose identical. maintain subject, outfit, and environment consistency.
 ```
 
+<a id="image-editing-25"></a>
+### 61. 法式風衣九宮格時尚大片分鏡圖
+
+作者 [@LiEvanna85716](https://x.com/LiEvanna85716) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-25#image-editing-25)** · [原帖](https://x.com/LiEvanna85716/status/1995842040731762845)
+
+保持模特兒形象、穿搭與燈光高度一致，一次生成涵蓋遠中近與俯仰九種景別的精品分鏡。
+
+<a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-25#image-editing-25"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/image-editing-25.webp" width="480" alt="法式風衣九宮格時尚大片分鏡圖 – Nano Banana 2.1"></a>
+
+**提示詞:**
+
+```text
+Generate a 3x3 cinematic storyboard grid.  
+One consistent female model, same outfit, same lighting.  
+Theme: French high-end double-breasted trench coat.  
+Camera shots sequence:  
+Row1: ELS, LS, MLS  
+Row2: MS, MCU, CU  
+Row3: ECU (details), Low Angle Shot, High Angle Shot  
+Ultra-detailed face, natural skin texture, clear pupil highlights.  
+Premium fashion editorial tone, clean background, luxury e-commerce style.
+```
+
 <a id="posters-typography"></a>
 ## 🔤 文字、菜單與海報
 
 > 黑板菜單、報紙、招牌和海報，每個字和價格都要寫對。 · 20 則
 
 <a id="posters-typography-01"></a>
-### 60. 維也納咖啡館門口的粉筆菜單
+### 62. 維也納咖啡館門口的粉筆菜單
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-01#posters-typography-01)** · [原帖](https://x.com/EmilioSchwaiger/status/2107639572918124553)
 
@@ -1381,7 +1431,7 @@ A chalkboard menu outside a tiny Viennese café, handwritten in chalk: "Melange 
 ```
 
 <a id="posters-typography-02"></a>
-### 61. 楓糖漿淋出 SUNDAY 字樣
+### 63. 楓糖漿淋出 SUNDAY 字樣
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-02#posters-typography-02)** · [原帖](https://x.com/EmilioSchwaiger/status/2107579187888287942)
 
@@ -1394,7 +1444,7 @@ A photo of a tall stack of fluffy pancakes on a diner plate, the maple syrup dri
 ```
 
 <a id="posters-typography-03"></a>
-### 62. 四種文字的咖啡館黑板菜單
+### 64. 四種文字的咖啡館黑板菜單
 
 作者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-03#posters-typography-03)** · [原帖](https://x.com/Dheepanratnam/status/2107534300044316830)
 
@@ -1424,7 +1474,7 @@ A photo of a tall stack of fluffy pancakes on a diner plate, the maple syrup dri
 ```
 
 <a id="posters-typography-04"></a>
-### 63. 內文可讀的報紙頭版
+### 65. 內文可讀的報紙頭版
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-04#posters-typography-04)** · [原帖](https://x.com/AIWithRaza/status/2107533856601751752)
 
@@ -1437,7 +1487,7 @@ A photorealistic close-up of a printed newspaper front page lying on a wooden de
 ```
 
 <a id="posters-typography-05"></a>
-### 64. 魔法少女動畫主視覺海報
+### 66. 魔法少女動畫主視覺海報
 
 作者 [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-05#posters-typography-05)** · [原帖](https://x.com/SSSS_CRYPTOMAN/status/2107617855906975865)
 
@@ -1450,7 +1500,7 @@ A photorealistic close-up of a printed newspaper front page lying on a wooden de
 ```
 
 <a id="posters-typography-06"></a>
-### 65. 聯網搜尋後生成的發表海報
+### 67. 聯網搜尋後生成的發表海報
 
 作者 [@nicekate8888](https://x.com/nicekate8888) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-06#posters-typography-06)** · [原帖](https://x.com/nicekate8888/status/2107507607183478923)
 
@@ -1463,7 +1513,7 @@ Nano Banana 2.1 已推出，请搜索信息，并生成适合小红书的海报�
 ```
 
 <a id="posters-typography-07"></a>
-### 66. 雨夜市集裡的六種文字招牌
+### 68. 雨夜市集裡的六種文字招牌
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-07#posters-typography-07)** · [原帖](https://x.com/AIWithRaza/status/2107532529070985393)
 
@@ -1476,7 +1526,7 @@ A photorealistic night photo of a crowded street market in the rain, neon and la
 ```
 
 <a id="posters-typography-08"></a>
-### 67. 雜誌跨頁：巴黎秀場上的盆栽高訂
+### 69. 雜誌跨頁：巴黎秀場上的盆栽高訂
 
 作者 [@PElfines71321](https://x.com/PElfines71321) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-08#posters-typography-08)** · [原帖](https://x.com/PElfines71321/status/2107531113384345668)
 
@@ -1489,7 +1539,7 @@ A photorealistic night photo of a crowded street market in the rain, neon and la
 ```
 
 <a id="posters-typography-09"></a>
-### 68. 大面積留白的瑞士網格展覽海報
+### 70. 大面積留白的瑞士網格展覽海報
 
 作者 [@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-09#posters-typography-09)** · [原帖](https://x.com/ProofOfVibe_HQ/status/2107808924871389588)
 
@@ -1505,7 +1555,7 @@ Avant-garde editorial exhibition poster, 9:16 vertical. Swiss Modernism layout. 
 ```
 
 <a id="posters-typography-10"></a>
-### 69. 半張臉加由五官拼出的名字
+### 71. 半張臉加由五官拼出的名字
 
 作者 [@Emmma___0](https://x.com/Emmma___0) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-10#posters-typography-10)** · [原帖](https://x.com/Emmma___0/status/2108777847800426542)
 
@@ -1522,7 +1572,7 @@ Transform the uploaded image into a modern studio portrait. Preserve the subject
 ```
 
 <a id="posters-typography-11"></a>
-### 70. 商品圖變促銷海報
+### 72. 商品圖變促銷海報
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-11#posters-typography-11)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#turn-a-product-photo-into-a-sale-poster)
 
@@ -1539,7 +1589,7 @@ Turn this product photo into a sale poster. Keep the product unchanged and cente
 ```
 
 <a id="posters-typography-12"></a>
-### 71. 改掉促銷圖上的折扣數字
+### 73. 改掉促銷圖上的折扣數字
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-12#posters-typography-12)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#update-the-discount-on-a-promo-graphic)
 
@@ -1556,7 +1606,7 @@ Change the discount to "35% OFF" wherever it appears. Keep the typeface, colors,
 ```
 
 <a id="posters-typography-13"></a>
-### 72. 漫畫科普與 3D 隱喻四宮格海報
+### 74. 漫畫科普與 3D 隱喻四宮格海報
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-13#posters-typography-13)** · [原帖](https://x.com/Gdgtify/status/2112129130799968578)
 
@@ -1628,7 +1678,7 @@ A hybrid concept-poster for $ SUBJECT that combines infographic clarity, editori
 ```
 
 <a id="posters-typography-14"></a>
-### 73. 雙層日文與動漫少女影片縮圖
+### 75. 雙層日文與動漫少女影片縮圖
 
 作者 [@komaki_s60](https://x.com/komaki_s60) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-14#posters-typography-14)** · [原帖](https://x.com/komaki_s60/status/2112453261861191791)
 
@@ -1641,7 +1691,7 @@ A hybrid concept-poster for $ SUBJECT that combines infographic clarity, editori
 ```
 
 <a id="posters-typography-15"></a>
-### 74. 上實拍下插畫的雙拼雜誌風排版海報
+### 76. 上實拍下插畫的雙拼雜誌風排版海報
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-15#posters-typography-15)** · [原帖](https://x.com/ChillaiKalan__/status/2111332272670417236)
 
@@ -1662,7 +1712,7 @@ Avoid clutter, excessive text, distorted anatomy, inconsistent facial features, 
 ```
 
 <a id="posters-typography-16"></a>
-### 75. 棕褐拼貼與單色點綴的復古海報
+### 77. 棕褐拼貼與單色點綴的復古海報
 
 作者 [@iamrealsnow](https://x.com/iamrealsnow) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-16#posters-typography-16)** · [原帖](https://x.com/iamrealsnow/status/2109137161828401408)
 
@@ -1681,7 +1731,7 @@ Vintage travel poster, tall portrait 4:5. Sand-colored aged paper with grain and
 ```
 
 <a id="posters-typography-17"></a>
-### 76. 生活攝影無縫轉淡彩手繪的直式海報
+### 78. 生活攝影無縫轉淡彩手繪的直式海報
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-17#posters-typography-17)** · [原帖](https://x.com/saniaspeaks_/status/2113118463824671218)
 
@@ -1706,7 +1756,7 @@ Do not introduce unnecessary text, dramatic borders, oversaturated colors, visua
 ```
 
 <a id="posters-typography-18"></a>
-### 77. 實拍過渡到水彩插畫的雜誌海報範本
+### 79. 實拍過渡到水彩插畫的雜誌海報範本
 
 作者 [@Aqsahere_](https://x.com/Aqsahere_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-18#posters-typography-18)** · [原帖](https://x.com/Aqsahere_/status/2113482539570716831)
 
@@ -1731,7 +1781,7 @@ Avoid visual clutter, excessive typography, thick borders, harsh saturation, dis
 ```
 
 <a id="posters-typography-19"></a>
-### 78. 2D 漫畫頁長出 3D 黏土微縮
+### 80. 2D 漫畫頁長出 3D 黏土微縮
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-19#posters-typography-19)** · [原帖](https://x.com/Gdgtify/status/2109953794931134838)
 
@@ -1768,7 +1818,7 @@ SEMANTIC_VARIABLES (AI infers from {{SUBJECT}}):
 ```
 
 <a id="posters-typography-21"></a>
-### 79. 拍立得照片：影子演出了內心隱藏的願望
+### 81. 拍立得照片：影子演出了內心隱藏的願望
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-21#posters-typography-21)** · [原帖](https://x.com/AIWithRaza/status/2107548877629088059)
 
@@ -1799,10 +1849,10 @@ Negative: No extra subjects or props, no colored or detailed shadows, no glow or
 <a id="portrait-photography"></a>
 ## 📷 人像與攝影
 
-> 手機隨拍、時裝大片和底片人像，部分會鎖定參考照片裡的臉。 · 37 則
+> 手機隨拍、時裝大片和底片人像，部分會鎖定參考照片裡的臉。 · 39 則
 
 <a id="portrait-photography-01"></a>
-### 80. 未修圖的 UGC 創作者 Jess
+### 82. 未修圖的 UGC 創作者 Jess
 
 作者 [@jackson99ai](https://x.com/jackson99ai) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-01#portrait-photography-01)** · [原帖](https://x.com/jackson99ai/status/2107636549927985231)
 
@@ -1815,7 +1865,7 @@ Character: Jess, 26, UGC content creator, authentic smartphone-camera realism, n
 ```
 
 <a id="portrait-photography-02"></a>
-### 81. 劇情廣告裡的母親 Ana
+### 83. 劇情廣告裡的母親 Ana
 
 作者 [@jackson99ai](https://x.com/jackson99ai) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-02#portrait-photography-02)** · [原帖](https://x.com/jackson99ai/status/2107636141109153812)
 
@@ -1828,7 +1878,7 @@ Character: Ana, 38, Brazilian mother, realistic photographic, for an emotional d
 ```
 
 <a id="portrait-photography-03"></a>
-### 82. 直閃街拍：大口吃麵的女生
+### 84. 直閃街拍：大口吃麵的女生
 
 作者 [@hardik_lut83675](https://x.com/hardik_lut83675) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-03#portrait-photography-03)** · [原帖](https://x.com/hardik_lut83675/status/2107577134919127195)
 
@@ -1887,7 +1937,7 @@ Character: Ana, 38, Brazilian mother, realistic photographic, for an emotional d
 ```
 
 <a id="portrait-photography-04"></a>
-### 83. 拿骷髏滑板的街頭人像
+### 85. 拿骷髏滑板的街頭人像
 
 作者 [@dreamydigiarts](https://x.com/dreamydigiarts) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-04#portrait-photography-04)** · [原帖](https://x.com/dreamydigiarts/status/2107561535531016504)
 
@@ -1916,7 +1966,7 @@ Style Details: High-resolution photography with vibrant colors and a modern stre
 ```
 
 <a id="portrait-photography-05"></a>
-### 84. 秋日人行道上的紅裙紅帽
+### 86. 秋日人行道上的紅裙紅帽
 
 作者 [@dreamydigiarts](https://x.com/dreamydigiarts) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-05#portrait-photography-05)** · [原帖](https://x.com/dreamydigiarts/status/2107547341851070950)
 
@@ -1941,7 +1991,7 @@ Lighting: Bright natural sunlight streaming from above through the branches crea
 ```
 
 <a id="portrait-photography-06"></a>
-### 85. 夜晚澀谷路口的四人合照
+### 87. 夜晚澀谷路口的四人合照
 
 作者 [@Yuupapa_free](https://x.com/Yuupapa_free) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-06#portrait-photography-06)** · [原帖](https://x.com/Yuupapa_free/status/2107644949730869493)
 
@@ -1963,7 +2013,7 @@ Lighting: Bright natural sunlight streaming from above through the branches crea
 ```
 
 <a id="portrait-photography-07"></a>
-### 86. 廢棄鬼屋裡的隨手自拍
+### 88. 廢棄鬼屋裡的隨手自拍
 
 作者 [@blitast_studio](https://x.com/blitast_studio) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-07#portrait-photography-07)** · [原帖](https://x.com/blitast_studio/status/2107588543493329088)
 
@@ -1976,7 +2026,7 @@ Lighting: Bright natural sunlight streaming from above through the branches crea
 ```
 
 <a id="portrait-photography-08"></a>
-### 87. 加油站冷藏櫃旁的夜間人像
+### 89. 加油站冷藏櫃旁的夜間人像
 
 作者 [@DanjiTosaka](https://x.com/DanjiTosaka) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-08#portrait-photography-08)** · [原帖](https://x.com/DanjiTosaka/status/2107551234366537916)
 
@@ -1991,7 +2041,7 @@ A photorealistic full-length side profile of a tall young Korean woman with a sl
 ```
 
 <a id="portrait-photography-09"></a>
-### 88. 俯拍斑馬線街頭穿搭
+### 90. 俯拍斑馬線街頭穿搭
 
 作者 [@hardik_lut83675](https://x.com/hardik_lut83675) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-09#portrait-photography-09)** · [原帖](https://x.com/hardik_lut83675/status/2108332864999661910)
 
@@ -2075,7 +2125,7 @@ A photorealistic full-length side profile of a tall young Korean woman with a sl
 ```
 
 <a id="portrait-photography-10"></a>
-### 89. 80 年代奇幻電影裡的金髮女巫
+### 91. 80 年代奇幻電影裡的金髮女巫
 
 作者 [@nonameoasis](https://x.com/nonameoasis) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-10#portrait-photography-10)** · [原帖](https://x.com/nonameoasis/status/2108234166114341071)
 
@@ -2090,7 +2140,7 @@ hq quality film scene of a classic blonde witch. 1980s fantasy film, 35 mm film 
 ```
 
 <a id="portrait-photography-11"></a>
-### 90. 上傳照片做明暗對照特寫
+### 92. 上傳照片做明暗對照特寫
 
 作者 [@rovvmut_](https://x.com/rovvmut_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-11#portrait-photography-11)** · [原帖](https://x.com/rovvmut_/status/2107691827323392159)
 
@@ -2105,7 +2155,7 @@ A hyper-realistic, 8K resolution cinematic close-up portrait of the person in th
 ```
 
 <a id="portrait-photography-12"></a>
-### 91. 扶桑花叢中的底片人像
+### 93. 扶桑花叢中的底片人像
 
 作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-12#portrait-photography-12)** · [原帖](https://x.com/ZaraIrahh/status/2107705937012142393)
 
@@ -2144,7 +2194,7 @@ center part, middle part, ribbons, bows, headwear, hat, full body, waist-down, s
 ```
 
 <a id="portrait-photography-13"></a>
-### 92. 台階上綁馬尾的 iPhone 閃光抓拍
+### 94. 台階上綁馬尾的 iPhone 閃光抓拍
 
 作者 [@MahiraEhan](https://x.com/MahiraEhan) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-13#portrait-photography-13)** · [原帖](https://x.com/MahiraEhan/status/2107702956258685009)
 
@@ -2185,7 +2235,7 @@ Do not use 8K, ultra sharp, HDR, beauty filters, airbrushing, plastic skin, arti
 ```
 
 <a id="portrait-photography-14"></a>
-### 93. 黑白圓窗構圖：混凝土樓梯人像
+### 95. 黑白圓窗構圖：混凝土樓梯人像
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-14#portrait-photography-14)** · [原帖](https://x.com/ChillaiKalan__/status/2107688620081738000)
 
@@ -2204,7 +2254,7 @@ Shot on an 85mm f/1.4 portrait lens, shallow depth of field, the stairs, handrai
 ```
 
 <a id="portrait-photography-15"></a>
-### 94. 車外後照鏡裡的 60 年代時裝照
+### 96. 車外後照鏡裡的 60 年代時裝照
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-15#portrait-photography-15)** · [原帖](https://x.com/mehvishs25/status/2107858748882690121)
 
@@ -2231,7 +2281,7 @@ The overall mood should feel chic, nostalgic, elegant, and slightly mysterious �
 ```
 
 <a id="portrait-photography-16"></a>
-### 95. 可替換變數的高階主管肖像範本
+### 97. 可替換變數的高階主管肖像範本
 
 作者 [@westkast](https://x.com/westkast) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-16#portrait-photography-16)** · [原帖](https://x.com/westkast/status/2107911336298500547)
 
@@ -2249,7 +2299,7 @@ Change the words between brackets.
 ```
 
 <a id="portrait-photography-17"></a>
-### 96. 藍橙電影光下的捲髮鬍子男
+### 98. 藍橙電影光下的捲髮鬍子男
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-17#portrait-photography-17)** · [原帖](https://x.com/iamsofiaijaz/status/2108033000432906246)
 
@@ -2262,7 +2312,7 @@ Photorealistic cinematic portrait of a handsome adult man with thick, naturally 
 ```
 
 <a id="portrait-photography-18"></a>
-### 97. 雲海白玉台上的東方仙女
+### 99. 雲海白玉台上的東方仙女
 
 作者 [@hiwise_aigc](https://x.com/hiwise_aigc) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-18#portrait-photography-18)** · [原帖](https://x.com/hiwise_aigc/status/2107874526050890003)
 
@@ -2282,7 +2332,7 @@ Photorealistic cinematic portrait of a handsome adult man with thick, naturally 
 ```
 
 <a id="portrait-photography-19"></a>
-### 98. 同一張臉的日系底片寫真
+### 100. 同一張臉的日系底片寫真
 
 作者 [@Tomw852](https://x.com/Tomw852) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-19#portrait-photography-19)** · [原帖](https://x.com/Tomw852/status/2108357829153132776)
 
@@ -2301,7 +2351,7 @@ Photorealistic cinematic portrait of a handsome adult man with thick, naturally 
 ```
 
 <a id="portrait-photography-20"></a>
-### 99. 窗光下拉坯的老陶藝師
+### 101. 窗光下拉坯的老陶藝師
 
 作者 [@BernieCheuinbf](https://x.com/BernieCheuinbf) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-20#portrait-photography-20)** · [原帖](https://x.com/BernieCheuinbf/status/2108198584231358468)
 
@@ -2314,7 +2364,7 @@ Ultra-realistic cinematic portrait: an elderly Asian ceramic artist sitting in a
 ```
 
 <a id="portrait-photography-21"></a>
-### 100. 鈷藍圓環布景裡的白金短髮
+### 102. 鈷藍圓環布景裡的白金短髮
 
 作者 [@Emmma___0](https://x.com/Emmma___0) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-21#portrait-photography-21)** · [原帖](https://x.com/Emmma___0/status/2109146295252459682)
 
@@ -2345,7 +2395,7 @@ Vertical portrait composition, 2:3 aspect ratio.
 ```
 
 <a id="portrait-photography-22"></a>
-### 101. 90 年代咖啡館魚眼鏡面自拍
+### 103. 90 年代咖啡館魚眼鏡面自拍
 
 作者 [@TheVirtualMuse](https://x.com/TheVirtualMuse) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-22#portrait-photography-22)** · [原帖](https://x.com/TheVirtualMuse/status/2108762311251116034)
 
@@ -2376,7 +2426,7 @@ FINAL LOOK: A beautiful, effortlessly candid vintage café mirror selfie that lo
 ```
 
 <a id="portrait-photography-23"></a>
-### 102. 抱巨型花束的奢華時裝照
+### 104. 抱巨型花束的奢華時裝照
 
 作者 [@TheVirtualMuse](https://x.com/TheVirtualMuse) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-23#portrait-photography-23)** · [原帖](https://x.com/TheVirtualMuse/status/2109224903732089215)
 
@@ -2475,7 +2525,7 @@ Aspect Ratio: 9:16 vertical.
 ```
 
 <a id="portrait-photography-24"></a>
-### 103. 低鏡位黑白格紋西裝男裝人像
+### 105. 低鏡位黑白格紋西裝男裝人像
 
 作者 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-24#portrait-photography-24)** · [原帖](https://x.com/harboriis/status/2112907381470539803)
 
@@ -2500,7 +2550,7 @@ Important: Maintain a natural, unretouched appearance. Avoid exaggerated facial 
 ```
 
 <a id="portrait-photography-25"></a>
-### 104. 熱帶玻璃溫室裡被龜背芋遮擋的人像
+### 106. 熱帶玻璃溫室裡被龜背芋遮擋的人像
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-25#portrait-photography-25)** · [原帖](https://x.com/bmx_ai13/status/2114613454292283394)
 
@@ -2513,7 +2563,7 @@ Inside a hyper realistic, lush botanical conservatory. Face is partially obscure
 ```
 
 <a id="portrait-photography-26"></a>
-### 105. 百葉窗晨光下的珍珠眼罩時尚照
+### 107. 百葉窗晨光下的珍珠眼罩時尚照
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-26#portrait-photography-26)** · [原帖](https://x.com/bmx_ai13/status/2115259504862597255)
 
@@ -2526,7 +2576,7 @@ A 2026 high fashion editorial morning portrait of a Gen Z Korean female model we
 ```
 
 <a id="portrait-photography-27"></a>
-### 106. 酒紅緞面高領禮服回眸美妝寫真
+### 108. 酒紅緞面高領禮服回眸美妝寫真
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-27#portrait-photography-27)** · [原帖](https://x.com/MissDelulu9/status/2109630710642528421)
 
@@ -2549,7 +2599,7 @@ Photography style: Luxury beauty campaign, Vogue-inspired editorial photography,
 ```
 
 <a id="portrait-photography-28"></a>
-### 107. 參考圖暗室：一束細光照亮雙眼
+### 109. 參考圖暗室：一束細光照亮雙眼
 
 作者 [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-28#portrait-photography-28)** · [原帖](https://x.com/Faeiz4Ai/status/2120108002648694809)
 
@@ -2568,7 +2618,7 @@ FOCUS: Extreme close-up emphasizing the natural beauty of the eyes, intricate ir
 ```
 
 <a id="portrait-photography-29"></a>
-### 108. 日落天台穿著炭灰大衣的男裝人像
+### 110. 日落天台穿著炭灰大衣的男裝人像
 
 作者 [@pictsbyai](https://x.com/pictsbyai) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-29#portrait-photography-29)** · [原帖](https://x.com/pictsbyai/status/2114270237004628019)
 
@@ -2583,7 +2633,7 @@ A candid, medium-full editorial photograph of a confident young handsome male mo
 ```
 
 <a id="portrait-photography-30"></a>
-### 109. 羅紋毛帽與亮紅色拉鍊夾克棚拍人像
+### 111. 羅紋毛帽與亮紅色拉鍊夾克棚拍人像
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-30#portrait-photography-30)** · [原帖](https://x.com/harboriis/status/2116049356562587715)
 
@@ -2614,7 +2664,7 @@ Important Details: Maintain natural facial proportions, realistic wavy hair, det
 ```
 
 <a id="portrait-photography-31"></a>
-### 110. 真人與同款 2D Q版小人互動合照
+### 112. 真人與同款 2D Q版小人互動合照
 
 作者 [@July_AI_Creator](https://x.com/July_AI_Creator) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-31#portrait-photography-31)** · [原帖](https://x.com/July_AI_Creator/status/2112838116532953568)
 
@@ -2653,7 +2703,7 @@ Important Details: Maintain natural facial proportions, realistic wavy hair, det
 ```
 
 <a id="portrait-photography-32"></a>
-### 111. 林間夕陽下靠樹讀書的田園風人像
+### 113. 林間夕陽下靠樹讀書的田園風人像
 
 作者 [@TheVirtualMuse](https://x.com/TheVirtualMuse) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-32#portrait-photography-32)** · [原帖](https://x.com/TheVirtualMuse/status/2110737749733195788)
 
@@ -2718,7 +2768,7 @@ Extremely beautiful yet believable, emotionally captivating, naturally elegant, 
 ```
 
 <a id="portrait-photography-33"></a>
-### 112. 紅橘光影圓墨鏡男士九宮格人像
+### 114. 紅橘光影圓墨鏡男士九宮格人像
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-33#portrait-photography-33)** · [原帖](https://x.com/iamsofiaijaz/status/2107778017401647325)
 
@@ -2740,7 +2790,7 @@ Option 3: Profile / Looking Away Pose
 ```
 
 <a id="portrait-photography-34"></a>
-### 113. 酒紅與沙金煙霧環繞的側身參考圖人像
+### 115. 酒紅與沙金煙霧環繞的側身參考圖人像
 
 作者 [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-34#portrait-photography-34)** · [原帖](https://x.com/Faeiz4Ai/status/2115359737654988865)
 
@@ -2757,7 +2807,7 @@ STRICT IDENTITY LOCK: No facial changes, no wardrobe or accessory alterations, n
 ```
 
 <a id="portrait-photography-35"></a>
-### 114. 冷調漸層背景下的墨鏡側影寫真
+### 116. 冷調漸層背景下的墨鏡側影寫真
 
 作者 [@weiinberg](https://x.com/weiinberg) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-35#portrait-photography-35)** · [原帖](https://x.com/weiinberg/status/2112776041064476736)
 
@@ -2770,7 +2820,7 @@ MINIMALIST MODERN LUXURY CAMPAIGN, FEMALE  MODEL as in <<<image_1>>> IN PROFILE,
 ```
 
 <a id="portrait-photography-36"></a>
-### 115. 貼著淡紫眼膜喝冰咖啡的對鏡自拍
+### 117. 貼著淡紫眼膜喝冰咖啡的對鏡自拍
 
 作者 [@Emmma___0](https://x.com/Emmma___0) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-36#portrait-photography-36)** · [原帖](https://x.com/Emmma___0/status/2116021471957201018)
 
@@ -2783,7 +2833,7 @@ Create an aesthetic, close-up mirror selfie of a young woman. She has long, beau
 ```
 
 <a id="portrait-photography-37"></a>
-### 116. 紅色連帽夾克配琥珀圓墨鏡的仰拍人像
+### 118. 紅色連帽夾克配琥珀圓墨鏡的仰拍人像
 
 作者 [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-37#portrait-photography-37)** · [原帖](https://x.com/Faeiz4Ai/status/2120764072652087579)
 
@@ -2807,13 +2857,155 @@ PHOTOGRAPHY: Ultra-realistic cinematic fashion photography, natural skin texture
 STRICT RULE: The reference image controls facial identity exclusively. Never change, replace, or reinterpret the subject's identity.
 ```
 
+<a id="portrait-photography-38"></a>
+### 119. JSON韓系偶像美妝近景人像
+
+作者 [@IamEmily2050](https://x.com/IamEmily2050) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-38#portrait-photography-38)** · [原帖](https://x.com/IamEmily2050/status/1985682978182480251)
+
+以結構化 JSON 精細鎖定柔光美妝打光、水光肌理、俏皮微吐舌神態與 85mm 特寫構圖。
+
+<a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-38#portrait-photography-38"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/portrait-photography-38.webp" width="320" alt="JSON韓系偶像美妝近景人像 – Nano Banana 2.1"></a>
+
+**提示詞:**
+
+```text
+{
+    "style_mode": "raw_photoreal_high_fidelity",
+    "look": "K-Pop idol aesthetic, flawless complexion, high-resolution digital photography, trendy",
+    "camera": {
+      "vantage": "slightly high angle (selfie perspective), direct address",
+      "framing": "extreme close-up (ECU), tight framing on the face and shoulders",
+      "lens_behavior": "portrait lens (e.g., 85mm prime), extremely shallow depth of field (DoF), sharp focus on the eyes",
+      "sensor_quality": "high fidelity, no digital noise"
+    }
+  },
+  "scene": {
+    "environment": {
+      "setting": "indoor studio or simple interior",
+      "lighting": "soft, even beauty lighting (e.g., large softbox or beauty dish), minimizing shadows, creating clear catchlights in the eyes, emphasizing glossy highlights"
+    },
+    "subject": {
+      "description": "young East Asian female, K-Pop idol styling",
+      "hair": "long, dark brown, wavy, glossy finish",
+      "expression": {
+        "mood": "playful, confident, slightly sultry",
+        "action": "looking directly into the lens, mouth slightly open, tongue slightly sticking out over the lower lip"
+      },
+      "makeup": {
+        "style": "contemporary K-beauty trends",
+        "complexion": "flawless, 'glass skin' effect, dewy/glossy finish, realistic micro-texture",
+        "cheeks": "rosy blush, high application",
+        "lips": "glossy, pink tint"
+      },
+      "attire": {
+        "top": "grey pinstriped halter top, structured design",
+        "details": "white contrasting collar lapel with silver snap buttons and circular metal hardware"
+      },
+      "accessories": {
+        "hair_clip": "decorative silver/rhinestone clip on her left side",
+        "earrings": "dangling silver earrings (heart motif)"
+      }
+    },
+    "background": {
+      "description": "plain, neutral grey or white wall, blurred (bokeh)"
+    }
+  },
+  "aesthetic_controls": {
+    "render_intent": "high-quality digital photograph suitable for promotional material or social media",
+    "material_fidelity": [
+      "realistic skin micro-texture (pores, gloss, makeup interaction)",
+      "individual hair strand detail",
+      "fabric texture of the pinstripe material",
+      "metallic shine of accessories"
+    ],
+    "color_grade": {
+      "overall": "neutral, slightly warm, vibrant skin tones, high clarity",
+      "contrast": "balanced"
+    }
+  },
+  "negative_prompt": {
+    "forbidden_elements": ["skin imperfections", "blemishes", "wrinkles", "harsh shadows", "textured/matte skin", "dry lips", "outdoor setting", "distorted features", "motion blur", "digital artifacts"],
+    "forbidden_style": ["anime", "painting", "illustration", "CGI render", "low resolution", "gritty realism", "vintage photography", "uncanny valley", "overly airbrushed/plastic skin"]
+  }
+}
+```
+
+<a id="portrait-photography-39"></a>
+### 120. 金屬細框眼鏡清冷回眸棚拍肖像
+
+作者 [@qisi_ai](https://x.com/qisi_ai) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-39#portrait-photography-39)** · [原帖](https://x.com/qisi_ai/status/1999375955622789516)
+
+十段式細化人像指令，塑造清冷疏離回眸、奶油通透膚感與淺粉灰極簡柔霧影調。
+
+<a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-39#portrait-photography-39"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/portrait-photography-39.webp" width="320" alt="金屬細框眼鏡清冷回眸棚拍肖像 – Nano Banana 2.1"></a>
+
+**提示詞:**
+
+```text
+一、画面主题
+1 人物类型：年轻女性单人半身近景肖像
+2 姿态视角：侧身回眸，肩背朝向镜头外侧，头部微转看向镜头
+3 取景范围：头部到上背部与肩部，人物占画面主体，留少量背景空间
+4 画面比例：竖幅，人物略偏左，眼睛位于上三分线附近
+
+二、五官与表情
+1 表情气质：清冷克制，略带疏离感，不露齿
+2 眼部特征：大眼比例，睫毛清晰，眼神聚焦镜头，眼下轻微卧蚕与柔和阴影
+3 唇部特征：饱满水润，边缘柔和，带明显高光与果冻质感
+4 肤感特征：极致细腻平滑，毛孔弱化，整体偏白净通透
+
+三、妆容风格
+1 底妆：高遮瑕与柔雾磨皮结合，局部保留自然高光
+2 腮红：从颧骨到眼下扩散的粉色晕染，轻薄但可见
+3 眼妆：细致上眼线与自然加深眼尾，浅棕灰系过渡，整体干净
+4 唇妆：粉豆沙到浅玫瑰的渐变，叠加强光泽感
+
+四、发型与配饰
+1 发型：深色直发，低马尾或低位扎发，头顶蓬松自然
+2 刘海：中分，细碎发丝垂落两侧贴近脸颊
+3 眼镜：金属细框透明镜片，椭圆偏方的镜框，镜腿有金属装饰
+4 耳饰：耳廓位置小型耳钉，低调点缀
+
+五、服装与肌肤细节
+1 服装：红色细肩带，露背设计，肩带在画面右侧清晰可见
+2 皮肤光泽：肩背处有柔和反光，呈现细腻奶油肌质感
+
+六、光线与影调
+1 主光方向：左前上方柔光，覆盖面大，阴影非常软
+2 补光：正前方弱补光，压低对比度，使面部几乎无硬阴影
+3 高光控制：鼻梁、上唇、下唇与眼镜边缘有小面积亮点高光
+4 整体影调：低对比、柔雾感、层次细腻，暗部不死黑
+
+七、背景与环境
+1 背景：纯净单色浅粉灰渐变墙面，无纹理无杂物
+2 景深：背景强虚化或本身极简，使人物轮廓更突出
+3 氛围：干净、静谧、带轻微甜冷感
+
+八、镜头与画面质感模拟
+1 焦距感觉：中长焦近景压缩感，脸部比例自然不夸张
+2 景深表现：眼睛清晰，耳后与背景明显虚化
+3 清晰度：五官边缘清晰但不过锐，整体偏柔
+4 噪点：几乎无颗粒，呈现干净的商业人像质感
+
+九、后期处理要点
+1 磨皮：强但自然，保留少量面部结构与阴影过渡
+2 色彩：整体偏冷白肤色，腮红与唇色偏粉，红肩带饱和但不过分
+3 光晕：轻微柔光扩散效果，让高光更圆润
+4 统一性：控制对比与锐度，保持通透、柔和、清洁的画面一致性
+
+十、反向提示词
+1 画面问题：过度锐化、强对比、硬阴影、背景杂乱、噪点颗粒明显
+2 人物问题：夸张表情、露齿大笑、皮肤粗糙毛孔明显、油光满面、脸部畸变
+3 风格偏离：浓重舞台妆、强烈复古色偏、复杂服饰、夸张饰品、强烈环境光源干扰
+```
+
 <a id="illustration-art"></a>
 ## 🎨 插畫與藝術
 
 > 角色設定、漫畫、繪本生物、刺繡、紙藝和視錯覺。 · 28 則
 
 <a id="illustration-art-01"></a>
-### 117. 只有一張臉的無頭三視圖設定
+### 121. 只有一張臉的無頭三視圖設定
 
 作者 [@jackson99ai](https://x.com/jackson99ai) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-01#illustration-art-01)** · [原帖](https://x.com/jackson99ai/status/2107635724480610563)
 
@@ -2826,7 +3018,7 @@ Wide 16:9 character model sheet in HEADLESS TURNAROUND layout. Left third: ONE l
 ```
 
 <a id="illustration-art-02"></a>
-### 118. 月夜湖邊的毛茸茸天蛾人
+### 122. 月夜湖邊的毛茸茸天蛾人
 
 作者 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-02#illustration-art-02)** · [原帖](https://x.com/heathergreen/status/2107591740647416041)
 
@@ -2839,7 +3031,7 @@ An adorably cute Mothman cryptid creature with soft, fluffy details and oversize
 ```
 
 <a id="illustration-art-03"></a>
-### 119. 纏滿彩燈的聖誕小恐龍
+### 123. 纏滿彩燈的聖誕小恐龍
 
 作者 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-03#illustration-art-03)** · [原帖](https://x.com/heathergreen/status/2107577675304853789)
 
@@ -2852,7 +3044,7 @@ A cute green dinosaur wearing a Santa hat is sitting and tangled in colorful Chr
 ```
 
 <a id="illustration-art-04"></a>
-### 120. 身影化作迷宮的哲學家紙鈔
+### 124. 身影化作迷宮的哲學家紙鈔
 
 作者 [@ibexdream](https://x.com/ibexdream) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-04#illustration-art-04)** · [原帖](https://x.com/ibexdream/status/2107520949557875182)
 
@@ -2867,7 +3059,7 @@ Copperplate engraving, muted ivory stock, deep navy and fluorescent coral inks, 
 ```
 
 <a id="illustration-art-05"></a>
-### 121. 鸚鵡螺殼裡的人類歷史
+### 125. 鸚鵡螺殼裡的人類歷史
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-05#illustration-art-05)** · [原帖](https://x.com/AIWithRaza/status/2107539621169016910)
 
@@ -2880,7 +3072,7 @@ A breathtaking macro photograph of a chambered nautilus shell cut in half, resti
 ```
 
 <a id="illustration-art-06"></a>
-### 122. 同樣四個角色的四格漫畫
+### 126. 同樣四個角色的四格漫畫
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-06#illustration-art-06)** · [原帖](https://x.com/AIWithRaza/status/2107534561685221433)
 
@@ -2893,7 +3085,7 @@ A 4-panel comic strip in a clean modern style. The same four characters appear i
 ```
 
 <a id="illustration-art-07"></a>
-### 123. 顏料管擠出四幅浮雕畫
+### 127. 顏料管擠出四幅浮雕畫
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-07#illustration-art-07)** · [原帖](https://x.com/Gdgtify/status/2108132040474280332)
 
@@ -2910,7 +3102,7 @@ Output: 2x2 grid, each grid with a different painting
 ```
 
 <a id="illustration-art-08"></a>
-### 124. 2×2 網格的線場視錯覺
+### 128. 2×2 網格的線場視錯覺
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-08#illustration-art-08)** · [原帖](https://x.com/Gdgtify/status/2108231697171169618)
 
@@ -2973,7 +3165,7 @@ maximize(
 ```
 
 <a id="illustration-art-09"></a>
-### 125. 月夜森林裡的發光蘑菇
+### 129. 月夜森林裡的發光蘑菇
 
 作者 [@Shinebynous](https://x.com/Shinebynous) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-09#illustration-art-09)** · [原帖](https://x.com/Shinebynous/status/2108096230211412085)
 
@@ -2986,7 +3178,7 @@ Mysterious mushroom-shaped creatures, glowing pink spores, a fantasy forest sett
 ```
 
 <a id="illustration-art-10"></a>
-### 126. 刺繡雪山夜行列車
+### 130. 刺繡雪山夜行列車
 
 作者 [@Aki_LIG](https://x.com/Aki_LIG) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-10#illustration-art-10)** · [原帖](https://x.com/Aki_LIG/status/2107842447577321841)
 
@@ -2999,7 +3191,7 @@ An exquisite original hand-embroidered textile artwork photographed in rich macr
 ```
 
 <a id="illustration-art-11"></a>
-### 127. 銀河湖面上的少女與極光蓮花
+### 131. 銀河湖面上的少女與極光蓮花
 
 作者 [@ryoiwa24](https://x.com/ryoiwa24) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-11#illustration-art-11)** · [原帖](https://x.com/ryoiwa24/status/2107776204766134593)
 
@@ -3014,7 +3206,7 @@ An exquisite original hand-embroidered textile artwork photographed in rich macr
 ```
 
 <a id="illustration-art-12"></a>
-### 128. 帶 HUD 的城堡建造遊戲畫面
+### 132. 帶 HUD 的城堡建造遊戲畫面
 
 作者 [@LeeLeepenkman](https://x.com/LeeLeepenkman) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-12#illustration-art-12)** · [原帖](https://x.com/LeeLeepenkman/status/2107707838365872365)
 
@@ -3027,7 +3219,7 @@ game where you design fortresses nice cool aesthetic peaceful nice castle nice g
 ```
 
 <a id="illustration-art-13"></a>
-### 129. 大腳怪掌心的小黃鳥
+### 133. 大腳怪掌心的小黃鳥
 
 作者 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-13#illustration-art-13)** · [原帖](https://x.com/heathergreen/status/2107954121550750088)
 
@@ -3040,7 +3232,7 @@ An adorably cute, gentle Bigfoot peeks playfully from behind a moss-covered tree
 ```
 
 <a id="illustration-art-14"></a>
-### 130. 景泰藍與金絲的極繁渾天儀
+### 134. 景泰藍與金絲的極繁渾天儀
 
 作者 [@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-14#illustration-art-14)** · [原帖](https://x.com/ProofOfVibe_HQ/status/2107808924871389588)
 
@@ -3056,7 +3248,7 @@ Maximalist imperial mechanical armillary sphere sculpture, 9:16 vertical poster.
 ```
 
 <a id="illustration-art-15"></a>
-### 131. 綠色帽T的幾何時裝插畫
+### 135. 綠色帽T的幾何時裝插畫
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-15#illustration-art-15)** · [原帖](https://x.com/ChillaiKalan__/status/2109123213351632977)
 
@@ -3071,7 +3263,7 @@ Use a warm ivory background with plenty of negative space, soft ground shadows, 
 ```
 
 <a id="illustration-art-16"></a>
-### 132. 掌心上的角色主題秋日微縮娃娃屋
+### 136. 掌心上的角色主題秋日微縮娃娃屋
 
 作者 [@OoChihiroOO](https://x.com/OoChihiroOO) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-16#illustration-art-16)** · [原帖](https://x.com/OoChihiroOO/status/2113056534397956149)
 
@@ -3094,7 +3286,7 @@ Use a warm ivory background with plenty of negative space, soft ground shadows, 
 ```
 
 <a id="illustration-art-17"></a>
-### 133. 麥克筆手繪：手捧秋日熱飲陶杯
+### 137. 麥克筆手繪：手捧秋日熱飲陶杯
 
 作者 [@heathergreen](https://x.com/heathergreen) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-17#illustration-art-17)** · [原帖](https://x.com/heathergreen/status/2114886547958804844)
 
@@ -3111,7 +3303,7 @@ Drawn entirely with alcohol art markers on lightly textured paper, featuring bol
 ```
 
 <a id="illustration-art-18"></a>
-### 134. 霧面 3D 俯拍：秋日南瓜與楓葉靜物
+### 138. 霧面 3D 俯拍：秋日南瓜與楓葉靜物
 
 作者 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-18#illustration-art-18)** · [原帖](https://x.com/heathergreen/status/2115247182060380565)
 
@@ -3130,7 +3322,7 @@ Straight-down overhead camera angle, evenly distributed composition, soft cinema
 ```
 
 <a id="illustration-art-19"></a>
-### 135. 撞色印花穿搭的 3D 剪紙風時裝插畫
+### 139. 撞色印花穿搭的 3D 剪紙風時裝插畫
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-19#illustration-art-19)** · [原帖](https://x.com/ChillaiKalan__/status/2109534297367724221)
 
@@ -3143,7 +3335,7 @@ Create a high-end editorial fashion illustration of a stylish woman wearing a bo
 ```
 
 <a id="illustration-art-20"></a>
-### 136. 墨鏡手提包的立體剪紙時尚插畫
+### 140. 墨鏡手提包的立體剪紙時尚插畫
 
 作者 [@Tech_Apex0](https://x.com/Tech_Apex0) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-20#illustration-art-20)** · [原帖](https://x.com/Tech_Apex0/status/2109687049666347113)
 
@@ -3156,7 +3348,7 @@ Create a high-end editorial fashion illustration of a stylish woman wearing a bo
 ```
 
 <a id="illustration-art-21"></a>
-### 137. 大頭比例複合媒材繪本角色與動物範本
+### 141. 大頭比例複合媒材繪本角色與動物範本
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-21#illustration-art-21)** · [原帖](https://x.com/MissDelulu9/status/2112461761266032799)
 
@@ -3169,7 +3361,7 @@ Extreme close-up mixed-media storybook illustration of [HUMAN] with [ANIMAL] bes
 ```
 
 <a id="illustration-art-22"></a>
-### 138. 並肩指向鏡頭的雙人幾何時裝插畫
+### 142. 並肩指向鏡頭的雙人幾何時裝插畫
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-22#illustration-art-22)** · [原帖](https://x.com/saniaspeaks_/status/2110940513209549117)
 
@@ -3196,7 +3388,7 @@ No coffee cup, no drink, no object in the left girl's free hand, no extra people
 ```
 
 <a id="illustration-art-23"></a>
-### 139. 披風造型的繪本三隻小動物角色
+### 143. 披風造型的繪本三隻小動物角色
 
 作者 [@iamrealsnow](https://x.com/iamrealsnow) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-23#illustration-art-23)** · [原帖](https://x.com/iamrealsnow/status/2113141068929826897)
 
@@ -3216,7 +3408,7 @@ A cute cream-colored rabbit character with tall ears, wearing a simple plum cape
 ```
 
 <a id="illustration-art-25"></a>
-### 140. 背負浮空電影製片島的星空巨龜
+### 144. 背負浮空電影製片島的星空巨龜
 
 作者 [@wilzap](https://x.com/wilzap) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-25#illustration-art-25)** · [原帖](https://x.com/wilzap/status/2112169111291908222)
 
@@ -3229,7 +3421,7 @@ A stylized 3D cartoon fantasy scene of a giant ancient sea turtle swimming throu
 ```
 
 <a id="illustration-art-26"></a>
-### 141. 白金長髮少女的厚塗日漫設定與表情表
+### 145. 白金長髮少女的厚塗日漫設定與表情表
 
 作者 [@0xjaimes_](https://x.com/0xjaimes_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-26#illustration-art-26)** · [原帖](https://x.com/0xjaimes_/status/2109529856731935196)
 
@@ -3282,7 +3474,7 @@ STRICT CONSISTENCY RULES
 ```
 
 <a id="illustration-art-28"></a>
-### 142. 頭頂落葉的鉛筆水彩小貓頭鷹
+### 146. 頭頂落葉的鉛筆水彩小貓頭鷹
 
 作者 [@heathergreen](https://x.com/heathergreen) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-28#illustration-art-28)** · [原帖](https://x.com/heathergreen/status/2115609565324845383)
 
@@ -3295,7 +3487,7 @@ A charming hand-drawn owl perched on a delicate branch, gazing upward as a singl
 ```
 
 <a id="illustration-art-29"></a>
-### 143. 六隻花紋貓咪疊羅漢的民俗風水彩畫
+### 147. 六隻花紋貓咪疊羅漢的民俗風水彩畫
 
 作者 [@heathergreen](https://x.com/heathergreen) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-29#illustration-art-29)** · [原帖](https://x.com/heathergreen/status/2121392669242863664)
 
@@ -3308,7 +3500,7 @@ A whimsical, folk-art style illustration featuring a vertical stack of six styli
 ```
 
 <a id="illustration-art-30"></a>
-### 144. 50 年代聖誕漫畫：偷餅乾的小浣熊
+### 148. 50 年代聖誕漫畫：偷餅乾的小浣熊
 
 作者 [@heathergreen](https://x.com/heathergreen) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-30#illustration-art-30)** · [原帖](https://x.com/heathergreen/status/2113556045121384836)
 
@@ -3328,7 +3520,7 @@ PROMPT: Illustrate a hilariously untrustworthy raccoon dressed as a Christmas el
 > 風景、街道和室內，也有專門測試數數、時鐘和手部的場景。 · 20 則
 
 <a id="scenes-places-01"></a>
-### 145. 鏡面鹽湖上的一把紅傘
+### 149. 鏡面鹽湖上的一把紅傘
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-01#scenes-places-01)** · [原帖](https://x.com/EmilioSchwaiger/status/2107669756845191508)
 
@@ -3341,7 +3533,7 @@ A minimal photograph of a single red umbrella on an endless pale salt flat under
 ```
 
 <a id="scenes-places-02"></a>
-### 146. 靛藍暮色下的山脊孤影
+### 150. 靛藍暮色下的山脊孤影
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-02#scenes-places-02)** · [原帖](https://x.com/EmilioSchwaiger/status/2107609368434754002)
 
@@ -3354,7 +3546,7 @@ A vast gradient sky from deep indigo to soft apricot at dusk, a tiny lone figure
 ```
 
 <a id="scenes-places-03"></a>
-### 147. 從太空看印度上空的地平線
+### 151. 從太空看印度上空的地平線
 
 作者 [@vedthinks](https://x.com/vedthinks) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-03#scenes-places-03)** · [原帖](https://x.com/vedthinks/status/2107556452651118988)
 
@@ -3367,7 +3559,7 @@ Create the high quality 4k res picture of a earth horizon short from the space a
 ```
 
 <a id="scenes-places-04"></a>
-### 148. 博斯普魯斯海邊的夜間肉丸小車
+### 152. 博斯普魯斯海邊的夜間肉丸小車
 
 作者 [@ozansihay](https://x.com/ozansihay) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-04#scenes-places-04)** · [原帖](https://x.com/ozansihay/status/2107544398531637407)
 
@@ -3380,7 +3572,7 @@ Ultra-realistic night street photograph on the Istanbul Bosphorus waterfront. A 
 ```
 
 <a id="scenes-places-05"></a>
-### 149. 晨光裡在壁畫下獻花的男孩
+### 153. 晨光裡在壁畫下獻花的男孩
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-05#scenes-places-05)** · [原帖](https://x.com/bmx_ai13/status/2107528919838867531)
 
@@ -3393,7 +3585,7 @@ At sunrise in an old Indian neighborhood, a young barefoot boy sits on a low sto
 ```
 
 <a id="scenes-places-06"></a>
-### 150. 俯瞰成骷髏的鬱金香公園
+### 154. 俯瞰成骷髏的鬱金香公園
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-06#scenes-places-06)** · [原帖](https://x.com/AIWithRaza/status/2107541381153493327)
 
@@ -3406,7 +3598,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="scenes-places-07"></a>
-### 151. 咖啡館測試：左手寫字與滿杯紅酒
+### 155. 咖啡館測試：左手寫字與滿杯紅酒
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-07#scenes-places-07)** · [原帖](https://x.com/AIWithRaza/status/2107533432154964187)
 
@@ -3419,7 +3611,7 @@ A photorealistic photo of a cozy café interior in soft afternoon window light, 
 ```
 
 <a id="scenes-places-08"></a>
-### 152. 空蕩商店街裡的巨型摺紙錦鯉
+### 156. 空蕩商店街裡的巨型摺紙錦鯉
 
 作者 [@Aki_LIG](https://x.com/Aki_LIG) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-08#scenes-places-08)** · [原帖](https://x.com/Aki_LIG/status/2107971985640956014)
 
@@ -3432,7 +3624,7 @@ Photograph an extraordinary original art installation in an empty old Japanese s
 ```
 
 <a id="scenes-places-09"></a>
-### 153. 霧湖小舟與一行小字
+### 157. 霧湖小舟與一行小字
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-09#scenes-places-09)** · [原帖](https://x.com/EmilioSchwaiger/status/2107790561126010965)
 
@@ -3445,7 +3637,7 @@ A tiny wooden rowing boat on a perfectly still misty lake at blue hour, muted gr
 ```
 
 <a id="scenes-places-10"></a>
-### 154. 三隻半人馬同時後空翻
+### 158. 三隻半人馬同時後空翻
 
 作者 [@HarshithLucky3](https://x.com/HarshithLucky3) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-10#scenes-places-10)** · [原帖](https://x.com/HarshithLucky3/status/2107215302320947424)
 
@@ -3458,7 +3650,7 @@ A tiny wooden rowing boat on a perfectly still misty lake at blue hour, muted gr
 ```
 
 <a id="scenes-places-11"></a>
-### 155. 棋子影子連成城市天際線
+### 159. 棋子影子連成城市天際線
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-11#scenes-places-11)** · [原帖](https://x.com/EmilioSchwaiger/status/2107699973869494754)
 
@@ -3471,7 +3663,7 @@ A top-down photo of a chessboard mid-game, the long shadows of the pieces cast b
 ```
 
 <a id="scenes-places-12"></a>
-### 156. 指針正好 4:37 的咖啡館掛鐘
+### 160. 指針正好 4:37 的咖啡館掛鐘
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-12#scenes-places-12)** · [原帖](https://x.com/EmilioSchwaiger/status/2107916406498984411)
 
@@ -3484,7 +3676,7 @@ A sunlit Viennese café wall with a brass station clock reading exactly 4:37, a 
 ```
 
 <a id="scenes-places-13"></a>
-### 157. 草原積雲下的騎馬牛仔
+### 161. 草原積雲下的騎馬牛仔
 
 作者 [@im_shahid7](https://x.com/im_shahid7) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-13#scenes-places-13)** · [原帖](https://x.com/im_shahid7/status/2109289268107776324)
 
@@ -3497,7 +3689,7 @@ Vertical landscape photography, vast grassland horizon, a cowboy with black wide
 ```
 
 <a id="scenes-places-14"></a>
-### 158. 千禧年初網咖視訊鏡頭情侶合照
+### 162. 千禧年初網咖視訊鏡頭情侶合照
 
 作者 [@favprompt](https://x.com/favprompt) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-14#scenes-places-14)** · [原帖](https://x.com/favprompt/status/2112947693710360593)
 
@@ -3520,7 +3712,7 @@ Format: "4:3 landscape"
 ```
 
 <a id="scenes-places-15"></a>
-### 159. 夕陽科莫湖畔穿禮服喝咖啡的男士側影
+### 163. 夕陽科莫湖畔穿禮服喝咖啡的男士側影
 
 作者 [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-15#scenes-places-15)** · [原帖](https://x.com/pictsbyai/status/2114995012962234778)
 
@@ -3535,7 +3727,7 @@ A young handsome man with light stubble along his jawline stands in profile on t
 ```
 
 <a id="scenes-places-16"></a>
-### 160. 暖色飯店套房裡旋轉動態模糊的電影劇照
+### 164. 暖色飯店套房裡旋轉動態模糊的電影劇照
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-16#scenes-places-16)** · [原帖](https://x.com/bmx_ai13/status/2108420943857029552)
 
@@ -3548,7 +3740,7 @@ Cinematic film still, a Korean woman in a luxury hotel suite, head tilted back, 
 ```
 
 <a id="scenes-places-17"></a>
-### 161. 雨夜市集上的六國文字霓虹招牌街拍
+### 165. 雨夜市集上的六國文字霓虹招牌街拍
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-17#scenes-places-17)** · [原帖](https://x.com/AIWithRaza/status/2107532293732790541)
 
@@ -3561,7 +3753,7 @@ A photorealistic night photo of a crowded street market in the rain, neon and la
 ```
 
 <a id="scenes-places-18"></a>
-### 162. 剖面鸚鵡螺殼裡的八個歷史時代
+### 166. 剖面鸚鵡螺殼裡的八個歷史時代
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-18#scenes-places-18)** · [原帖](https://x.com/AIWithRaza/status/2107539688760222070)
 
@@ -3574,7 +3766,7 @@ A breathtaking macro photograph of a chambered nautilus shell cut in half, resti
 ```
 
 <a id="scenes-places-19"></a>
-### 163. 空拍俯瞰：鬱金香公園拼出骷髏
+### 167. 空拍俯瞰：鬱金香公園拼出骷髏
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-19#scenes-places-19)** · [原帖](https://x.com/AIWithRaza/status/2107541646686740941)
 
@@ -3587,7 +3779,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="scenes-places-20"></a>
-### 164. 玻璃展櫃中史特拉第瓦里名琴實拍
+### 168. 玻璃展櫃中史特拉第瓦里名琴實拍
 
 作者 [@PElfines71321](https://x.com/PElfines71321) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-20#scenes-places-20)** · [原帖](https://x.com/PElfines71321/status/2107522248508850395)
 
@@ -3682,6 +3874,7 @@ images 最多 14 個 HTTPS 圖片網址，用於 POST /v1/images/edits。本機�
 
 **更多提示詞合集**
 
+- [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts/blob/main/README_zh-TW.md)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts/blob/main/README_zh-TW.md)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts/blob/main/README_zh-TW.md)
 - [Awesome Kling 4.0 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.0-prompts/blob/main/README_zh-TW.md)
