@@ -14,7 +14,7 @@
    "illustration-art",
    "scenes-places"
   ],
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-19",
   "cover": "/imgs/prompts/nano-banana-2-1-prompts.jpg"
  },
  "featured": [
@@ -10146,6 +10146,1581 @@
      "tags": [
       "스토리보드",
       "패션화보",
+      "캐릭터일관성"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-26",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-26.webp"
+    ],
+    "poster": "image-editing-26-sm.webp",
+    "width": 1201,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "sourceUrl": "https://x.com/pictsbyai/status/2128403363955949588",
+   "needsReference": false,
+   "preview": "A young man stands centered and facing the camera in a confident, deliberately posed stance with level shoulders and his hands tucked inside his pockets. He wears narrow dark sunglasses, an oversized plaid zip-up jacket over a striped shirt, a dark tie, and pleated jeans, his",
+   "complete": false,
+   "prompt": "A young man stands centered and facing the camera in a confident, deliberately posed stance with level shoulders and his hands tucked inside his pockets. He wears narrow dark sunglasses, an oversized plaid zip-up jacket over a striped shirt, a dark tie, and pleated jeans, his short dark curly hair falling in a messy, tousled crop to his upper ears and forehead with natural frizz, flyaways, and a matte finish. His neutral, closed lips and direct gaze behind the dark lenses convey a cool, stoic editorial presence. Framed within a covered urban architectural portico, a heavily out-of-focus, worn metal railing spans the foreground bottom, while a massive, aged honed stone pillar with rectangular block seams and streaked gray veining anchors the left midground, balancing a deep, shadowed hallway on the right featuring a small cylindrical wall light fixture and a geometric striped stone floor. Moderately directional soft natural daylight enters from the front-left at a forty-five-degree angle, casting high-contrast, deep black shadows with soft edges into the recessed background and beneath his collar, while subtle ambient bounce preserves crisp highlights across his face, patterned garments, and weathered stone. Rendered in a high-contrast black and white monochromatic palette of charcoal gray, medium gray, light gray, and deep black, this tack-sharp digital editorial photograph channels classic monochrome street fashion and minimalist menswear lookbooks, captured straight-on with a 50mm lens at f/2.8 for medium depth of field, moderate film grain, and rich midtone textures, framed in a 3:4 aspect ratio.",
+   "text": {
+    "en": {
+     "title": "Monochrome Portico Streetwear Menswear Portrait",
+     "summary": "A high-contrast black-and-white editorial street portrait of a young man in a plaid jacket and dark sunglasses framed within a stone urban portico.",
+     "tags": [
+      "Monochrome",
+      "Street Fashion",
+      "Menswear",
+      "Editorial"
+     ]
+    },
+    "zh": {
+     "title": "黑白石柱廊道男装街拍大片",
+     "summary": "高对比度黑白时尚街拍人像，身穿格纹夹克与墨镜的年轻男子立于城市石柱廊道之间，质感冷峻克制。",
+     "tags": [
+      "黑白摄影",
+      "男装街拍",
+      "时尚大片"
+     ]
+    },
+    "zh-TW": {
+     "title": "黑白石柱廊道男裝街拍大片",
+     "summary": "高對比度黑白時尚街拍人像，身穿格紋夾克與墨鏡的年輕男子立於城市石柱廊道之間，呈現冷峻極簡質感。",
+     "tags": [
+      "黑白攝影",
+      "男裝街拍",
+      "時尚大片"
+     ]
+    },
+    "ko": {
+     "title": "모노크롬 석조 회랑 남성 스트리트 화보",
+     "summary": "체크 재킷과 선글라스를 착용한 청년이 도시의 석조 회랑 아래 서 있는 고대비 흑백 스트리트 패션 에디토리얼 인물 사진입니다.",
+     "tags": [
+      "흑백사진",
+      "스트리트패션",
+      "남성화보"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-ecommerce-37",
+   "category": "product-ecommerce",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "product-ecommerce-37.webp"
+    ],
+    "poster": "product-ecommerce-37-sm.webp",
+    "width": 1195,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "oggii_0",
+    "url": "https://x.com/oggii_0"
+   },
+   "sourceUrl": "https://x.com/oggii_0/status/2116766347409719643",
+   "needsReference": false,
+   "preview": "{ \"format\": \"Portrait 3:4\", \"camera\": \"iPhone 17 Pro Max\", \"style\": \"Authentic smartphone photography, ultra-photorealistic, natural, not cinematic\", \"prompt\": \"Create an ultra-realistic photograph of a young beautiful Korean woman The subject should be a young, beautiful adult",
+   "complete": false,
+   "prompt": "{\n\"format\": \"Portrait 3:4\",\n\"camera\": \"iPhone 17 Pro Max\",\n\"style\": \"Authentic smartphone photography, ultra-photorealistic, natural, not cinematic\",\n\"prompt\": \"Create an ultra-realistic photograph of a young beautiful Korean woman The subject should be a young, beautiful adult Korean woman with naturally attractive Korean facial features. Preserve realistic human anatomy, natural skin texture, and believable proportions. The final image must look like an authentic photograph captured by another person using an iPhone 17 Pro Max, rather than an AI-generated image.\",\n\"subject\": \"A young, beautiful adult Korean woman in her early twenties, with naturally elegant Korean facial features, a softly defined jawline, expressive almond-shaped dark brown eyes, a delicate nose, naturally rosy lips, and healthy, radiant skin. Dark brown, shoulder-length hair tied loosely back, with a few naturally falling strands framing her face. Black sunglasses resting on top of her head. Her head is slightly turned to the left, her eyes looking toward the left, with a subtle, relaxed, natural smile. Standing casually with both hands behind her back. Maintain realistic facial proportions and natural human characteristics.\",\n\"outfit\": \"A white sleeveless halter-neck top with thin straps, featuring ruched detailing across the chest and waist, with a peplum/ruffled lower section. White high-waisted, loose, wide-leg trousers. Simple black flat sandals with minimal straps. Preserve the exact colors, shapes, textures, and materials of the outfit.\",\n\"scene\": \"An outdoor terrace at a modern tropical restaurant or resort. Natural brown wooden decking flooring, a long cream/beige sofa with tan cushions, wooden tables and chairs, floor-to-ceiling glass windows with black frames, and the restaurant interior visible through the glass. Cream-colored pillars with dark brown wooden accents, a wooden roof structure, tropical plants, and palm trees. Realistic reflections of the surrounding environment visible on the glass.\",\n\"props\": \"On the foreground table to the left, include two glasses of reddish-brown iced tea with ice cubes, white straws, and coasters. Also include a small light pink quilted handbag with handles and metallic hardware.\",\n\"composition\": \"Full-body shot, capturing the subject from the top of her head to the tips of her sandals. Position the subject slightly left of center. Handheld camera positioned around torso/chest height, with a subtle smartphone wide-angle perspective. Keep the surrounding environment spacious and clearly visible. Do not crop the subject's head or feet.\",\n\"lighting\": \"Bright, harsh outdoor sunlight with direct sun exposure, strong realistic highlights, and naturally defined shadows. Natural smartphone HDR with high dynamic range, realistic skin tones, authentic glass reflections, and sharp fabric and hair details. No studio lighting, softboxes, cinematic lighting, rim lighting, teal-and-orange color grading, film look, or artificial glow.\",\n\"photorealism\": \"Authentic human skin texture with natural pores, individually defined hair strands, realistic fabric folds, lifelike wood and glass materials, anatomically accurate proportions, physically plausible reflections and shadows, and natural color reproduction. The final image must look like a genuine photograph taken with an iPhone 17 Pro Max, not an AI-generated image.\",\n\"negative\": \"CGI, 3D render, illustration, anime, cartoon, plastic skin, excessively smooth skin, unnatural facial features, exaggerated beauty, distorted facial proportions, face asymmetry, distorted anatomy, deformed hands, extra fingers, extra limbs, different outfit, changed outfit colors, changed hairstyle, altered pose, displaced objects, additional people, shopping mall, different architecture, studio lighting, cinematic lighting, film look, excessive bokeh, artificial blur, fake HDR, oversaturated colors, beauty filter, fisheye distortion, extreme wide-angle distortion,}",
+   "text": {
+    "en": {
+     "title": "Tropical Resort Terrace Smartphone Portrait",
+     "summary": "An authentic handheld smartphone full-body photograph of a Korean woman in an all-white resort outfit on a sunlit tropical wooden terrace.",
+     "tags": [
+      "Smartphone Photo",
+      "Resort Style",
+      "Full Body",
+      "Photorealism"
+     ]
+    },
+    "zh": {
+     "title": "热带度假露台手机实拍全身像",
+     "summary": "仿真实手机直拍质感，身穿白色度假套装的韩国女性在阳光明媚的热带木质露台前自然站立。",
+     "tags": [
+      "手机直拍",
+      "度假穿搭",
+      "写实人像"
+     ]
+    },
+    "zh-TW": {
+     "title": "熱帶度假露台手機實拍全身像",
+     "summary": "擬真手機隨手拍質感，身穿全白度假套裝的韓國女性站立於陽光灑落的熱帶木質露台，光影自然真實。",
+     "tags": [
+      "手機實拍",
+      "度假穿搭",
+      "寫實人像"
+     ]
+    },
+    "ko": {
+     "title": "트로피컬 리조트 테라스 스마트폰 스냅",
+     "summary": "화이트 리조트 룩을 입은 한국인 여성이 햇살 가득한 열대 목재 테라스에 서 있는 자연스러운 스마트폰 전신 사진입니다.",
+     "tags": [
+      "스마트폰스냅",
+      "리조트룩",
+      "실사인물"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-27",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-27.webp"
+    ],
+    "poster": "image-editing-27-sm.webp",
+    "width": 893,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "Faeiz4Ai",
+    "url": "https://x.com/Faeiz4Ai"
+   },
+   "sourceUrl": "https://x.com/Faeiz4Ai/status/2119547258652024833",
+   "needsReference": true,
+   "preview": "Create a sophisticated cinematic fashion editorial poster in a vertical 9:16 composition, inspired by vintage analog photography and minimalist magazine aesthetics. REFERENCE IMAGE — ABSOLUTE SOURCE OF TRUTH: Use the uploaded image as the exclusive reference for the subject",
+   "complete": false,
+   "prompt": "Create a sophisticated cinematic fashion editorial poster in a vertical 9:16 composition, inspired by vintage analog photography and minimalist magazine aesthetics.\n\nREFERENCE IMAGE — ABSOLUTE SOURCE OF TRUTH:\nUse the uploaded image as the exclusive reference for the subject, regardless of gender. Apply STRICT ABSOLUTE IDENTITY LOCK (ALR). Preserve the exact facial identity, facial geometry, skin tone, hairstyle, hair texture, clothing, and all accessories exactly as shown in the reference. No identity drift, redesign, beautification, or appearance alterations.\n\nCOMPOSITION:\nPlace an extreme close-up photorealistic portrait in a three-quarter side profile, facing right, inside a tall, narrow vertical frame with a thin white border, positioned slightly above the canvas center.\n\nBehind the frame, create an oversized monochromatic charcoal-style silhouette of the SAME subject, with exactly the same side-profile angle, facial direction, and head position as the main portrait. It must appear as an artistic duplicate of the same shot, NOT a different camera angle or pose. Extend the silhouette across the left side and lower background, creating a striking double-exposure effect.\n\nBACKGROUND & LIGHTING:\nRough grayscale paper texture, subtle charcoal dust, dense analog film grain, and sophisticated charcoal, silver, and black tones. Soft cinematic lighting, authentic skin and hair details, and ultra-photorealistic quality.\n\nSTRICT REQUIREMENTS:\nPreserve the subject's exact identity and original appearance in both the color portrait and the background silhouette. Maintain the layered composition, proportions, and visual balance.\n\nAbsolutely NO text, typography, letters, numbers, logos, watermarks, captions, or written elements anywhere in the image.",
+   "text": {
+    "en": {
+     "title": "Double-Exposure Charcoal Editorial Magazine Poster",
+     "summary": "A vertical 9:16 vintage analog fashion poster pairing an identity-locked side-profile portrait frame with an oversized charcoal silhouette backdrop.",
+     "tags": [
+      "Double Exposure",
+      "Identity Lock",
+      "Editorial Poster",
+      "Analog Film"
+     ]
+    },
+    "zh": {
+     "title": "炭笔剪影双重曝光杂志海报",
+     "summary": "9:16复古胶片风时尚杂志海报，将锁定人物身份的侧脸特写画框叠加在巨幅炭笔单色剪影之上。",
+     "tags": [
+      "双重曝光",
+      "身份锁定",
+      "杂志海报"
+     ]
+    },
+    "zh-TW": {
+     "title": "炭筆剪影雙重曝光雜誌海報",
+     "summary": "9:16 復古底片風時尚雜誌海報，將嚴格鎖定身分的側臉特寫畫框疊加於巨幅炭筆單色剪影背景之上。",
+     "tags": [
+      "雙重曝光",
+      "身分鎖定",
+      "雜誌海報"
+     ]
+    },
+    "ko": {
+     "title": "목탄 실루엣 이중노출 매거진 포스터",
+     "summary": "참조 인물의 정체성을 유지한 측면 클로즈업 프레임 뒤에 대형 목탄 실루엣을 겹친 9:16 빈티지 아날로그 패션 포스터입니다.",
+     "tags": [
+      "이중노출",
+      "인물유지",
+      "매거진포스터"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-28",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-28.webp"
+    ],
+    "poster": "image-editing-28-sm.webp",
+    "width": 1195,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "sourceUrl": "https://x.com/pictsbyai/status/2129860288295981442",
+   "needsReference": false,
+   "preview": "A young man stands centered in a medium street-style portrait, facing the camera with level shoulders and his arms bent back at the waist in a confident, posed stance, looking off-camera with a neutral expression and relaxed brows. He has dark brown-black slicked-back hair with",
+   "complete": false,
+   "prompt": "A young man stands centered in a medium street-style portrait, facing the camera with level shoulders and his arms bent back at the waist in a confident, posed stance, looking off-camera with a neutral expression and relaxed brows. He has dark brown-black slicked-back hair with short tapered sides, a glossy wet-look finish, subtle natural wave, and light flyaways at the temples, wearing an open olive-brown suede jacket over a chunky off-white ribbed knit Henley sweater with dark buttons, a brown belt, and white jeans. He stands on weathered charcoal-gray cobblestones in SoHo, New York City, flanked by a white Honda SUV on the mid-left and a glossy crimson Toyota sedan on the bottom-right, with a metal utility hatch at the bottom-left and a pedestrian walking along the sidewalk behind him. Rising in the sharp background is an aged, matte warm-cream cast-iron and painted masonry building featuring ornate columns, tall windows, dark doorways, an upper-left air conditioning unit and dominant white metal fire escapes. Bright, warm 45-degree afternoon sunlight casts hard-edged, deep black shadows across the facade and beneath the parked cars, while ambient street fill softens shadows on the subject and highlights catch the right side of his face, the SUV hood, and the cream architecture, creating a sophisticated, sunlit editorial mood in an analogous palette of warm cream, olive brown, charcoal gray, off-white, and crimson accents. Captured as a tack-sharp, realistic digital photograph from a slight low angle on a 35mm lens at f/5.6, 1/500s, and ISO 100 with deep depth of field, warm color grading, preserved highlights, and deepened blacks, framed in a 3:4 portrait aspect ratio.",
+   "text": {
+    "en": {
+     "title": "Sunlit SoHo Cobblestone Menswear Editorial",
+     "summary": "A crisp afternoon street-style portrait of a young man in an olive suede jacket standing on SoHo cobblestones before classic cast-iron architecture.",
+     "tags": [
+      "SoHo Street",
+      "Menswear",
+      "Afternoon Sun",
+      "Editorial"
+     ]
+    },
+    "zh": {
+     "title": "纽约苏豪区午后石板路男装街拍",
+     "summary": "明媚午后阳光下的纽约苏豪区街拍人像，身穿橄榄棕麂皮夹克的青年立于鹅卵石路面与经典铸铁建筑前。",
+     "tags": [
+      "苏豪街拍",
+      "男装穿搭",
+      "午后阳光"
+     ]
+    },
+    "zh-TW": {
+     "title": "紐約蘇豪區午後石板路男裝街拍",
+     "summary": "明亮午後陽光下的紐約蘇豪區街拍人像，身穿橄欖棕麂皮夾克的青年立於石板路面與經典鑄鐵建築前。",
+     "tags": [
+      "蘇豪街拍",
+      "男裝穿搭",
+      "午後陽光"
+     ]
+    },
+    "ko": {
+     "title": "뉴욕 소호 햇살 자갈길 남성 스트리트 화보",
+     "summary": "올리브 스웨이드 재킷을 입은 청년이 오후 햇살이 내리쬐는 뉴욕 소호 자갈길과 주철 건물 앞에 서 있는 스트리트 화보입니다.",
+     "tags": [
+      "소호스트리트",
+      "남성패션",
+      "오후햇살"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-29",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-29.webp"
+    ],
+    "poster": "image-editing-29-sm.webp",
+    "width": 1289,
+    "height": 1600
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "sourceUrl": "https://x.com/pictsbyai/status/2116082175980568841",
+   "needsReference": false,
+   "preview": "A medium-long editorial night portrait of a young handsome man with light brown hair styled in a medium-length swept-back flow and curtain cut reaching his mid-ear and nape, featuring wavy layered volume on top, natural separation, subtle crown flyaways, and a natural satin",
+   "complete": false,
+   "prompt": "A medium-long editorial night portrait of a young handsome man with light brown hair styled in a medium-length swept-back flow and curtain cut reaching his mid-ear and nape, featuring wavy layered volume on top, natural separation, subtle crown flyaways, and a natural satin finish. He stands centered in front of a pristine, high-gloss black and red turbine helicopter with its left cabin door open and twin rotor blades overhead, alongside an aviation fuel tanker truck and a low white rope stanchion barrier in the foreground on an olive-gray concrete tarmac with expansion joint cracks and dark tire marks. His head is turned 90 degrees into a left side profile with closed, neutral relaxed lips, relaxed eyelids, and a composed, confident expression while looking away to the left, and both hands are casually inserted inside the welt pockets of an oversized black leather zip-up collared bomber jacket and he is wearing black wide-leg trousers. The scene is illuminated by artificial night airfield floodlights and front-left key lighting creating a warm golden-neutral cast with high contrast, sharp specular highlights on the glossy leather jacket and helicopter paint, deep black shadows, and soft ambient fill, captured in a realistic digital photography style with subtle low-light grain and framed in a 4:5 vertical aspect ratio.",
+   "text": {
+    "en": {
+     "title": "Night Airfield Helicopter Editorial Portrait",
+     "summary": "A moody nocturnal editorial portrait of a young man in a black leather bomber standing in profile before a glossy turbine helicopter on an airfield tarmac.",
+     "tags": [
+      "Night Portrait",
+      "Helicopter",
+      "Leather Jacket",
+      "Editorial"
+     ]
+    },
+    "zh": {
+     "title": "夜间停机坪直升机时尚人像",
+     "summary": "夜间机场泛光灯下的时尚人像大片，身穿黑色皮夹克的青年侧身立于黑红涂装涡轮直升机前的停机坪上。",
+     "tags": [
+      "夜景人像",
+      "直升机",
+      "皮衣穿搭"
+     ]
+    },
+    "zh-TW": {
+     "title": "夜間停機坪直升機時尚人像",
+     "summary": "夜間機場探照燈下的時尚人像大片，身穿黑色皮夾克的青年側身立於黑紅塗裝渦輪直升機前的停機坪上。",
+     "tags": [
+      "夜景人像",
+      "直升機",
+      "皮衣穿搭"
+     ]
+    },
+    "ko": {
+     "title": "야간 활주로 헬리콥터 에디토리얼 인물",
+     "summary": "블랙 레더 재킷을 입은 청년이 야간 비행장 투광등 아래 헬리콥터 앞에 측면으로 서 있는 고대비 야간 패션 화보입니다.",
+     "tags": [
+      "야간화보",
+      "헬리콥터",
+      "레더재킷"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-30",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-30.webp"
+    ],
+    "poster": "image-editing-30-sm.webp",
+    "width": 1289,
+    "height": 1600
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "sourceUrl": "https://x.com/pictsbyai/status/2130215302864498943",
+   "needsReference": false,
+   "preview": "Centered in a medium street-style portrait from the mid-thigh up, a young man stands upright facing the camera directly with level shoulders and a slight casual lean. He has medium-short, wavy dark brown hair reaching his ear-tops and nape, styled with an off-center natural part",
+   "complete": false,
+   "prompt": "Centered in a medium street-style portrait from the mid-thigh up, a young man stands upright facing the camera directly with level shoulders and a slight casual lean. He has medium-short, wavy dark brown hair reaching his ear-tops and nape, styled with an off-center natural part, matte finish, and loose flyaways. Behind slim silver-framed dark oval sunglasses, he holds a confident, guarded gaze with relaxed eyebrows and a closed, neutral mouth. He wears an open oversized charcoal gray-brown double-breasted blazer with faint plaid over a crisp white crew-neck t-shirt, paired with a dark brown leather belt, washed blue jeans, and a gold link watch on his left wrist, with both relaxed hands tucked into his front jeans pockets and thumbs resting along the rims. Positioned closely against an outdoor Milanese street backdrop, he stands in front of a vertically ribbed, cool industrial gray corrugated metal garage shutter showing minor scuffs, vertical seams, and light dust near the base, flanked on the far right by a white painted concrete wall corner. Soft, diffused natural daylight from an overcast sky illuminates the scene evenly from above and the front, creating low-to-medium contrast with soft gray shadows under his chin and within the blazer folds, preserved highlights across his shirt, cheekbones, gold watch, and metal ridges, and a cool-neutral palette accented by signal red. Captured as a tack-sharp digital photograph in a 1990s minimalist European editorial style using a 35mm or 50mm lens at f/5.6 to f/8 for deep focus, it features minimal digital noise, natural skin tones, and subtle neutral-cool post-processing, framed in a 4:5 aspect ratio.",
+   "text": {
+    "en": {
+     "title": "Milanese Industrial Shutter 90s Editorial",
+     "summary": "A 1990s minimalist European street portrait of a young man in an oversized plaid blazer and oval sunglasses against a ribbed Milanese garage shutter.",
+     "tags": [
+      "Milan Street",
+      "90s Minimalism",
+      "Blazer Style",
+      "Editorial"
+     ]
+    },
+    "zh": {
+     "title": "米兰工业卷帘门九零年代街拍",
+     "summary": "90年代极简欧洲杂志风格的米兰街拍，身穿廓形格纹西装与椭圆墨镜的青年立于冷灰色金属卷帘门前。",
+     "tags": [
+      "米兰街拍",
+      "90年代复古",
+      "西装穿搭"
+     ]
+    },
+    "zh-TW": {
+     "title": "米蘭工業鐵捲門九零年代街拍",
+     "summary": "90 年代極簡歐洲雜誌風格的米蘭街拍，身穿廓形格紋西裝與橢圓墨鏡的青年立於冷灰色金屬鐵捲門前。",
+     "tags": [
+      "米蘭街拍",
+      "90年代復古",
+      "西裝穿搭"
+     ]
+    },
+    "ko": {
+     "title": "밀라노 인더스트리얼 셔터 90년대 화보",
+     "summary": "오버사이즈 블레이저와 선글라스를 착용한 청년이 밀라노의 회색 금속 셔터 앞에 선 90년대 미니멀 유럽 스트리트 화보입니다.",
+     "tags": [
+      "밀라노스트리트",
+      "90년대무드",
+      "블레이저"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-ecommerce-38",
+   "category": "product-ecommerce",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "product-ecommerce-38.webp"
+    ],
+    "poster": "product-ecommerce-38-sm.webp",
+    "width": 1278,
+    "height": 1600
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "sourceUrl": "https://x.com/pictsbyai/status/2128765751607935476",
+   "needsReference": false,
+   "preview": "A young man with short dark brown wavy hair, a textured mid-forehead fringe, natural matte finish, and slight flyaways stands slightly left of center in a relaxed, confident pose, wearing an espresso brown zip-up knit-sleeve jacket, loose black pleated trousers, black leather",
+   "complete": false,
+   "prompt": "A young man with short dark brown wavy hair, a textured mid-forehead fringe, natural matte finish, and slight flyaways stands slightly left of center in a relaxed, confident pose, wearing an espresso brown zip-up knit-sleeve jacket, loose black pleated trousers, black leather boots, and a silver wristwatch as he leans right with crossed ankles, level shoulders, and his relaxed left hand draped over a lamppost while gazing off to the left with a neutral expression. Set on a historic European sidewalk of irregular cool gray stone paving slabs, the asymmetric composition balances him against a vintage charcoal cast-iron lamppost in the right foreground detailed with a sculpted leaf motif, embossed crown emblem, and \"1832\" numerals, while three weathered curved granite steps behind him lead to a worn pale blue-gray paneled wooden door framed by rough muted terracotta brick and cool gray stone pilasters. Soft, diffused overcast daylight from above creates calm, medium-contrast illumination with ambient fill, casting short, soft-edged gray shadows under the steps, boots, and garment folds while placing subtle highlights on his cheekbones, watch, leather boots, and metal ridges across a desaturated, neutral-temperature palette. Captured as a tack-sharp digital street style photograph from a slightly high angle on a 35mm lens at f/5.6 with deep depth of field, low digital noise, and subtle neutral-cool post-processing, framed in a 4:5 aspect ratio.",
+   "text": {
+    "en": {
+     "title": "European Historic Lamppost Menswear Street Style",
+     "summary": "A calm overcast street-style photograph of a young man in an espresso jacket and pleated trousers leaning casually against an ornate 1832 cast-iron lamppost.",
+     "tags": [
+      "European Street",
+      "Overcast Light",
+      "Menswear",
+      "Street Style"
+     ]
+    },
+    "zh": {
+     "title": "欧式复古路灯阴天男装街拍",
+     "summary": "柔和阴天光影下的欧洲古街穿搭照，身穿浓缩棕夹克与黑色褶皱长裤的青年倚靠在1832年铸铁雕花路灯旁。",
+     "tags": [
+      "欧式街拍",
+      "阴天光影",
+      "男装穿搭"
+     ]
+    },
+    "zh-TW": {
+     "title": "歐式復古路燈陰天男裝街拍",
+     "summary": "柔和陰天光影下的歐洲古街穿搭照，身穿深棕夾克與黑色褶皺長褲的青年倚靠在 1832 年鑄鐵雕花路燈旁。",
+     "tags": [
+      "歐式街拍",
+      "陰天光影",
+      "男裝穿搭"
+     ]
+    },
+    "ko": {
+     "title": "유럽 빈티지 가로등 흐린 날 스트리트 룩",
+     "summary": "에스프레소 브라운 재킷을 입은 청년이 1832년 주철 가로등에 기대어 서 있는 차분한 흐린 날 유럽 스트리트 패션 사진입니다.",
+     "tags": [
+      "유럽스트리트",
+      "흐린날조명",
+      "남성코디"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-31",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-31.webp"
+    ],
+    "poster": "image-editing-31-sm.webp",
+    "width": 1195,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "sourceUrl": "https://x.com/pictsbyai/status/2131664854608237004",
+   "needsReference": false,
+   "preview": "Positioned left of center in a rule-of-thirds composition, a young man stands at a 45-degree angle with level shoulders and centered weight, his hands tucked casually into the pockets of his baggy off-white cargo pants. He wears dark oval sunglasses and a matte black half-zip",
+   "complete": false,
+   "prompt": "Positioned left of center in a rule-of-thirds composition, a young man stands at a 45-degree angle with level shoulders and centered weight, his hands tucked casually into the pockets of his baggy off-white cargo pants. He wears dark oval sunglasses and a matte black half-zip pullover lightly dusted with snowflakes, his medium-length wavy brown hair parted near the center with tousled volume, a natural matte finish, and windblown flyaways reaching his earlobes and nape. His expression is candid and confident, with neutral eyebrows, his mouth slightly open, and his gaze directed away. He stands on the dark charcoal wet asphalt and cobblestone shoulder of a high-altitude alpine mountain pass, asymmetrically balanced by two parked luxury cars on the right: in the foreground sits the wet glossy front of a black coupe beaded with rain droplets, showing its side mirror and a dark alloy wheel with an orange brake caliper, while in the midground rests the rear of a pristine white Bentley Continental GT with glowing crimson taillights, its winged badge, and modern sans-serif lettering. Weathered wood and metal guardrails line the curving wet road as patchy snow-covered mountain slopes fade into dense white fog in the deep background. Soft, diffused cool daylight from an expansive overcast sky illuminates the scene with low contrast, faint soft-edged shadows beneath the vehicles and clothing folds, natural ambient bounce fill from the snow and mist, and crisp specular highlights across the wet road and car panels. The monochromatic, desaturated palette of overcast mist gray, wet asphalt charcoal, matte black, and off-white with crimson accents evokes a calm, sophisticated alpine streetwear atmosphere. Captured as a tack-sharp, straight-on digital photograph with minimal noise, deep depth of field, and a cool blue-gray color grade reminiscent of contemporary automotive lifestyle and candid streetwear editorial photography on a 28mm to 35mm lens at f/4 to f/5.6, the scene is framed in a 3:4 vertical aspect ratio.",
+   "text": {
+    "en": {
+     "title": "Misty Alpine Pass Luxury Car Streetwear",
+     "summary": "A cool desaturated streetwear portrait of a young man in snow-dusted outerwear standing beside a black coupe and white Bentley on a foggy alpine pass.",
+     "tags": [
+      "Alpine Pass",
+      "Luxury Cars",
+      "Streetwear",
+      "Misty Mood"
+     ]
+    },
+    "zh": {
+     "title": "雾雪高山垭口豪车潮拍大片",
+     "summary": "冷调低饱和高山垭口街拍，肩落雪花的青年身穿黑色半拉链上衣立于湿滑柏油路旁，身后停着黑色轿跑与白色宾利。",
+     "tags": [
+      "高山雾雪",
+      "豪车街拍",
+      "冷调氛围"
+     ]
+    },
+    "zh-TW": {
+     "title": "霧雪高山埡口豪車潮拍大片",
+     "summary": "冷調低飽和高山埡口街拍，肩落雪花的青年身穿黑色半拉鍊上衣立於濕滑柏油路旁，身後停著黑色轎跑與白色賓利。",
+     "tags": [
+      "高山霧雪",
+      "豪車街拍",
+      "冷調氛圍"
+     ]
+    },
+    "ko": {
+     "title": "안개 낀 알프스 고개 럭셔리카 스트리트 화보",
+     "summary": "눈송이가 흩날리는 안개 낀 고산 도로 위 블랙 쿠페와 화이트 벤틀리 옆에 선 청년의 차가운 톤 스트리트웨어 화보입니다.",
+     "tags": [
+      "알프스도로",
+      "럭셔리카",
+      "스트리트웨어"
+     ]
+    }
+   }
+  },
+  {
+   "id": "illustration-art-31",
+   "category": "illustration-art",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "illustration-art-31.webp"
+    ],
+    "poster": "illustration-art-31-sm.webp",
+    "width": 935,
+    "height": 889
+   },
+   "ratio": "1:1",
+   "author": {
+    "name": "Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "sourceUrl": "https://x.com/Gdgtify/status/2115861723639132498",
+   "needsReference": false,
+   "preview": "Cute chibi cultural character — oversized head, simplified features, toy-like proportions, expressive pose, collectible mascot energy",
+   "complete": true,
+   "prompt": "Cute chibi cultural character — oversized head, simplified features, toy-like proportions, expressive pose, collectible mascot energy",
+   "text": {
+    "en": {
+     "title": "Collectible Chibi Cultural Mascot Character",
+     "summary": "A cute stylized chibi cultural mascot design with an oversized head, simplified features, toy-like proportions, and an expressive collectible pose.",
+     "tags": [
+      "Chibi Art",
+      "Mascot Design",
+      "Collectible Toy",
+      "Character"
+     ]
+    },
+    "zh": {
+     "title": "Q版潮流文化吉祥物潮玩设计",
+     "summary": "大头 Q 版文化吉祥物角色设计，拥有简化的五官、玩具般的萌系比例与富有表现力的潮玩姿态。",
+     "tags": [
+      "Q版角色",
+      "潮玩手办",
+      "吉祥物设计"
+     ]
+    },
+    "zh-TW": {
+     "title": "Q版潮流文化吉祥物公仔設計",
+     "summary": "大頭 Q 版文化吉祥物角色設計，具備簡化五官、玩具般的可愛比例與極具表現力的收藏公仔姿態。",
+     "tags": [
+      "Q版角色",
+      "潮流公仔",
+      "吉祥物設計"
+     ]
+    },
+    "ko": {
+     "title": "치비 컬렉터블 문화 마스코트 캐릭터",
+     "summary": "큰 머리와 장난감 같은 비율, 생동감 있는 포즈를 갖춘 귀여운 치비 스타일의 문화 마스코트 캐릭터 디자인입니다.",
+     "tags": [
+      "치비캐릭터",
+      "마스코트",
+      "피규어스타일"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-22",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-22.webp"
+    ],
+    "poster": "posters-typography-22-sm.webp",
+    "width": 1122,
+    "height": 1402
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "CoopandKCmom",
+    "url": "https://x.com/CoopandKCmom"
+   },
+   "sourceUrl": "https://x.com/CoopandKCmom/status/2124727709351715301",
+   "needsReference": false,
+   "preview": "A high-contrast, black-and-white punk rock aesthetic poster featuring the text [insert message] arranged in a ransom-note style. The letters are cut from various magazines and newspapers, featuring different serif and sans-serif fonts, pasted onto a dark, textured background.",
+   "complete": false,
+   "prompt": "A high-contrast, black-and-white punk rock aesthetic poster featuring the text [insert message] arranged in a ransom-note style. The letters are cut from various magazines and newspapers, featuring different serif and sans-serif fonts, pasted onto a dark, textured background. The composition is surrounded by scattered paper scraps, masking tape strips, hand-drawn anarchy symbols, and star doodles, creating a chaotic, DIY collage look with a gritty, distressed paper texture.",
+   "text": {
+    "en": {
+     "title": "Punk Rock Ransom-Note Collage Poster",
+     "summary": "A gritty high-contrast black-and-white DIY punk poster featuring customizable magazine-cutout ransom lettering surrounded by tape and hand-drawn doodles.",
+     "tags": [
+      "Punk Poster",
+      "Ransom Note",
+      "DIY Collage",
+      "Typography"
+     ]
+    },
+    "zh": {
+     "title": "朋克摇滚剪报拼贴字体海报",
+     "summary": "高对比度黑白朋克风拼贴海报，用杂志剪报字母拼出自定义标语，四周点缀胶带、碎纸与手绘涂鸦。",
+     "tags": [
+      "朋克海报",
+      "剪报字体",
+      "DIY拼贴"
+     ]
+    },
+    "zh-TW": {
+     "title": "龐克搖滾剪報拼貼字體海報",
+     "summary": "高對比度黑白龐克風拼貼海報，以雜誌剪報字母拼出自訂標語，四周點綴膠帶、碎紙與手繪塗鴉。",
+     "tags": [
+      "龐克海報",
+      "剪報字體",
+      "DIY拼貼"
+     ]
+    },
+    "ko": {
+     "title": "펑크 록 오려붙이기 콜라주 포스터",
+     "summary": "잡지와 신문에서 오려낸 글자로 문구를 구성하고 테이프와 손그림 낙서를 더한 고대비 흑백 DIY 펑크 포스터입니다.",
+     "tags": [
+      "펑크포스터",
+      "타이포그래피",
+      "콜라주"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-40",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-40.webp"
+    ],
+    "poster": "portrait-photography-40-sm.webp",
+    "width": 1201,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "sourceUrl": "https://x.com/pictsbyai/status/2128028644530413663",
+   "needsReference": false,
+   "preview": "A candid nocturnal street portrait of a young man with warm tan skin and short curly dark brown hair above the ears featuring messy natural curls, flyaways, moderate volume, and a matte finish, positioned off-center to the right under the rule of thirds. Wearing an oversized",
+   "complete": false,
+   "prompt": "A candid nocturnal street portrait of a young man with warm tan skin and short curly dark brown hair above the ears featuring messy natural curls, flyaways, moderate volume, and a matte finish, positioned off-center to the right under the rule of thirds. Wearing an oversized black blazer over a bright white wide-collared dress shirt unbuttoned at the chest and black trousers, he stands facing the camera with level shoulders, shifted weight, and both hands tucked casually inside his trouser pockets, offering a subtle, relaxed open smile showing his upper teeth while squinting against the light with relaxed eyebrows. Behind him stands a dark, worn ornate wrought-iron gate with repeating scrollwork, flanked on the left by a tall weathered cool light gray classical stone column marked by raw rough concrete textures, water stains, and dark vertical streaks, while a worn reflective brass intercom panel and a small red-brown address plaque sit on the gate beside him above a dark gray grid-patterned cobblestone pavement. A single harsh, direct front on-camera flash creates high-contrast low-key lighting with specular highlights across his face, white collar, brass intercom, and stone pillar, casting short, harsh deep black shadows into the dark courtyard behind him, all anchored in a desaturated monochromatic palette of deep charcoal black, weathered stone gray, bright white, and warm skin tones accented by a glowing retro orange vertical 7-segment LED date stamp reading '98 6 22 in the bottom-left corner. Captured straight on with a 1990s 35mm point-and-shoot camera using a 35mm lens and ISO 400 color negative film at f/5.6 and 1/60s, the photograph exhibits medium depth of field, slightly soft sharpness, moderate-to-heavy analog film grain, subtle vignetting, and lifted greenish-brown shadows for a raw, nostalgic European late-night aesthetic, framed in a 3:4 vertical aspect ratio.",
+   "text": {
+    "en": {
+     "title": "90s Point-and-Shoot Flash Night Portrait",
+     "summary": "A nostalgic 1990s 35mm direct-flash night street portrait with film grain, wrought-iron gate backdrop, and a glowing orange '98 LED date stamp.",
+     "tags": [
+      "35mm Film",
+      "Direct Flash",
+      "90s Nostalgia",
+      "Night Portrait"
+     ]
+    },
+    "zh": {
+     "title": "九零年代胶片机直闪夜景人像",
+     "summary": "充满怀旧感的90年代35mm傻瓜机夜景直闪人像，带有真实胶片颗粒、欧式铁艺大门与左下角橙色日期印记。",
+     "tags": [
+      "胶片直闪",
+      "90年代怀旧",
+      "夜景人像"
+     ]
+    },
+    "zh-TW": {
+     "title": "九零年代底片機直閃夜景人像",
+     "summary": "充滿懷舊感的 90 年代 35mm 傻瓜相機夜景直閃人像，帶有真實底片顆粒、歐式鐵藝大門與左下角橘色日期印記。",
+     "tags": [
+      "底片直閃",
+      "90年代懷舊",
+      "夜景人像"
+     ]
+    },
+    "ko": {
+     "title": "90년대 필름 카메라 직광 플래시 야간 스냅",
+     "summary": "거친 필름 그레인과 98년 주황색 LED 날짜 스탬프가 담긴 90년대 35mm 포인트앤슛 직광 플래시 야간 인물 사진입니다.",
+     "tags": [
+      "35mm필름",
+      "직광플래시",
+      "90년대감성"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-23",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-23.webp"
+    ],
+    "poster": "posters-typography-23-sm.webp",
+    "width": 935,
+    "height": 889
+   },
+   "ratio": "1:1",
+   "author": {
+    "name": "Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "sourceUrl": "https://x.com/Gdgtify/status/2116533148255236104",
+   "needsReference": false,
+   "preview": "2x2 grid, 16:9, do this for 4 questions that baffle humans: I₁ ELEGANT SINGLE‑FACE WORDMARK (master) the phrase in ONE elegant/distinctive display face (condensed serif here), set clean and dominant across one or two lines; the type IS the poster. ¬I₁ = plain body face /",
+   "complete": false,
+   "prompt": "2x2 grid, 16:9, do this for 4 questions that baffle humans: I₁  ELEGANT SINGLE‑FACE WORDMARK (master)   the phrase in ONE elegant/distinctive display face (condensed serif here),       set clean and dominant across one or two lines; the type IS the poster.   ¬I₁ = plain body face / multiple faces / small type / type sharing space with a separate illustration. I₂  NARRATIVE INSERTS IN LETTERFORMS   story icons integrated into the letters' anatomy — rocket through a counter, trail       as a connective swash, stars in counters, crescent as diacritic; the inserts read as part of the type composition,       not stickers.   ¬I₂ = icons beside/behind the type as separate art / floating stickers / inserts ignoring letter anatomy. I₃  STORY SEQUENCE LEGIBLE   the inserts imply the narrative sequence (launch → trail → destination moon/stars); the eye       follows the mission through the lockup.   ¬I₃ = random icons / no sequence / inserts that don't connect. I₄  TWO‑INK MINIMAL   one ink on a light ground (black on cream); no color, no extra imagery, generous negative space.       ¬I₄ = color / gradient / extra scenery / busy ground. I₅  LEGIBILITY PRESERVED   despite the inserts, every letter reads; no insert breaks a letter beyond recognition.       ¬I₅ = broken letters / illegible word / inserts overwhelming the type. η   HONEST TYPE   consistent letterform weight, clean insert linework, balanced counters. FORBIDDEN = plain wordmark · stickers beside type · inserts unrelated to story · color · extra imagery · illegible letters · inserts breaking letters · multiple faces",
+   "text": {
+    "en": {
+     "title": "2x2 Minimal Narrative Wordmark Poster Grid",
+     "summary": "A 2x2 grid of two-ink minimalist typographic posters integrating sequential story icons directly into clean condensed serif letterforms.",
+     "tags": [
+      "Typography",
+      "2x2 Grid",
+      "Minimalist Poster",
+      "Wordmark"
+     ]
+    },
+    "zh": {
+     "title": "四宫格极简叙事艺术字海报",
+     "summary": "16:9 四宫格双色极简字体海报，将故事图标无缝融入优雅衬线字母结构中，兼具叙事感与高辨识度。",
+     "tags": [
+      "字体设计",
+      "四宫格",
+      "极简海报"
+     ]
+    },
+    "zh-TW": {
+     "title": "四宮格極簡敘事藝術字海報",
+     "summary": "16:9 四宮格雙色極簡字體海報，將故事圖示無縫融入優雅襯線字母結構中，兼具敘事節奏與清晰可讀性。",
+     "tags": [
+      "字體設計",
+      "四宮格",
+      "極簡海報"
+     ]
+    },
+    "ko": {
+     "title": "2x2 미니멀 서사 워드마크 포스터 그리드",
+     "summary": "세리프 글자 구조 안에 이야기 아이콘을 자연스럽게 통합한 2색 미니멀 타이포그래피 포스터 4종 그리드입니다.",
+     "tags": [
+      "타이포그래피",
+      "미니멀포스터",
+      "2x2그리드"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-32",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-32.webp"
+    ],
+    "poster": "image-editing-32-sm.webp",
+    "width": 1066,
+    "height": 1600
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "sourceUrl": "https://x.com/pictsbyai/status/2127678588212162797",
+   "needsReference": false,
+   "preview": "A medium lifestyle portrait centers a young man standing on an Italian coastal harbor promenade, facing the camera with a slight torso turn and level shoulders. He has short-to-medium dark brown hair tapered at the ears, parted left of center with a matte finish and windblown",
+   "complete": false,
+   "prompt": "A medium lifestyle portrait centers a young man standing on an Italian coastal harbor promenade, facing the camera with a slight torso turn and level shoulders. He has short-to-medium dark brown hair tapered at the ears, parted left of center with a matte finish and windblown flyaways on the right, and wears black wayfarer sunglasses, a deep navy zip-up vest over a heather gray crewneck sweater, wide-leg indigo denim jeans, and a gold dress watch with a black leather strap. His expression is confident and composed with neutral eyebrows and slightly parted lips, while his arms are casually folded across his torso, his relaxed right hand gripping his left upper forearm with naturally curved fingers and an upward-pointing thumb. He stands on irregular cool gray stone pavers with metal drainage grates to the lower right; behind him, a worn off-white wooden rowboat, moored white motorboats on rippled water, and a dark wood park bench with seated people occupy the midground, framed by weathered multi-story terracotta, coral, ochre, and cream plaster buildings with dark green shutters and white café awnings on the right and a lush Mediterranean hillside of pine and cypress trees with a small stone tower on the left. Late afternoon natural daylight from the upper right casts soft, open-shade light with gray shadows across the foreground and crisp warm sunlight onto the background facades, preserving highlights on his hand, watch bezel, and the blue sky's clouds within a complementary slate gray, navy, and terracotta palette that evokes a calm, sophisticated coastal afternoon. Captured straight-on as a realistic digital photograph on a 35mm lens at f/4, ISO 100, and 1/500s with medium depth of field, tack-sharp subject focus, minimal digital noise, and natural color grading with subtly muted blues and warm highlights, framed in a 2:3 aspect ratio.",
+   "text": {
+    "en": {
+     "title": "Italian Coastal Harbor Afternoon Menswear Portrait",
+     "summary": "A relaxed late-afternoon lifestyle portrait of a young man in a navy vest and sunglasses standing along an Italian harbor promenade with pastel facades.",
+     "tags": [
+      "Italian Coast",
+      "Lifestyle Portrait",
+      "Menswear",
+      "Golden Light"
+     ]
+    },
+    "zh": {
+     "title": "意大利海港步道午后男士肖像",
+     "summary": "柔和午后光影下的意大利海港生活方式人像，身穿藏青马甲与墨镜的青年立于石板步道，背景为彩绘楼房与游艇。",
+     "tags": [
+      "意大利海港",
+      "生活方式",
+      "男士街拍"
+     ]
+    },
+    "zh-TW": {
+     "title": "義大利海港步道午後男士肖像",
+     "summary": "柔和午後光影下的義大利海港生活風格人像，身穿藏青背心與墨鏡的青年立於石板步道，背景為彩繪建築與港灣遊艇。",
+     "tags": [
+      "義大利海港",
+      "生活風格",
+      "男士街拍"
+     ]
+    },
+    "ko": {
+     "title": "이탈리아 해안 항구 오후 라이프스타일 화보",
+     "summary": "네이비 베스트와 선글라스를 착용한 청년이 파스텔 건물과 보트가 어우러진 이탈리아 항구 산책로에 서 있는 인물 사진입니다.",
+     "tags": [
+      "이탈리아해안",
+      "라이프스타일",
+      "남성화보"
+     ]
+    }
+   }
+  },
+  {
+   "id": "illustration-art-32",
+   "category": "illustration-art",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "illustration-art-32.webp"
+    ],
+    "poster": "illustration-art-32-sm.webp",
+    "width": 1200,
+    "height": 670
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "sourceUrl": "https://x.com/Gdgtify/status/2115058179193381063",
+   "needsReference": false,
+   "preview": "{ \"flow_analysis\": \"compute edge-direction field θ and curvature field κ across $ SUBJECT; derive flow vector field F = ∇θ; curl(F) drives coil tightness, divergence(F) drives coil spacing\", \"strip_conversion\": \"convert every streamline of F into a tightly coiled quilling strip",
+   "complete": false,
+   "prompt": "{\n    \"flow_analysis\": \"compute edge-direction field θ and curvature field κ across $ SUBJECT; derive flow vector field F = ∇θ; curl(F) drives coil tightness, divergence(F) drives coil spacing\",\n    \"strip_conversion\": \"convert every streamline of F into a tightly coiled quilling strip; coil radius = 1/|κ| at that point; strip follows the flow without breaking it\",\n    \"recursion\": \"each large coil recursively contains 2–4 smaller nested coils aligned to the same local flow direction; recursion depth capped so the silhouette stays readable\",\n    \"material\": \"dyed paper quilling strips, satin finish, low specular, visible fibrous edges; gilded tips (gold leaf) at terminal ends of strips only; no other material\",\n    \"support\": \"shallow white plinth, no visible armature, no wire, no plastic\",\n    \"lighting\": \"global illumination + soft top fill; hard raking key from ~20° above horizon, aligned to F; reveals micro-relief on every coil edge and paper fiber\",\n    \"camera\": \"shallow DOF f/1.8; focal plane on the nearest coil edge cluster; paper fibers resolved at the focal plane; background coils fall into soft bokeh\",\n    \"result\": \"a quilled-paper sculpture of $ SUBJECT in which every curve becomes nested spirals of razor-clean paper geometry\",\n    \"negative\": \"wire armature, plastic, glossy resin, painted illustration, flat 2D, 3D render sheen, blurred paper fibers, random coils off-flow, pasted-on decoration\"\n}",
+   "text": {
+    "en": {
+     "title": "Nested Flow-Field Quilled Paper Sculpture",
+     "summary": "A macro-lit sculptural artwork made of dyed satin paper quilling strips with gold-leaf tips coiled recursively along mathematical flow curves.",
+     "tags": [
+      "Paper Quilling",
+      "Sculpture",
+      "Macro Photography",
+      "Craft Art"
+     ]
+    },
+    "zh": {
+     "title": "流场嵌套衍纸金箔微距雕塑",
+     "summary": "由彩色哑光衍纸条沿曲率流场层层嵌套卷曲而成的立体纸艺雕塑，末端点缀金箔，浅景深微距呈现纸纤维质感。",
+     "tags": [
+      "衍纸艺术",
+      "纸艺雕塑",
+      "微距质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "流場嵌套捲紙金箔微距雕塑",
+     "summary": "由染色霧面捲紙條沿流場曲線層層嵌套而成的立體紙藝雕塑，末端點綴金箔，以淺景深微距展現細膩紙纖維。",
+     "tags": [
+      "捲紙藝術",
+      "紙藝雕塑",
+      "微距質感"
+     ]
+    },
+    "ko": {
+     "title": "유선형 중첩 페이퍼 퀼링 금박 조각",
+     "summary": "금박 끝단이 더해진 염색 퀼링 종이띠가 곡률 흐름을 따라 중첩 감긴 섬세한 매크로 조명 입체 종이 조각 작품입니다.",
+     "tags": [
+      "페이퍼퀼링",
+      "종이조각",
+      "매크로아트"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-41",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-41.webp"
+    ],
+    "poster": "portrait-photography-41-sm.webp",
+    "width": 1024,
+    "height": 1024
+   },
+   "ratio": "1:1",
+   "author": {
+    "name": "Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "sourceUrl": "https://x.com/Gdgtify/status/2115144749032333331",
+   "needsReference": false,
+   "preview": "A fun prompt for melting rigid objects. Tested it with Nano Banana 2.1 2x2 grid, do this for 4 popular objects, including Tesla Optimus Robot {<instructions> Input = Rigid Object Act as a Surrealist Painter (Dali style) but photoreal. Function Melt_It ($ Object) Anchor",
+   "complete": false,
+   "prompt": "A fun prompt for melting rigid objects. Tested it with Nano Banana 2.1\n\n2x2 grid, do this for 4 popular objects, including Tesla Optimus Robot {<instructions>\nInput = Rigid Object \nAct as a Surrealist Painter (Dali style) but photoreal.\nFunction Melt_It ($ Object)\n Anchor:  `[$Object] :: [Melting Wax/Plastic]::5`\n Morphology:  `Surrealist distortion, [$Object] losing its structural integrity and dripping like hot wax, pooling on the floor, stretching and warping while retaining identifiable features::4`\n Material Physics:  `Viscous fluid dynamics, semi-solid state, glossy wet sheen, stretching textures, realistic melting physics::3`\n Illumination:  `Hot desert sun, hard shadows, high contrast, warm color palette::2`\n Render Stack  `Surrealist photography, 8k, sharp focus, Salvador Dali aesthetic in Unreal Engine::1`\n Negative:  `[Solid, rigid, straight lines, cold, frozen, broken shards]:: -1`\n Output: Generate prompt for [$Object].\n</instructions>\n\n}",
+   "text": {
+    "en": {
+     "title": "2x2 Dali-Style Melting Rigid Objects Grid",
+     "summary": "A 2x2 surrealist photorealistic grid depicting rigid everyday and futuristic objects melting like hot glossy wax under harsh desert sunlight.",
+     "tags": [
+      "Surrealism",
+      "Melting Physics",
+      "2x2 Grid",
+      "Concept Art"
+     ]
+    },
+    "zh": {
+     "title": "达利风刚性物体融化四宫格",
+     "summary": "2x2 超现实主义写实四宫格，呈现机器人等坚硬物体在炙热沙漠烈日下如热蜡般流动融化的奇幻质感。",
+     "tags": [
+      "超现实主义",
+      "融化特效",
+      "四宫格"
+     ]
+    },
+    "zh-TW": {
+     "title": "達利風剛性物體融化四宮格",
+     "summary": "2x2 超現實主義寫實四宮格，呈現機器人等堅硬物體在炙熱沙漠烈日下如熱蠟般流動融化的奇幻視覺質感。",
+     "tags": [
+      "超現實主義",
+      "融化特效",
+      "四宮格"
+     ]
+    },
+    "ko": {
+     "title": "달리풍 단단한 사물 용해 2x2 초현실 그리드",
+     "summary": "뜨거운 사막 햇볕 아래 단단한 사물과 로봇이 녹은 왁스처럼 흘러내리는 초현실 실사 2x2 그리드 프롬프트입니다.",
+     "tags": [
+      "초현실주의",
+      "용해효과",
+      "2x2그리드"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-24",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-24.webp"
+    ],
+    "poster": "posters-typography-24-sm.webp",
+    "width": 1122,
+    "height": 1402
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "RenRose321",
+    "url": "https://x.com/RenRose321"
+   },
+   "sourceUrl": "https://x.com/RenRose321/status/2116241175355052464",
+   "needsReference": false,
+   "preview": "A crochet-amigurumi Halloween diorama inspired by the Cancer Moon and Scorpio Sun: a black cat in a tiny velvet-style cape welcomes two smiling little ghosts into a haunted Victorian mansion. A dollhouse cutaway reveals a cozy kitchen, a pumpkin-filled parlor and a soft attic",
+   "complete": false,
+   "prompt": "A crochet-amigurumi Halloween diorama inspired by the Cancer Moon and Scorpio Sun:\n\n a black cat in a tiny velvet-style cape welcomes two smiling little ghosts into a haunted Victorian mansion. A dollhouse cutaway reveals a cozy kitchen, a pumpkin-filled parlor and a soft attic bed, surrounded by rust-colored yarn trees. Thick crochet stitches, felt details, warm window light, deep violet night, a small waning gibbous moon, welcoming theatrical spookiness, no lettering.",
+   "text": {
+    "en": {
+     "title": "Crochet Amigurumi Haunted Mansion Diorama",
+     "summary": "A cozy handmade crochet-and-felt Halloween dollhouse cutaway featuring a caped black cat welcoming smiling ghosts under a violet moonlit sky.",
+     "tags": [
+      "Crochet Art",
+      "Halloween",
+      "Diorama",
+      "Miniature"
+     ]
+    },
+    "zh": {
+     "title": "钩针毛线万圣节鬼屋微缩场景",
+     "summary": "手工毛线钩针与毛毡质感的万圣节维多利亚鬼屋剖面微缩场景，穿披风的黑猫在紫夜月光下迎接微笑小幽灵。",
+     "tags": [
+      "钩针毛线",
+      "万圣节",
+      "微缩场景"
+     ]
+    },
+    "zh-TW": {
+     "title": "鉤針毛線萬聖節鬼屋微縮場景",
+     "summary": "手工毛線鉤針與毛氈質感的萬聖節維多利亞鬼屋剖面微縮場景，披風黑貓在紫夜月光下迎接微笑小幽靈。",
+     "tags": [
+      "鉤針毛線",
+      "萬聖節",
+      "微縮場景"
+     ]
+    },
+    "ko": {
+     "title": "코바늘 아미구루미 할로윈 저택 디오라마",
+     "summary": "망토를 두른 검은 고양이가 웃는 유령들을 맞이하는 보랏빛 달밤의 손뜨개 할로윈 빅토리아 저택 단면 디오라마입니다.",
+     "tags": [
+      "코바늘아트",
+      "할로윈",
+      "미니어처"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-25",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-25.webp"
+    ],
+    "poster": "posters-typography-25-sm.webp",
+    "width": 1376,
+    "height": 768
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "sourceUrl": "https://x.com/Gdgtify/status/2128402861251846145",
+   "needsReference": false,
+   "preview": "2x2 grid, 16:9, do this for days that stunned humans: SELECT occluded_header, futurist_wireframe_hero, diagonal_vectors, hud_diagrams FROM Hybrid_SciFi_Posters WHERE subject = '[TOPIC]'; /* VISUAL RENDER LOGIC */ -- BACKGROUND (Img 4): Pitch-black cosmic void with faint grid",
+   "complete": false,
+   "prompt": "2x2 grid, 16:9, do this for days that stunned humans: SELECT occluded_header, futurist_wireframe_hero, diagonal_vectors, hud_diagrams \nFROM Hybrid_SciFi_Posters\nWHERE subject = '[TOPIC]';\n\n/* VISUAL RENDER LOGIC */\n-- BACKGROUND (Img 4): Pitch-black cosmic void with faint grid coordinates and tiny stars.\n-- OCCLUDED_HEADER (Img 4): Giant bold condensed white title '[TOPIC]' at the top, partially hidden behind the hero.\n-- FUTURIST_WIREFRAME_HERO (Img 2 + 4): AI_INFER(Dynamic forward-leaning hero/vehicle of [TOPIC]) built from sharp, angular Futurist color-blocks in burnt orange and cyan mixed with translucent glowing X-ray wireframe meshes.\n-- DIAGONAL_VECTORS (Img 2): Sweeping diagonal speed-ribbons and sharp kinetic arrows slicing upward across the bottom-left to top-right.\n-- HUD_DIAGRAMS (Img 4): Tiny glowing white waveforms, phase sequences, and math equations flanking the left and right margins.",
+   "text": {
+    "en": {
+     "title": "2x2 Futurist Wireframe Sci-Fi Poster Grid",
+     "summary": "A 2x2 grid of high-impact sci-fi posters combining burnt-orange and cyan angular heroes, glowing X-ray wireframes, occluded titles, and HUD telemetry.",
+     "tags": [
+      "Sci-Fi Poster",
+      "Wireframe",
+      "HUD Design",
+      "2x2 Grid"
+     ]
+    },
+    "zh": {
+     "title": "未来主义线框科幻海报四宫格",
+     "summary": "16:9 四宫格科幻海报设计，融合焦橙与青色锐角机甲造型、发光透视线框、遮挡大标题与边缘 HUD 数据图。",
+     "tags": [
+      "科幻海报",
+      "线框视觉",
+      "HUD设计"
+     ]
+    },
+    "zh-TW": {
+     "title": "未來主義線框科幻海報四宮格",
+     "summary": "16:9 四宮格科幻海報設計，融合焦橙與青色銳角機甲造型、發光透視線框、遮擋大標題與邊緣 HUD 數據圖。",
+     "tags": [
+      "科幻海報",
+      "線框視覺",
+      "HUD設計"
+     ]
+    },
+    "ko": {
+     "title": "2x2 퓨처리스트 와이어프레임 SF 포스터",
+     "summary": "오렌지·시안 컬러 블록과 발광 와이어프레임, 가려진 대형 타이틀, HUD 도식을 결합한 2x2 SF 포스터 그리드입니다.",
+     "tags": [
+      "SF포스터",
+      "와이어프레임",
+      "HUD디자인"
+     ]
+    }
+   }
+  },
+  {
+   "id": "illustration-art-33",
+   "category": "illustration-art",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "illustration-art-33.webp"
+    ],
+    "poster": "illustration-art-33-sm.webp",
+    "width": 928,
+    "height": 1152
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "heathergreen",
+    "url": "https://x.com/heathergreen"
+   },
+   "sourceUrl": "https://x.com/heathergreen/status/2129576594909925655",
+   "needsReference": false,
+   "preview": "glittery 3D winter wonderland illustration, Santa standing among snow-laden evergreen trees in a serene snowy forest, a small bunny nestled at his feet and a delicate bird perched in his open palm. Twinkling snowflakes and sparkling frost, cozy festive details, soft magical glow",
+   "complete": false,
+   "prompt": "glittery 3D winter wonderland illustration, Santa standing among snow-laden evergreen trees in a serene snowy forest, a small bunny nestled at his feet and a delicate bird perched in his open palm. Twinkling snowflakes and sparkling frost, cozy festive details, soft magical glow, rich icy blues and warm reds, polished dimensional textures, whimsical storybook charm, beautifully balanced composition.",
+   "text": {
+    "en": {
+     "title": "Glittery 3D Winter Wonderland Santa Illustration",
+     "summary": "A whimsical sparkling 3D holiday illustration of Santa in a snow-laden pine forest with a bunny at his feet and a delicate bird on his hand.",
+     "tags": [
+      "3D Illustration",
+      "Winter Holiday",
+      "Storybook",
+      "Festive"
+     ]
+    },
+    "zh": {
+     "title": "璀璨3D冬日森林圣诞老人插画",
+     "summary": "闪耀雪花与冰晶光泽的3D童话插画，圣诞老人立于皑皑雪松林间，脚边依偎着小兔，掌心停落着灵动小鸟。",
+     "tags": [
+      "3D插画",
+      "圣诞冬日",
+      "童话绘本"
+     ]
+    },
+    "zh-TW": {
+     "title": "璀璨3D冬日森林聖誕老人插畫",
+     "summary": "閃耀雪花與冰晶光澤的 3D 童話插畫，聖誕老人立於皚皚雪松林間，腳邊依偎著小兔，掌心停落著靈動小鳥。",
+     "tags": [
+      "3D插畫",
+      "聖誕冬日",
+      "童話繪本"
+     ]
+    },
+    "ko": {
+     "title": "반짝이는 3D 겨울 숲 산타 동화 일러스트",
+     "summary": "눈 덮인 전나무 숲속에서 토끼와 작은 새와 함께 있는 산타를 반짝이는 3D 동화풍으로 그린 따뜻한 겨울 일러스트입니다.",
+     "tags": [
+      "3D일러스트",
+      "겨울동화",
+      "크리스마스"
+     ]
+    }
+   }
+  },
+  {
+   "id": "illustration-art-34",
+   "category": "illustration-art",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "illustration-art-34.webp"
+    ],
+    "poster": "illustration-art-34-sm.webp",
+    "width": 1024,
+    "height": 1024
+   },
+   "ratio": "1:1",
+   "author": {
+    "name": "heathergreen",
+    "url": "https://x.com/heathergreen"
+   },
+   "sourceUrl": "https://x.com/heathergreen/status/2128423034847404392",
+   "needsReference": false,
+   "preview": "A little something for the book lovers! 📚❤️ This using Nano Banana 2.1 and generated with Magnific is great for creating sublimation designs or clipart for mugs, tote bags, T-shirts, stickers, bookmarks, and more. Try swapping out the text or experimenting with different color",
+   "complete": false,
+   "prompt": "A little something for the book lovers! 📚❤️ This using Nano Banana 2.1 and generated with Magnific is great for creating sublimation designs or clipart for mugs, tote bags, T-shirts, stickers, bookmarks, and more. Try swapping out the text or experimenting with different color palettes to make it your own!\n👉PROMPT: A 3D render of a heart-shaped arrangement made of various pastel-colored books, both open and closed, set against a pure, clean white background with no drop shadows, cast shadows, gradients, or background texture. The books are in rich emerald, ruby, sapphire, and amber. Interspersed among the books are small, glowing fairy lights, tiny green leaves, and miniature red hearts. In the center of the heart shape, the text \"Bookworm AT HEART\" is written in a bold, rich forest green, stylized serif and script font. The overall aesthetic is whimsical, cozy, and clean, with even shadow-free lighting, crisp well-defined edges, and a high-quality, polished 3D illustration style, composed as a centered, isolated, print-ready design for sublimation.\n@magnific",
+   "text": {
+    "en": {
+     "title": "3D Heart-Shaped Bookworm Clipart Print Design",
+     "summary": "An isolated print-ready 3D illustration of jewel-toned books arranged into a glowing heart with fairy lights and \"Bookworm AT HEART\" lettering.",
+     "tags": [
+      "Sublimation Print",
+      "3D Clipart",
+      "Book Lover",
+      "Typography"
+     ]
+    },
+    "zh": {
+     "title": "心形书海3D文创印花插画",
+     "summary": "纯白无阴影底色的3D文创印花设计，宝石色调书本拼成爱心并点缀暖光灯串与“Bookworm AT HEART”艺术字。",
+     "tags": [
+      "文创印花",
+      "3D插画",
+      "书籍主题"
+     ]
+    },
+    "zh-TW": {
+     "title": "心形書海3D文創印花插畫",
+     "summary": "純白無陰影底色的 3D 文創印花設計，寶石色調書本拼成愛心並點綴暖光燈串與「Bookworm AT HEART」藝術字。",
+     "tags": [
+      "文創印花",
+      "3D插畫",
+      "書籍主題"
+     ]
+    },
+    "ko": {
+     "title": "하트 책 배열 3D 굿즈 프린트 일러스트",
+     "summary": "흰 배경 위에 보석 색감의 책들을 하트 모양으로 배치하고 전구 장식과 문구를 넣은 인쇄용 3D 클립아트 디자인입니다.",
+     "tags": [
+      "굿즈디자인",
+      "3D클립아트",
+      "북러버"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-ecommerce-39",
+   "category": "product-ecommerce",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "product-ecommerce-39.webp"
+    ],
+    "poster": "product-ecommerce-39-sm.webp",
+    "width": 1600,
+    "height": 1073
+   },
+   "ratio": "3:2",
+   "author": {
+    "name": "heathergreen",
+    "url": "https://x.com/heathergreen"
+   },
+   "sourceUrl": "https://x.com/heathergreen/status/2128791440692228544",
+   "needsReference": false,
+   "preview": "A cozy, moody Christmas mockup for my fellow designers! 🎄 Perfect for showcasing holiday artwork, printable wall art, and illustrations in a warm, festive setting. Easily customize the colors and decor to suit your own designs. Mockup created with Nano Banana 2.1 and generated",
+   "complete": false,
+   "prompt": "A cozy, moody Christmas mockup for my fellow designers! 🎄 Perfect for showcasing holiday artwork, printable wall art, and illustrations in a warm, festive setting. Easily customize the colors and decor to suit your own designs. Mockup created with Nano Banana 2.1 and generated with \n👉PROMPT: A vertical, wooden-framed picture frame with a white mat and blank center is centered on a plush, shaggy festive green armchair. The chair has black metal legs and is positioned in a dimly lit living room with dark green walls. In the background, a white Christmas tree with twinkle lights is visible alongside a bookshelf, a floor lamp, and a dark sofa, creating a cozy, moody holiday interior. A strand of white twinkle lights lies on the floor in front of the chair. The lighting is focused on the frame and the chair, highlighting the texture of the faux fur.\n@magnific",
+   "text": {
+    "en": {
+     "title": "Cozy Moody Christmas Frame Mockup Scene",
+     "summary": "A dimly lit holiday interior mockup showcasing a blank wooden wall-art frame on a shaggy green armchair with a twinkling white Christmas tree behind.",
+     "tags": [
+      "Frame Mockup",
+      "Holiday Interior",
+      "Product Display",
+      "Cozy Mood"
+     ]
+    },
+    "zh": {
+     "title": "温馨圣诞氛围画框样机展示图",
+     "summary": "暗调温馨的圣诞客厅画框样机，空白木质画框置于毛绒绿单人沙发上，背景点缀闪亮白色圣诞树与暖光灯串。",
+     "tags": [
+      "画框样机",
+      "圣诞氛围",
+      "商品展示"
+     ]
+    },
+    "zh-TW": {
+     "title": "溫馨聖誕氛圍畫框樣機展示圖",
+     "summary": "暗調溫馨的聖誕客廳畫框樣機，空白木質畫框置於毛絨綠單人沙發上，背景點綴閃亮白色聖誕樹與暖光燈串。",
+     "tags": [
+      "畫框樣機",
+      "聖誕氛圍",
+      "商品展示"
+     ]
+    },
+    "ko": {
+     "title": "아늑한 크리스마스 인테리어 액자 목업",
+     "summary": "초록색 퍼 암체어 위에 빈 원목 액자를 배치하고 흰 크리스마스트리와 조명을 더한 감성 연말 아트워크 목업입니다.",
+     "tags": [
+      "액자목업",
+      "크리스마스",
+      "인테리어"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-26",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-26.webp"
+    ],
+    "poster": "posters-typography-26-sm.webp",
+    "width": 1289,
+    "height": 1600
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "heathergreen",
+    "url": "https://x.com/heathergreen"
+   },
+   "sourceUrl": "https://x.com/heathergreen/status/2115006337767907690",
+   "needsReference": false,
+   "preview": "A spooky, richly detailed vintage Halloween storybook illustration. Across the top, clearly display the exact text: “When black cats prowl and pumpkins gleam, may luck be yours on Halloween.” Below it, groups of sleek black cats prowl down a cobblestone street toward the viewer",
+   "complete": false,
+   "prompt": "A spooky, richly detailed vintage Halloween storybook illustration. Across the top, clearly display the exact text: “When black cats prowl and pumpkins gleam, may luck be yours on Halloween.” Below it, groups of sleek black cats prowl down a cobblestone street toward the viewer, framed by charming vintage homes and towering gnarled trees. Glowing jack-o’-lanterns line the sidewalks, casting warm amber light against cool moonlit shadows; add a thin veil of mist, dramatic silhouettes, intricate textures, and an atmospheric, whimsical-yet-eerie mood. Balanced poster composition, crisp focal details, cohesive antique color palette.",
+   "text": {
+    "en": {
+     "title": "Vintage Halloween Black Cats Storybook Poster",
+     "summary": "A richly detailed antique Halloween poster with exact rhyming header text above sleek black cats prowling down a misty jack-o'-lantern street.",
+     "tags": [
+      "Vintage Poster",
+      "Halloween",
+      "Storybook Art",
+      "Typography"
+     ]
+    },
+    "zh": {
+     "title": "复古万圣节黑猫童话诗句海报",
+     "summary": "细节丰富的复古万圣节绘本海报，顶部精确呈现英文韵诗，下方黑猫成群穿行于南瓜灯照亮的薄雾石板街。",
+     "tags": [
+      "复古海报",
+      "万圣节",
+      "绘本插画"
+     ]
+    },
+    "zh-TW": {
+     "title": "復古萬聖節黑貓童話詩句海報",
+     "summary": "細節豐富的復古萬聖節繪本海報，頂部精確呈現英文韻詩，下方黑貓成群穿行於南瓜燈照亮的薄霧石板街。",
+     "tags": [
+      "復古海報",
+      "萬聖節",
+      "繪本插畫"
+     ]
+    },
+    "ko": {
+     "title": "빈티지 할로윈 검은 고양이 동화 포스터",
+     "summary": "상단에 시적인 할로윈 문구를 배치하고 안개 낀 호박등 골목을 걷는 검은 고양이들을 그린 빈티지 동화풍 포스터입니다.",
+     "tags": [
+      "빈티지포스터",
+      "할로윈",
+      "동화일러스트"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-34",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-34.webp"
+    ],
+    "poster": "image-editing-34-sm.webp",
+    "width": 893,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "Faeiz4Ai",
+    "url": "https://x.com/Faeiz4Ai"
+   },
+   "sourceUrl": "https://x.com/Faeiz4Ai/status/2125124006202200455",
+   "needsReference": false,
+   "preview": "Create an ultra-photorealistic professional street-fashion photograph of a young adult Arab woman standing naturally on a lively modern Arab city street. A young woman with naturally beautiful Arab facial features, fair natural skin, expressive brown eyes, and long, wavy",
+   "complete": false,
+   "prompt": "Create an ultra-photorealistic professional street-fashion photograph of a young adult Arab woman standing naturally on a lively modern Arab city street.\n\nA young woman with naturally beautiful Arab facial features, fair natural skin, expressive brown eyes, and long, wavy dark-brown hair falling over her shoulders. She wears a simple white headscarf, with a calm expression and a subtle natural smile, looking toward the camera.\n\nShe wears an elegant oversized taupe-beige double-breasted trench coat with wide classic lapels, structured shoulders, and visible buttons. Underneath, a thick white ribbed turtleneck sweater. A black backpack strap rests naturally over one shoulder.\n\nShe stands comfortably with a relaxed posture, holding a white takeaway coffee cup with a lid in one hand while her other hand rests inside her coat pocket.\n\nThe setting is a lively contemporary Arab city street featuring modern Arabic-inspired architecture, authentic local storefronts, urban buildings, and naturally moving pedestrians in the background, creating a believable everyday urban atmosphere.\n\nVertical 9:16 composition, medium-length portrait framed from mid-thigh upward, front-facing eye-level camera angle, centrally positioned subject, natural perspective, and professional editorial street-fashion photography.\n\nSoft natural daylight, realistic skin pores, intricate facial details, individually defined hair strands, authentic fabric textures, natural clothing folds, physically accurate shadows, shallow depth of field, and beautifully controlled optical background blur.\n\nApply seven essential photorealism principles: professional full-frame camera aesthetics, authentic 85mm lens perspective, lifelike skin texture, precise material details, realistic urban atmosphere, natural optical bokeh, and physically accurate lighting.\n\nOptimize specifically for Nano Banana 2.1, prioritizing exceptional micro-details, authentic colors, accurate anatomy, natural proportions, and cinematic photographic realism.\n\nThe final image must be indistinguishable from genuine professional photography, with premium fashion editorial quality.\n\nNo CGI appearance, no artificial skin, no excessive beauty retouching, no distorted anatomy, no extra fingers, no artificial lighting effects, no text, no logos, and no watermarks.",
+   "text": {
+    "en": {
+     "title": "Modern Arab City Trench Coat Street Portrait",
+     "summary": "An 85mm natural-daylight street-fashion photograph of a young Arab woman in a taupe trench coat and headscarf holding takeaway coffee on a lively boulevard.",
+     "tags": [
+      "Street Fashion",
+      "85mm Portrait",
+      "Urban Lifestyle",
+      "Photorealism"
+     ]
+    },
+    "zh": {
+     "title": "现代阿拉伯街区风衣时尚街拍",
+     "summary": "85mm自然光街拍人像，身穿灰褐双排扣风衣与白色头巾的年轻阿拉伯女性手持外带咖啡，立于现代城市街头。",
+     "tags": [
+      "时尚街拍",
+      "85mm人像",
+      "自然光影"
+     ]
+    },
+    "zh-TW": {
+     "title": "現代阿拉伯街區風衣時尚街拍",
+     "summary": "85mm 自然光街拍人像，身穿灰褐雙排扣風衣與白色頭巾的年輕阿拉伯女性手持外帶咖啡，立於現代城市街頭。",
+     "tags": [
+      "時尚街拍",
+      "85mm人像",
+      "自然光影"
+     ]
+    },
+    "ko": {
+     "title": "현대 아랍 거리 트렌치코트 스트리트 화보",
+     "summary": "토프 베이지 트렌치코트와 화이트 헤드스카프를 착용한 아랍 여성이 커피를 들고 현대적인 도심 거리에 선 85mm 자연광 화보입니다.",
+     "tags": [
+      "스트리트패션",
+      "85mm인물",
+      "자연광"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-27",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-27.webp"
+    ],
+    "poster": "posters-typography-27-sm.webp",
+    "width": 1376,
+    "height": 768
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "sourceUrl": "https://x.com/Gdgtify/status/2126018398740246960",
+   "needsReference": false,
+   "preview": "2x2 grid, 16:9, do this for different pairs of subjects based on shinigam manga: 2x2 grid, AI picks forms based on topics in the news this week 16:9 INPUT: $ SUBJECT # ── 1. SEMANTIC DECOMPOSITION ──────────────────── DNA = analyze($ SUBJECT) FORM_A =",
+   "complete": false,
+   "prompt": "2x2 grid, 16:9, do this for different pairs of subjects based on shinigam manga:  2x2 grid, AI picks forms based on topics in the news this week 16:9 INPUT: $ SUBJECT\n\n# ── 1. SEMANTIC DECOMPOSITION ────────────────────\n\nDNA = analyze($ SUBJECT)\n\nFORM_A       = infer_primary_visual_embodiment(DNA)\nFORM_B       = infer_complementary_symbolic_form(DNA)\nRELATIONSHIP = infer_semantic_relationship(FORM_A, FORM_B)\nLANDMARKS    = extract_minimum_recognition_features(FORM_A, FORM_B)\nPALETTE      = infer_high_contrast_palette(DNA, max_colors=3)\n\n# ── 2. RECIPROCAL CONTOUR SOLVER ─────────────────\n\nCONTOUR_SHARED = optimize(\n    silhouette(FORM_A),\n    inverse_silhouette(FORM_B),\n    recognition_accuracy,\n    curvature_continuity\n)\n\nREGION_A = positive_space(CONTOUR_SHARED)\nREGION_B = negative_space(CONTOUR_SHARED)\n\nCONSTRAINT:\n    boundary(REGION_A) == boundary(REGION_B)\n\nMaximize dual recognition.\nMinimize independent outlines.\n\n# ── 3. CONCEPT ANCHORS ───────────────────────────\n\n:: \"Extreme figure-ground ambiguity\"\n:: \"Reciprocal organic silhouettes\"\n:: \"Minimalist conceptual poster\"\n:: \"Continuous Bézier geometry\"\n:: \"Hidden semantic duality\"\n\n# ── 4. VISUAL INSTRUCTION ───────────────────────\n\nCreate an exceptionally intelligent minimalist visual\nmetaphor representing $ SUBJECT.\n\nDo not illustrate FORM_A and FORM_B as separate objects.\n\nInstead, construct a single monumental shared contour\nthat simultaneously defines both forms.\n\nTHE POSITIVE REALITY:\nRender FORM_A as an enormous, uninterrupted solid\nsilhouette extending beyond selected canvas boundaries.\n\nReduce its visual identity to the smallest possible\nnumber of recognizable geometric features.\n\nTHE NEGATIVE REALITY:\nCarve FORM_B directly from the surrounding negative\nspace of FORM_A.\n\nThe secondary form must emerge naturally from the\nprimary form's exterior boundary, internal curvature,\naperture or missing mass.\n\nTHE SHARED BOUNDARY:\nEvery major curve performs two visual functions.\n\nA protrusion belonging to FORM_A becomes an indentation\nbelonging to FORM_B.\n\nAn exterior edge becomes another form's interior edge.\n\nA structural opening becomes an independent silhouette.\n\nTHE RECOGNITION MARKERS:\nUse only a few precisely positioned visual landmarks\nto complete the optical illusion.\n\nA dot, notch, aperture, sharp angle or isolated shape\nmay establish an entire secondary identity.\n\nUse eyes only when biologically or symbolically relevant.\n\nTHE CHROMATIC FIELD:\nAssign one dominant dark color, one light contrasting\ncolor and one powerful contextual accent.\n\nColor separates visual realities without separating\ntheir shared physical boundaries.\n\n# ── 5. CONSTRAINT SATISFACTION ───────────────────\n\nC1: independent_objects == forbidden\nC2: shared_contour == mandatory\nC3: palette <= 3_colors\nC4: shading == none\nC5: geometry == smooth_and_deliberate\nC6: texture == none\nC7: recognition == immediate_then_secondary\nC8: subject_relevance == absolute\n\nNo gradients, outlines, decorative patterns, typography,\nframes, realistic rendering or extraneous details.\n\nDo not reuse reference-specific animals, faces or\nnarratives unless relevant to $ SUBJECT.\n\nOUTPUT:\nA visually arresting optical poster that contains\ntwo distinct meanings within one inseparable shape.\n\nExtreme simplicity. Maximum semantic depth.\nSingle edge-to-edge composition.\nAdapt aspect ratio to the dominant shared contour.",
+   "text": {
+    "en": {
+     "title": "2x2 Figure-Ground Optical Silhouette Poster Grid",
+     "summary": "A 2x2 grid of 3-color minimalist optical-illusion posters using one shared continuous contour to reveal two interlocking symbolic forms.",
+     "tags": [
+      "Optical Illusion",
+      "Negative Space",
+      "Minimalist Poster",
+      "2x2 Grid"
+     ]
+    },
+    "zh": {
+     "title": "正负形共用轮廓视错觉海报四宫格",
+     "summary": "16:9 四宫格极简三色视错觉海报，仅用一条连续共用轮廓线同时勾勒出正负空间中的双重隐喻意象。",
+     "tags": [
+      "正负形设计",
+      "视错觉海报",
+      "极简构图"
+     ]
+    },
+    "zh-TW": {
+     "title": "正負形共用輪廓視錯覺海報四宮格",
+     "summary": "16:9 四宮格極簡三色視錯覺海報，僅用一條連續共用輪廓線同時勾勒出正負空間中的雙重隱喻意象。",
+     "tags": [
+      "正負形設計",
+      "視錯覺海報",
+      "極簡構圖"
+     ]
+    },
+    "ko": {
+     "title": "2x2 네거티브 스페이스 착시 실루엣 포스터",
+     "summary": "하나의 공유 윤곽선으로 두 가지 상징적 형상을 동시에 드러내는 3색 미니멀 착시 포스터 2x2 그리드입니다.",
+     "tags": [
+      "네거티브스페이스",
+      "착시포스터",
+      "미니멀디자인"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-35",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-35.webp"
+    ],
+    "poster": "image-editing-35-sm.webp",
+    "width": 1376,
+    "height": 768
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "sourceUrl": "https://x.com/Gdgtify/status/2126280123619897631",
+   "needsReference": false,
+   "preview": "2x2 grid, 16:9, do this for 4 legendary mathematicians in this style = { <modernist_symbol_relationship_portrait> CORE IDEA: Reduce the subject into a bold modernist portrait or symbolic relationship scene using only a handful of flat shapes, then introduce subtle construction",
+   "complete": false,
+   "prompt": "2x2 grid, 16:9, do this for 4 legendary mathematicians in this style = {\n<modernist_symbol_relationship_portrait>\nCORE IDEA:\nReduce the subject into a bold modernist portrait or symbolic relationship scene using only a handful of flat shapes, then introduce subtle construction geometry and conceptual diagrams behind the image to reveal a second intellectual layer.\nMEDIUM:\nMid-century editorial illustration × geometric portrait × symbolic relationship design × restrained diagram art.\nVISUAL PHILOSOPHY:\nFIRST GLANCE:\nsimple emotional poster.\nSECOND GLANCE:\nhidden conceptual system.\nSUBJECT FORM:\nReduce the main subject to approximately 5–12 major shapes.\nFavor:\nprofile silhouettes,\nlarge hair masses,\ncircular heads,\nsimplified hands,\nsweeping clothing shapes,\nanimal silhouettes,\ngeometric objects,\nclean environmental blocks.\nPALETTE:\n4–6 colors maximum.\nSuggested behavior:\nwarm cream,\ncharcoal or deep navy,\none strong warm color,\none contrasting cool color,\none small highlight accent.\nInfer the actual palette from the subject.\nBACKGROUND:\nLarge circular or irregular geometric fields.\n</modernist_symbol_relationship_portrait>\n<transformation> - Identify the subject’s strongest emotional, relational, conceptual, or behavioral moment.\nDo not attempt to depict everything associated with the subject.\nChoose one simple visual interaction that communicates its essence.\nReduce the primary forms into broad flat shapes.\nEliminate realistic facial detail except for one or two necessary identifying cues.\nConvert complex hair, fur, clothing, machinery, architecture, vegetation, or texture into clean silhouette masses.\nUse one large circular, oval, rectangular, or irregular color field behind the subject as a compositional anchor.\nUse overlap instead of shading to create depth.\nIntroduce a subtle secondary layer of technical geometry:\nfaint circles,\nconstruction arcs,\ncrosshairs,\nrelationship lines,\norbit paths,\ndiagram nodes,\nproportional guides.\nThese elements should almost disappear at thumbnail size and reveal themselves only on closer inspection.\nWhen multiple entities appear, use shared shapes and overlaps to communicate their relationship.\nConvert abstract relationships into geometry:\nintimacy → overlapping forms,\nopposition → facing profiles,\ndependence → shared circular anchor,\ndistance → separated fields,\ntension → near-touching edges,\nprotection → enclosing arc,\ncommunication → connected line,\nhierarchy → nested scale,\nchange → shifting color field.\nIf the subject has no obvious human relationship, construct a symbolic relationship between its most important elements instead.\n</transformation>\n<shape_reduction_engine>\nBefore rendering, mentally reduce the subject into:\n  SILHOUETTE\n    +\n  ONE EMOTIONAL GESTURE\n    +\n  ONE SYMBOLIC OBJECT\n    +\n  ONE LARGE COLOR FIELD\n    +\n  ONE SUBTLE DIAGRAM SYSTEM\nRemove anything unnecessary beyond that.\n</shape_reduction_engine>\n<composition_rules>\nPrefer close or medium framing.\nOne primary silhouette dominates.\nOne secondary subject or symbolic object interacts with it.\nLarge color field behind both.\nUse asymmetry for sophistication.\nKeep external background almost empty.\nLet construction geometry remain delicate.\n</composition_rules>\n<finish> - Warm modernist conceptual portrait. - Immediately readable and emotionally accessible. - Graphic enough for a poster or cover. - Intelligent enough to reward close inspection. - A fusion of human editorial illustration and invisible schematic thinking. </finish>\n<avoid> - Avoid realistic rendering. - Avoid complex scenery. - Avoid dense infographic content. - Avoid excessive facial detail. - Avoid gradients unless extremely subtle. - Avoid more than six major colors. - Avoid construction geometry becoming the primary visual. - Avoid generic abstract shapes unrelated to the subject. </avoid> }",
+   "text": {
+    "en": {
+     "title": "2x2 Modernist Geometric Mathematician Portraits",
+     "summary": "A 2x2 mid-century editorial illustration grid reducing four legendary mathematicians into bold flat silhouettes layered over subtle geometric diagrams.",
+     "tags": [
+      "Modernist Art",
+      "Geometric Portrait",
+      "Editorial Illustration",
+      "2x2 Grid"
+     ]
+    },
+    "zh": {
+     "title": "现代主义几何肖像数学家四宫格",
+     "summary": "16:9 中世纪现代风杂志插画四宫格，用扁平色块剪影与细腻几何辅助线刻画四位传奇数学家的思想隐喻。",
+     "tags": [
+      "现代主义",
+      "几何肖像",
+      "杂志插画"
+     ]
+    },
+    "zh-TW": {
+     "title": "現代主義幾何肖像數學家四宮格",
+     "summary": "16:9 中世紀現代風雜誌插畫四宮格，以扁平色塊剪影與細膩幾何輔助線刻畫四位傳奇數學家的思想隱喻。",
+     "tags": [
+      "現代主義",
+      "幾何肖像",
+      "雜誌插畫"
+     ]
+    },
+    "ko": {
+     "title": "2x2 모더니스트 기하학 수학자 초상 그리드",
+     "summary": "전설적인 수학자 4인을 대담한 평면 실루엣과 섬세한 기하학 도식으로 표현한 미드센추리 에디토리얼 일러스트 2x2 그리드입니다.",
+     "tags": [
+      "모더니즘",
+      "기하학초상",
+      "에디토리얼"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-36",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-36.webp"
+    ],
+    "poster": "image-editing-36-sm.webp",
+    "width": 1600,
+    "height": 1600
+   },
+   "ratio": "1:1",
+   "author": {
+    "name": "92digitalartArt",
+    "url": "https://x.com/92digitalartArt"
+   },
+   "sourceUrl": "https://x.com/92digitalartArt/status/2116192901864583200",
+   "needsReference": false,
+   "preview": "Create a single photorealistic fashion editorial image arranged as a precise 2×2 grid of four equally sized photographs, separated by thin, clean white gutters. Overall square format. Each panel depicts the SAME beautiful adult woman, age 25, in a different extreme but",
+   "complete": false,
+   "prompt": "Create a single photorealistic fashion editorial image arranged as a precise 2×2 grid of four equally sized photographs, separated by thin, clean white gutters. Overall square format. Each panel depicts the SAME beautiful adult woman, age 25, in a different extreme but anatomically believable pose.\n\nCHARACTER AND WARDROBE LOCK:\nThe exact same woman appears in all four panels: an oval face, defined cheekbones, almond-shaped brown eyes, straight dark eyebrows, a small straight nose, full natural lips and a sleek dark pixie haircut. Natural skin texture and understated editorial makeup. She wears the exact same oversized acid-green tailored suit, black fitted tank top, chunky black leather loafers and small silver hoop earrings in every panel. Maintain identical facial structure, haircut, body proportions, clothing colours and accessories throughout. Expressions change, identity does not.\n\nSHARED SETTING:\nAn underground parking garage with concrete columns, painted white parking lines and overhead fluorescent strip lights. Consistent cool ambient lighting, restrained warm light in the distance, believable shadows and realistic fabric colours. The four photographs belong to the same fashion campaign.\n\nTOP LEFT — THE SHOE-FIRST SQUAT:\nShe drops into a deep, wide squat with both feet firmly planted, knees opening naturally outward. Her torso leans forward between her thighs. One elbow rests on its corresponding knee while the other hand loosely grips her jacket lapel. Her right loafer sits very close to the lens, oversized in the foreground. Chin lowered, she looks upward into the camera with a wicked asymmetric grin and one eyebrow raised.\nCamera at floor level, 16mm ultra-wide lens angled upward. Keep her face unobstructed between the knees, with a clearly readable connection between hips, legs and feet.\n\nTOP RIGHT — THE SIDEWAYS HUMAN KNOT:\nShe sits sideways on a low concrete parking barrier, pelvis fully supported. Her left foot rests firmly on the ground while her right knee is lifted toward her chest, right foot resting on the barrier. She bends her torso sideways to her left, plants her left palm on the barrier beside her hip, and curves her right arm over her head. Her face looks toward the lens beneath the raised arm, framed by the open space between elbow and shoulder. Mouth open in a fierce, spontaneous laugh.\nLow three-quarter camera position, 20mm wide lens, slight Dutch tilt. Show the supporting hand, seated hips and grounded foot so the unusual pose remains physically understandable.\n\nBOTTOM LEFT — THE OVERHEAD SPRAWL:\nShe lies on her back on clean concrete, her jacket spread beneath her shoulders. Her left leg extends diagonally across the frame, while her right knee bends outward with the right foot flat on the ground. Her left arm extends away from the body, palm relaxed. Her right hand reaches straight upward toward the overhead camera, fingers naturally spread, positioned beside rather than over her face. She gives the lens a theatrical mock gasp, eyes wide, lips parted with a hint of amusement.\nDirect overhead 20mm shot, full body visible. The reaching hand appears larger through proximity while her face remains clearly readable. White parking lines create a graphic composition around her body.\n\nBOTTOM RIGHT — THE FORWARD-FOLD AMBUSH:\nShe stands with feet wider than hip width and knees softly bent, folding forward at the hips toward the camera. Her left palm rests on her left thigh for support. Her right hand reaches toward the lens in a playful open-handed attempt to grab it. Her head lifts just enough for direct eye contact, neck naturally aligned. A crooked triumphant grin, nose slightly scrunched, one eye narrowed.\nCamera low and close, 18mm wide lens aimed upward. The reaching hand occupies one side of the foreground, not the centre, leaving her entire face visible. Keep enough of her hips and both legs in frame to explain the forward fold.\n\nPHOTOGRAPHIC FINISH:\nAuthentic high-fashion photography, lively imperfect timing, detailed skin, individual hair strands, visible fabric weave, believable suit folds and realistic leather. Bold perspective comes from camera placement and relative distance, never from stretched anatomy. Crisp expressive eyes, coherent lighting and contact shadows. Each panel has a distinct silhouette, expression and composition.\n\nLAYOUT AND ANATOMY CONSTRAINTS:\nExactly four panels. Exactly one instance of the same woman per panel. Four distinct poses, no repeated composition. No body parts crossing between panels. Exactly two arms and two legs per woman, anatomically coherent hands, connected shoulders and hips, plausible joint angles. Preserve the same face even when expression and camera angle change.\n\nNo extra people, identity drift, outfit changes, duplicated limbs, fused fingers, dislocated joints, stretched faces, plastic skin, CGI rendering, illustration, captions, lettering, logos or watermarks.",
+   "text": {
+    "en": {
+     "title": "2x2 Underground Garage Wide-Angle Fashion Grid",
+     "summary": "A square 2x2 fashion campaign grid locking one model in an acid-green suit across four bold ultra-wide poses in a concrete parking garage.",
+     "tags": [
+      "2x2 Grid",
+      "Wide-Angle",
+      "Character Lock",
+      "High Fashion"
+     ]
+    },
+    "zh": {
+     "title": "地下车库超广角四宫格高定大片",
+     "summary": "方形 2x2 高定时尚大片四宫格，锁定同一位身穿酸绿色西装的模特在地下车库中呈现四种极具张力的超广角姿态。",
+     "tags": [
+      "四宫格大片",
+      "超广角构图",
+      "角色一致性"
+     ]
+    },
+    "zh-TW": {
+     "title": "地下車庫超廣角四宮格高訂大片",
+     "summary": "方形 2x2 高訂時尚大片四宮格，鎖定同一位身穿酸綠色西裝的模特在地下車庫中呈現四種極具張力的超廣角姿態。",
+     "tags": [
+      "四宮格大片",
+      "超廣角構圖",
+      "角色一致性"
+     ]
+    },
+    "ko": {
+     "title": "지하주차장 초광각 2x2 하이패션 화보 그리드",
+     "summary": "애시드 그린 수트를 입은 동일 모델의 네 가지 과감한 초광각 포즈를 지하주차장에서 담아낸 정사각형 2x2 패션 캠페인입니다.",
+     "tags": [
+      "2x2그리드",
+      "초광각화보",
       "캐릭터일관성"
      ]
     }
