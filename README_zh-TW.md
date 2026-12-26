@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="assets/banner.jpg" alt="Awesome Nano Banana 2.1 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](README_zh-TW.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 簡介
 
-**Nano Banana 2.1 提示詞：193 則可直接複製的範例，附效果圖，涵蓋電商商品圖、照片編輯、多語言菜單、海報和人像。**
+**Nano Banana 2.1 提示詞：206 則可直接複製的範例，附效果圖，涵蓋電商商品圖、照片編輯、多語言菜單、海報和人像。**
 
 每則提示詞都附上它生成的圖片：直接複製，或送到試用台改幾處細節再跑。
 
@@ -83,10 +83,10 @@ done
 ## 📑 目錄
 
 - [⭐ 精選](#featured) (6)
-- [🛍️ 商品與電商](prompts/product-ecommerce_zh-TW.md) (39) — 白底主圖、換場景、配色預覽、虛擬試穿和節日場景，商品本身保持不變。
-- [✏️ 照片編輯](prompts/image-editing_zh-TW.md) (35) — 上傳一張照片，做修圖、老照片修復、風格轉換或桌布。
-- [🔤 文字、菜單與海報](prompts/posters-typography_zh-TW.md) (26) — 黑板菜單、報紙、招牌和海報，每個字和價格都要寫對。
-- [📷 人像與攝影](prompts/portrait-photography_zh-TW.md) (41) — 手機隨拍、時裝大片和底片人像，部分會鎖定參考照片裡的臉。
+- [🛍️ 商品與電商](prompts/product-ecommerce_zh-TW.md) (41) — 白底主圖、換場景、配色預覽、虛擬試穿和節日場景，商品本身保持不變。
+- [✏️ 照片編輯](prompts/image-editing_zh-TW.md) (38) — 上傳一張照片，做修圖、老照片修復、風格轉換或桌布。
+- [🔤 文字、菜單與海報](prompts/posters-typography_zh-TW.md) (31) — 黑板菜單、報紙、招牌和海報，每個字和價格都要寫對。
+- [📷 人像與攝影](prompts/portrait-photography_zh-TW.md) (44) — 手機隨拍、時裝大片和底片人像，部分會鎖定參考照片裡的臉。
 - [🎨 插畫與藝術](prompts/illustration-art_zh-TW.md) (32) — 角色設定、漫畫、繪本生物、刺繡、紙藝和視錯覺。
 - [🏙️ 場景與風景](prompts/scenes-places_zh-TW.md) (20) — 風景、街道和室內，也有專門測試數數、時鐘和手部的場景。
 - [❓ 常見問題](#faq)
@@ -96,7 +96,7 @@ done
 ## ⭐ 精選
 
 <a id="illustration-art-05"></a>
-### 146. 鸚鵡螺殼裡的人類歷史
+### 159. 鸚鵡螺殼裡的人類歷史
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-05#illustration-art-05)** · [原帖](https://x.com/AIWithRaza/status/2107539621169016910)
 
@@ -109,7 +109,7 @@ A breathtaking macro photograph of a chambered nautilus shell cut in half, resti
 ```
 
 <a id="scenes-places-06"></a>
-### 179. 俯瞰成骷髏的鬱金香公園
+### 192. 俯瞰成骷髏的鬱金香公園
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-06#scenes-places-06)** · [原帖](https://x.com/AIWithRaza/status/2107541381153493327)
 
@@ -122,7 +122,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="posters-typography-03"></a>
-### 77. 四種文字的咖啡館黑板菜單
+### 82. 四種文字的咖啡館黑板菜單
 
 作者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-03#posters-typography-03)** · [原帖](https://x.com/Dheepanratnam/status/2107534300044316830)
 
@@ -152,7 +152,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="scenes-places-08"></a>
-### 181. 空蕩商店街裡的巨型摺紙錦鯉
+### 194. 空蕩商店街裡的巨型摺紙錦鯉
 
 作者 [@Aki_LIG](https://x.com/Aki_LIG) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-08#scenes-places-08)** · [原帖](https://x.com/Aki_LIG/status/2107971985640956014)
 
@@ -165,7 +165,7 @@ Photograph an extraordinary original art installation in an empty old Japanese s
 ```
 
 <a id="illustration-art-10"></a>
-### 151. 刺繡雪山夜行列車
+### 164. 刺繡雪山夜行列車
 
 作者 [@Aki_LIG](https://x.com/Aki_LIG) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-10#illustration-art-10)** · [原帖](https://x.com/Aki_LIG/status/2107842447577321841)
 
@@ -194,10 +194,10 @@ An exquisite original hand-embroidered textile artwork photographed in rich macr
 Keep the product unchanged. Place it standing in shallow, crystal-clear turquoise pool water, with dancing sunlight caustics across the product and gentle ripples around its base. Bright tropical sunlight, refreshing summer campaign look.
 ```
 
-- **[🛍️ 查看「商品與電商」全部 39 則](prompts/product-ecommerce_zh-TW.md)**
-- **[✏️ 查看「照片編輯」全部 35 則](prompts/image-editing_zh-TW.md)**
-- **[🔤 查看「文字、菜單與海報」全部 26 則](prompts/posters-typography_zh-TW.md)**
-- **[📷 查看「人像與攝影」全部 41 則](prompts/portrait-photography_zh-TW.md)**
+- **[🛍️ 查看「商品與電商」全部 41 則](prompts/product-ecommerce_zh-TW.md)**
+- **[✏️ 查看「照片編輯」全部 38 則](prompts/image-editing_zh-TW.md)**
+- **[🔤 查看「文字、菜單與海報」全部 31 則](prompts/posters-typography_zh-TW.md)**
+- **[📷 查看「人像與攝影」全部 44 則](prompts/portrait-photography_zh-TW.md)**
 - **[🎨 查看「插畫與藝術」全部 32 則](prompts/illustration-art_zh-TW.md)**
 - **[🏙️ 查看「場景與風景」全部 20 則](prompts/scenes-places_zh-TW.md)**
 

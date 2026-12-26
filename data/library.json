@@ -11725,6 +11725,864 @@
      ]
     }
    }
+  },
+  {
+   "id": "image-editing-37",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-37.webp"
+    ],
+    "poster": "image-editing-37-sm.webp",
+    "width": 1024,
+    "height": 1536
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "ChillaiKalan__",
+    "url": "https://x.com/ChillaiKalan__"
+   },
+   "sourceUrl": "https://x.com/ChillaiKalan__/status/2110581440085987751",
+   "needsReference": true,
+   "preview": "Using the uploaded reference image, create a single high-resolution vertical 2:3 editorial art poster. Divide the canvas into two perfectly equal horizontal sections, each occupying exactly 50% of the total height. Separate them with a clean, perfectly straight horizontal",
+   "complete": false,
+   "prompt": "Using the uploaded reference image, create a single high-resolution vertical 2:3 editorial art poster.\n\nDivide the canvas into two perfectly equal horizontal sections, each occupying exactly 50% of the total height. Separate them with a clean, perfectly straight horizontal dividing line.\n\n1. TOP HALF — ORIGINAL REFERENCE PHOTOGRAPH\n\nUse the uploaded reference photograph directly in the upper 50% of the poster.\n\nPreserve its original photographic quality, sharpness, natural lighting, and color relationships.\n\nAllow only subtle, intelligent cropping around the outer edges when necessary, without compromising the main subject.\n\nIf required, naturally extend a small portion of the surrounding environment to fit the composition.\n\nDo not redraw, illustrate, stretch, blur, or modify the subject's appearance, structure, or spatial relationships.\n\nDo not introduce black borders, white margins, or empty edges.\n\n2. BOTTOM HALF — MINIMALIST EDITORIAL ILLUSTRATION\n\nUse a warm, near-white ivory paper background with an extremely subtle paper texture.\n\nAnalyze the main subject and visual story of the uploaded reference image.\n\nExtract only the primary subject, preserving one or two essential identifying elements.\n\nRemove or heavily simplify all secondary details, including background architecture, crowds, vehicles, fences, signs, trees, and other unnecessary elements.\n\nTransform the primary subject into a sophisticated black-ink editorial illustration.\n\nILLUSTRATION STYLE:\n\nUse natural, clean pen strokes with varied line weight.\n\nPreserve an authentic hand-drawn appearance with expressive but controlled linework.\n\nAvoid overly precise engraving aesthetics, excessive internal details, and dense cross-hatching.\n\nPlace a large, nearly pure-black rectangular ink block behind the illustrated subject.\n\nThe rectangular block should have subtly imperfect, handmade print-style edges.\n\nKeep the black background clean, with only fine paper grain and minimal noise.\n\nAvoid obvious hatching, scratches, architectural lines, or complex textures.\n\nILLUSTRATION SCALE AND COMPOSITION:\n\nThe illustrated subject must occupy approximately 72–77% of the canvas width and 58–64% of the bottom section's height.\n\nMaintain a clear visual focal point with generous negative space surrounding the illustration.\n\n3. COLOR RULES\n\nThe bottom illustration must follow a strictly black-and-white color palette by default.\n\nPreserve only one localized accent color if the original reference image contains a clearly distinctive, concentrated color element with meaningful narrative importance.\n\nOrdinary blue skies, green vegetation, stone surfaces, skin tones, and environmental colors must not be treated as accent colors.\n\nAny preserved accent color must remain strictly localized to the relevant subject or area.\n\nNever allow accent colors to spread across the entire illustration.\n\n4. TYPOGRAPHY AND EDITORIAL LAYOUT\n\nAutomatically generate concise, meaningful English typography based on the content of the uploaded reference photograph.\n\nThe typography must resemble handwritten editorial annotations from an independent art publication.\n\nTOP-LEFT CORNER:\n\nGenerate a short handwritten title consisting of 2–5 words, arranged across two lines.\n\nDirectly beneath the title, include three short English action verbs relevant to the photograph.\n\nTOP-RIGHT CORNER:\n\nDisplay only two lines of geographic coordinates:\n\nLatitude\nLongitude\n\nDo not include any additional text in this area.\n\nBOTTOM-LEFT CORNER:\n\nDisplay the location name followed by the word \"DIARY.\"\n\nDirectly beneath it, add one short descriptive English sentence inspired by the photograph.\n\nTYPOGRAPHY STYLE:\n\nUse a rough, upright, slightly irregular handwritten typeface.\n\nMaintain subtle imperfections and a natural editorial annotation aesthetic.\n\nAvoid elegant cursive, calligraphy, overly decorative lettering, and excessively polished typography.\n\n5. FINAL ART DIRECTION\n\nThe finished poster must combine:\n\nAuthentic, high-quality photography.\nMinimalist black-and-white editorial illustration.\nGenerous negative space.\nIndependent art publication aesthetics.\nQuiet, restrained, sophisticated visual storytelling.\nNatural handwritten typography.\nA balanced relationship between documentary realism and expressive hand-drawn artwork.\n\nThe overall result should resemble a carefully designed, collectible editorial art print.\n\n6. FINAL OUTPUT REQUIREMENTS\n\nASPECT RATIO:\n2:3 vertical.\n\nRESOLUTION:\nHigh-resolution, sharp, print-quality output.\n\nCOMPOSITION:\n\nExactly 50% original reference photography on top.\n\nExactly 50% editorial illustration on the bottom.\n\nOne perfectly straight horizontal dividing line.\n\nOne complete, standalone poster.\n\nRESTRICTIONS:\n\nNo collages.\nNo multi-poster layouts.\nNo combined images.\nNo unnecessary decorative elements.\nNo modifications to the original subject's identity or appearance.\nNo excessive illustration details.\nNo changes to the original photograph's natural color relationships.\n\nFINAL GOAL:\n\nCreate a sophisticated, visually balanced editorial art poster that faithfully preserves the uploaded reference photograph while transforming its primary subject into an expressive, minimalist black-ink illustration.",
+   "text": {
+    "en": {
+     "title": "Split Photo and Ink Editorial Art Poster",
+     "summary": "Combines your uploaded reference photo on the top half with a minimalist black-ink illustration and handwritten diary notes below.",
+     "tags": [
+      "Editorial Poster",
+      "Ink Illustration",
+      "Split Layout",
+      "Reference Edit"
+     ]
+    },
+    "zh": {
+     "title": "上下拼版照片与墨线插画艺术海报",
+     "summary": "上半部分保留上传的参考原照，下半部分转化为极简黑白墨线插画并搭配手写风地理坐标与日记排版。",
+     "tags": [
+      "艺术海报",
+      "墨线插画",
+      "上下分屏",
+      "参考图编辑"
+     ]
+    },
+    "zh-TW": {
+     "title": "上下拼版照片與墨線插畫藝術海報",
+     "summary": "上半部保留上傳的參考照片，下半部轉化為極簡黑白墨線插畫，並搭配手寫風地理座標與日記排版。",
+     "tags": [
+      "藝術海報",
+      "墨線插畫",
+      "上下分割",
+      "參考圖編輯"
+     ]
+    },
+    "ko": {
+     "title": "사진·잉크 일러스트 분할 에디토리얼 포스터",
+     "summary": "업로드한 참고 사진을 상단에 그대로 유지하고 하단에는 미니멀한 블랙 잉크 일러스트와 손글씨 다이어리 타이포그래피를 결합합니다.",
+     "tags": [
+      "에디토리얼 포스터",
+      "잉크 일러스트",
+      "분할 레이아웃",
+      "이미지 편집"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-38",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-38.webp"
+    ],
+    "poster": "image-editing-38-sm.webp",
+    "width": 960,
+    "height": 1200
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "MissDelulu9",
+    "url": "https://x.com/MissDelulu9"
+   },
+   "sourceUrl": "https://x.com/MissDelulu9/status/2113862505504407630",
+   "needsReference": false,
+   "preview": "Ultra-realistic cinematic black-and-white Vogue editorial portrait of a beautiful Japanese woman. Three-quarter profile pose, shoulders turned away from the camera, head gently tilted upward and looking off-frame with a calm, dreamy expression and softly parted lips. Long",
+   "complete": false,
+   "prompt": "Ultra-realistic cinematic black-and-white Vogue editorial portrait of a beautiful Japanese woman. Three-quarter profile pose, shoulders turned away from the camera, head gently tilted upward and looking off-frame with a calm, dreamy expression and softly parted lips. Long, naturally wavy black hair with loose strands flowing across the face. Elegant off-shoulder white satin blouse, delicate sparkling earrings.\n\nDramatic hard side lighting casting bold diagonal shadows across the eyes and face, high-contrast chiaroscuro, minimal dark studio background. 85mm lens, shallow depth of field, razor-sharp eyes, hyper-detailed natural skin texture, subtle film grain, luxury fashion photography, timeless editorial aesthetic, ultra-photorealistic, 8K.",
+   "text": {
+    "en": {
+     "title": "High-Contrast B&W Vogue Editorial Portrait",
+     "summary": "Generates a dramatic black-and-white studio portrait of a Japanese woman with bold diagonal shadows and 85mm film grain.",
+     "tags": [
+      "B&W Portrait",
+      "Editorial Fashion",
+      "Chiaroscuro",
+      "Studio Lighting"
+     ]
+    },
+    "zh": {
+     "title": "高对比黑白杂志大片人像",
+     "summary": "生成极具戏剧张力的日本女性黑白时尚棚拍人像，以硬朗斜向光影、85mm浅景深与细腻胶片颗粒营造高级感。",
+     "tags": [
+      "黑白人像",
+      "时尚杂志",
+      "明暗对比",
+      "棚拍光影"
+     ]
+    },
+    "zh-TW": {
+     "title": "高對比黑白雜誌大片人像",
+     "summary": "生成極具戲劇張力的日本女性黑白時尚棚拍人像，以俐落斜向光影、85mm 淺景深與細膩底片顆粒營造高級質感。",
+     "tags": [
+      "黑白人像",
+      "時尚雜誌",
+      "明暗對比",
+      "棚拍光影"
+     ]
+    },
+    "ko": {
+     "title": "고대비 흑백 보그 에디토리얼 인물 사진",
+     "summary": "강렬한 사선 그림자와 85mm 심도, 섬세한 필름 그레인이 어우러진 일본 여성의 드라마틱한 흑백 스튜디오 화보를 생성합니다.",
+     "tags": [
+      "흑백 인물",
+      "패션 화보",
+      "키아로스쿠로",
+      "스튜디오 조명"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-42",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-42.webp"
+    ],
+    "poster": "portrait-photography-42-sm.webp",
+    "width": 928,
+    "height": 1152
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "Naiknelofar788",
+    "url": "https://x.com/Naiknelofar788"
+   },
+   "sourceUrl": "https://x.com/Naiknelofar788/status/2110593708953686148",
+   "needsReference": false,
+   "preview": "Create a highly detailed black-and-white architectural sketch of a beautiful street in [CITY, COUNTRY], featuring [FAMOUS LANDMARK] as the main subject. Capture the authentic character of the city through its traditional architecture, distinctive rooftops, intricate windows",
+   "complete": false,
+   "prompt": "Create a highly detailed black-and-white architectural sketch of a beautiful street in [CITY, COUNTRY], featuring [FAMOUS LANDMARK] as the main subject. Capture the authentic character of the city through its traditional architecture, distinctive rooftops, intricate windows, textured walls, cobblestone streets, and charming surrounding buildings.\n\nUse a hand-drawn ink illustration style with fine black pen lines, realistic architectural details, cross-hatching, sketchy textures, and delicate shading. Include subtle street elements such as a parked vintage car, bare trees, street lamps, and small details that bring the scene to life.\n\nThe composition should resemble a page from an artist’s travel sketchbook, with the landmark naturally integrated into its real urban surroundings. Use varied line weights, imperfect hand-drawn strokes, and intricate textures to create depth and dimension.\n\nStyle: Monochrome architectural line art, fine-liner pen sketch, urban sketching, realistic perspective, intricate ink detailing, travel journal aesthetic, white paper background, high contrast, no colors, no watercolor, no digital painting.\n\nImportant: Keep the landmark architecturally accurate and instantly recognizable. Avoid generic AI-generated buildings. Focus on the city’s real architectural identity and authentic street atmosphere.\n\nAspect ratio: 4:5 — portrait composition.",
+   "text": {
+    "en": {
+     "title": "Travel Sketchbook Architectural Ink Drawing",
+     "summary": "Creates a detailed monochrome fine-liner pen sketch of a famous landmark and historic street on white sketchbook paper.",
+     "tags": [
+      "Architectural Sketch",
+      "Ink Line Art",
+      "Travel Journal",
+      "Monochrome"
+     ]
+    },
+    "zh": {
+     "title": "旅行手账风黑白建筑钢笔速写",
+     "summary": "用精细黑色钢笔线条与交叉排线绘制指定城市地标与复古街景，呈现纯正的手绘旅行速写本质感。",
+     "tags": [
+      "建筑速写",
+      "钢笔线稿",
+      "旅行手账",
+      "黑白插画"
+     ]
+    },
+    "zh-TW": {
+     "title": "旅行手帳風黑白建築鋼筆速寫",
+     "summary": "以精細黑色鋼筆線條與交叉排線描繪指定城市地標與復古街景，呈現純粹的手繪旅行速寫本質感。",
+     "tags": [
+      "建築速寫",
+      "鋼筆線稿",
+      "旅行手帳",
+      "黑白插畫"
+     ]
+    },
+    "ko": {
+     "title": "여행 스케치북 흑백 건축 펜 드로잉",
+     "summary": "세밀한 검은색 펜 선과 크로스해칭으로 지정한 도시의 랜드마크와 거리를 담아낸 모노크롬 여행 스케치 일러스트입니다.",
+     "tags": [
+      "건축 스케치",
+      "펜 선화",
+      "여행 일지",
+      "모노크롬"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-29",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-29.webp"
+    ],
+    "poster": "posters-typography-29-sm.webp",
+    "width": 1376,
+    "height": 768
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "sourceUrl": "https://x.com/Gdgtify/status/2114640426112303535",
+   "needsReference": false,
+   "preview": "2x2 grid, 16:9, do this for 4 famous philosophers: class Engineering_Blueprint_Logo: def __init__(self, subject=\"[NAME]\", invention=\"[INVENTION/CONCEPT]\"): self.canvas = \"Pure white background, 1-bit monochrome black ink graphic design\" self.layout_engine = \"AI_INFER(Determine",
+   "complete": false,
+   "prompt": "2x2 grid, 16:9, do this for 4 famous philosophers: class Engineering_Blueprint_Logo:\n    def __init__(self, subject=\"[NAME]\", invention=\"[INVENTION/CONCEPT]\"):\n        self.canvas = \"Pure white background, 1-bit monochrome black ink graphic design\"\n        self.layout_engine = \"AI_INFER(Determine if the layout should be Orbital, Vertical, or Horizontal based on the physics of the invention)\"\n        \n    def generate_schematic(self):\n        # AI INFERENCE: Deduce the heavy typography\n        typography = f\"Massive, bold, sans-serif block letters spelling '{subject}'. The text structure aligns with the {self.layout_engine}.\"\n        \n        # The Splicing Illusion\n        cutout = f\"A flat, minimalist silhouette of {invention} slices directly through the typography. Where it overlaps the black text, it is drawn in pure white negative space.\"\n        \n        # The Hairline Details\n        drafting_marks = \"Hundreds of razor-thin (0.25pt) technical lines, crosshairs, orbital arcs, and measurement nodes intersecting the letters.\"\n        \n        return [typography, cutout, drafting_marks, self.canvas]\n\n# EXECUTE: Render as a flawless, scalable vector logo. The contrast between thick letterforms and delicate drafting lines is paramount.",
+   "text": {
+    "en": {
+     "title": "Engineering Blueprint Monochrome Typography Grid",
+     "summary": "Builds a 2x2 grid of 1-bit black-ink vector logos where minimalist silhouettes slice cleanly through bold typography with drafting lines.",
+     "tags": [
+      "Blueprint Logo",
+      "Vector Typography",
+      "2x2 Grid",
+      "Monochrome"
+     ]
+    },
+    "zh": {
+     "title": "工程蓝图风黑白极简字体切分四宫格",
+     "summary": "生成2x2纯黑白矢量标志网格，将主题剪影负空间切入粗体无衬线字母，并辅以精密工程制图细线。",
+     "tags": [
+      "蓝图标志",
+      "矢量字体",
+      "四宫格",
+      "极简黑白"
+     ]
+    },
+    "zh-TW": {
+     "title": "工程藍圖風黑白極簡字體切分四宮格",
+     "summary": "生成 2x2 純黑白向量標誌網格，將主題剪影負空間切入粗體無襯線字母，並搭配精密工程製圖細線。",
+     "tags": [
+      "藍圖標誌",
+      "向量字體",
+      "四宮格",
+      "極簡黑白"
+     ]
+    },
+    "ko": {
+     "title": "엔지니어링 블루프린트 흑백 타이포 2x2 그리드",
+     "summary": "볼드한 산세리프 글자 위로 미니멀한 실루엣 네거티브 공간과 0.25pt 제도선이 교차하는 1비트 흑백 벡터 로고 4종을 생성합니다.",
+     "tags": [
+      "블루프린트 로고",
+      "벡터 타이포",
+      "2x2 그리드",
+      "모노크롬"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-43",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-43.webp"
+    ],
+    "poster": "portrait-photography-43-sm.webp",
+    "width": 1195,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "sourceUrl": "https://x.com/pictsbyai/status/2114632624950092003",
+   "needsReference": false,
+   "preview": "A full-body, eye-level street-style photograph captures a young adult man centered in the frame, leaning casually backward against the front right fender of a pristine off-white Rolls-Royce Cullinan SUV. He has brown hair, styled swept-back without a hard part, displaying",
+   "complete": false,
+   "prompt": "A full-body, eye-level street-style photograph captures a young adult man centered in the frame, leaning casually backward against the front right fender of a pristine off-white Rolls-Royce Cullinan SUV. He has brown hair, styled swept-back without a hard part, displaying natural volume, a matte finish, and minor flyaways. His face is turned at a forty-five-degree angle toward the viewer's left, holding a contemplative, confident, and composed expression with a relaxed gaze, neutral eyebrows, and closed, unsmiling lips. He wears a deep navy V-neck cardigan buttoned over an untucked light blue collared shirt, paired with relaxed light heather gray sweatpants and chunky forest green and cream retro runner sneakers. His posture is relaxed with slightly sloped shoulders, his weight supported by the luxury vehicle behind him and his left foot planted on the ground while his right ankle crosses casually over his left. His arms are folded organically across his lower chest, with four relaxed fingers of his right hand resting lightly on his left bicep and inner elbow area. In the foreground, rough, dark charcoal-gray asphalt stretches across the street with a faint white line marking in the bottom right corner, leading to the midground where the dominant white SUV sits angled on the left and center, showcasing silver multi-spoke wheels, classic serif RR monogram badges on the center cap and fender, chrome window trim, and a noticeable circular reflection distortion on the front right bumper corner. To the right of the vehicle, an open sidewalk paved with rectangular light beige-gray concrete slabs creates an asymmetric, layered balance, while a matte black Victorian-style metal street lamp with a glass lantern top rises directly behind the subject. The deep background reveals a quiet, upscale London-style residential neighborhood featuring matte off-white stucco-rendered masonry and painted brick architecture; on the left stands a smooth-textured townhouse adorned with an ornate black wrought-iron balcony railing, and on the right stretches a slightly weathered cream garden wall displaying subtle vertical water streaking beneath coping stones, a classical stone balustrade, a black paneled door, and an exterior wall sconce. Along the upper right wall ledge sits a row of brown terracotta pots thriving with trailing pink geraniums and green foliage, while dense, dark forest-green deciduous trees and climbing ivy frame the upper portion of the scene. The environment is bathed in soft, moderate, natural overcast daylight from a single diffused overhead sky source coming from above and slightly to the left, supplemented by ambient bounce fill from the surrounding white walls and reflective car body. This neutral-to-cool lighting casts short shadows with soft, gradual edges that gently sculpt the right side of the subject's face and deepen into gray and black beneath the car chassis, while preserving specular highlights across his forehead, cheekbone, the glossy car hood, and the windshield. Dominated by a cool, neutral color palette of off-white, charcoal, deep navy, forest green, heather gray, and a subtle light blue accent, the image exhibits moderate saturation and low-to-medium contrast, evoking a calm, sophisticated, and affluent old-money lifestyle mood. Shot straight-on with a 35mm lens at f/4, ISO 200, and a 1/250s shutter speed, this clean, grain-free digital photograph maintains tack-sharp focus on the subject's clothing textures and the smooth glossy vehicle while rendering the identifiable background architecture in a slightly soft, deep depth of field, finished with post-processing that preserves natural skin tones alongside a subtle contrast boost, slightly cooled highlights, and muted foliage greens, all framed in a 3:4 aspect ratio.",
+   "text": {
+    "en": {
+     "title": "Old-Money Street Portrait by White Luxury SUV",
+     "summary": "Captures a full-body street-style portrait of a man leaning against an off-white Rolls-Royce Cullinan in a quiet London neighborhood.",
+     "tags": [
+      "Street Portrait",
+      "Luxury SUV",
+      "Old Money",
+      "London Style"
+     ]
+    },
+    "zh": {
+     "title": "伦敦豪宅区白车旁老钱风街拍全身像",
+     "summary": "在伦敦住宅区阴天柔光下，青年男子倚靠白色库里南SUV的全身街拍照，呈现内敛松弛的复古老钱质感。",
+     "tags": [
+      "街头人像",
+      "老钱风",
+      "豪车街拍",
+      "伦敦建筑"
+     ]
+    },
+    "zh-TW": {
+     "title": "倫敦豪宅區白車旁老錢風街拍全身像",
+     "summary": "在倫敦住宅區陰天柔光下，青年男子倚靠白色奢華休旅車的全身街拍照，呈現內斂鬆弛的復古老錢質感。",
+     "tags": [
+      "街頭人像",
+      "老錢風",
+      "豪車街拍",
+      "倫敦建築"
+     ]
+    },
+    "ko": {
+     "title": "화이트 럭셔리 SUV 앞 올드머니 스트릿 화보",
+     "summary": "한적한 런던 주택가에서 오프화이트 롤스로이스 컬리넌에 기대어 선 남성의 차분하고 세련된 올드머니 감성 전신 스냅입니다.",
+     "tags": [
+      "스트릿 인물",
+      "올드머니",
+      "럭셔리 SUV",
+      "런던 감성"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-ecommerce-40",
+   "category": "product-ecommerce",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "product-ecommerce-40.webp"
+    ],
+    "poster": "product-ecommerce-40-sm.webp",
+    "width": 1067,
+    "height": 1600
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "RealLeeForest",
+    "url": "https://x.com/RealLeeForest"
+   },
+   "sourceUrl": "https://x.com/RealLeeForest/status/2115111288955158783",
+   "needsReference": false,
+   "preview": "3D render of a colossal white rabbit mid-hop across a meadow, air crystallized into a lattice of suspended pocket watches whose locked gears form permanent bridges and platforms of frozen time, strong material detail and cinematic lighting.",
+   "complete": true,
+   "prompt": "3D render of a colossal white rabbit mid-hop across a meadow, air crystallized into a lattice of suspended pocket watches whose locked gears form permanent bridges and platforms of frozen time, strong material detail and cinematic lighting.",
+   "text": {
+    "en": {
+     "title": "Surreal White Rabbit & Frozen Pocket-Watch Lattice",
+     "summary": "Renders a colossal white rabbit leaping through a meadow where suspended pocket watches crystallize into bridges of frozen time.",
+     "tags": [
+      "3D Surrealism",
+      "White Rabbit",
+      "Pocket Watches",
+      "Cinematic Light"
+     ]
+    },
+    "zh": {
+     "title": "巨型白兔跃过凝固怀表晶格奇幻3D",
+     "summary": "3D渲染巨型白兔跃过草地的瞬间，空气凝结成悬浮怀表齿轮组成的时空桥梁，材质细节与电影感光影拉满。",
+     "tags": [
+      "奇幻3D",
+      "白兔",
+      "悬浮怀表",
+      "电影感渲染"
+     ]
+    },
+    "zh-TW": {
+     "title": "巨型白兔躍過凝固懷錶晶格奇幻 3D",
+     "summary": "3D 渲染巨型白兔躍過草地的瞬間，空氣凝結成懸浮懷錶齒輪組成的時空橋樑，材質細節與電影感光影極為細膩。",
+     "tags": [
+      "奇幻3D",
+      "白兔",
+      "懸浮懷錶",
+      "電影感渲染"
+     ]
+    },
+    "ko": {
+     "title": "멈춘 회중시계 격자 위를 뛰는 거대 흰 토끼 3D",
+     "summary": "초원을 가로지르는 거대한 흰 토끼와 공중에 얼어붙어 다리를 이루는 회중시계 톱니바퀴를 정교한 3D 시네마틱 조명으로 담아냈습니다.",
+     "tags": [
+      "3D 초현실",
+      "흰 토끼",
+      "회중시계",
+      "시네마틱 조명"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-30",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-30.webp"
+    ],
+    "poster": "posters-typography-30-sm.webp",
+    "width": 1194,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "heathergreen",
+    "url": "https://x.com/heathergreen"
+   },
+   "sourceUrl": "https://x.com/heathergreen/status/2113435240056185335",
+   "needsReference": false,
+   "preview": "A retro-inspired illustration in a palette of pink, purple, yellow, orange, and warm off-white, featuring a whimsical skull with flowers blooming from its eye sockets, mushrooms sprouting from the top of its head, and tiny furry creatures climbing over it. Centered, balanced",
+   "complete": false,
+   "prompt": "A retro-inspired illustration in a palette of pink, purple, yellow, orange, and warm off-white, featuring a whimsical skull with flowers blooming from its eye sockets, mushrooms sprouting from the top of its head, and tiny furry creatures climbing over it. Centered, balanced composition with bold hand-drawn outlines, playful vintage poster styling, subtle print texture and gentle grain, rich decorative details, and a warm, nostalgic mood.",
+   "text": {
+    "en": {
+     "title": "Retro Whimsical Floral Skull Poster Illustration",
+     "summary": "Produces a vibrant vintage-styled illustration of a skull blooming with flowers, mushrooms, and tiny furry creatures in pastel tones.",
+     "tags": [
+      "Retro Poster",
+      "Floral Skull",
+      "Whimsical Art",
+      "Print Texture"
+     ]
+    },
+    "zh": {
+     "title": "复古奇幻花卉骷髅海报插画",
+     "summary": "粉紫橙黄暖白复古色调插画，眼眶绽放花朵、头顶长出蘑菇与毛茸小生物的奇趣骷髅，带有粗线轮廓与纸张印刷肌理。",
+     "tags": [
+      "复古海报",
+      "花卉骷髅",
+      "奇趣插画",
+      "印刷纹理"
+     ]
+    },
+    "zh-TW": {
+     "title": "復古奇幻花卉骷髏海報插畫",
+     "summary": "粉紫橙黃暖白復古色調插畫，描繪眼眶綻放花朵、頭頂長出蘑菇與毛茸小生物的奇趣骷髏，兼具粗線輪廓與紙張印刷肌理。",
+     "tags": [
+      "復古海報",
+      "花卉骷髏",
+      "奇趣插畫",
+      "印刷紋理"
+     ]
+    },
+    "ko": {
+     "title": "레트로 플로럴 해골 빈티지 포스터 일러스트",
+     "summary": "눈구멍에 꽃이 피고 머리 위에 버섯과 작은 털복숭이 생명체가 어우러진 핑크·퍼플·오렌지 톤의 빈티지 포스터 일러스트입니다.",
+     "tags": [
+      "레트로 포스터",
+      "플로럴 해골",
+      "빈티지 일러스트",
+      "인쇄 질감"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-31",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-31.webp"
+    ],
+    "poster": "posters-typography-31-sm.webp",
+    "width": 1600,
+    "height": 893
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "heathergreen",
+    "url": "https://x.com/heathergreen"
+   },
+   "sourceUrl": "https://x.com/heathergreen/status/2114114713890230723",
+   "needsReference": false,
+   "preview": "A cozy autumn afternoon, viewed from behind a woman sitting on the floor beside a tall window, quietly enjoying a warm drink while her cat sits beside her, both gazing out at the fall scenery. The woman has shoulder-length auburn hair, wears a soft cream oversized sweater",
+   "complete": false,
+   "prompt": "A cozy autumn afternoon, viewed from behind a woman sitting on the floor beside a tall window, quietly enjoying a warm drink while her cat sits beside her, both gazing out at the fall scenery. The woman has shoulder-length auburn hair, wears a soft cream oversized sweater, rust-colored leggings, and warm tan socks. A brown tabby-and-white cat sits close beside her, its tail curled comfortably around its paws.\n\nOutside the window, a large golden-yellow tree with loose, windswept branches sheds amber, ochre, and muted red leaves. A few pumpkins rest near the windowsill, and a simple strand of warm white round bulb fairy lights drapes casually along the window frame. Soft autumn sunlight filters through the glass, casting gentle, imperfect shadows across the floor.\n\nRendered in expressive oil pastel artwork on textured heavyweight paper, with visible pastel strokes, layered pigment, softly smudged edges, broken color, and tactile chalky texture. Warm earthy palette of burnt sienna, rust, ochre, golden mustard, cream, olive green, and charcoal. Intimate, peaceful, slightly nostalgic mood, charming imperfect details, artistic mark-making, beautiful composition, rich tactile surfaces, handmade fine-art feel. Portrait-oriented composition, no text, no lettering, no watermark.",
+   "text": {
+    "en": {
+     "title": "Cozy Autumn Window & Cat Oil Pastel Art",
+     "summary": "Draws an expressive oil pastel scene from behind a woman and her tabby cat watching golden autumn leaves through a tall window.",
+     "tags": [
+      "Oil Pastel",
+      "Autumn Cozy",
+      "Woman & Cat",
+      "Fine Art"
+     ]
+    },
+    "zh": {
+     "title": "秋日窗边女子与猫咪油画棒插画",
+     "summary": "从背后视角描绘窗边喝热饮的女子与橘白花猫共赏金秋落叶，厚重纹理纸上的油画棒笔触温暖治愈。",
+     "tags": [
+      "油画棒",
+      "秋日治愈",
+      "人与猫",
+      "手绘质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "秋日窗邊女子與貓咪油畫棒插畫",
+     "summary": "從背後視角描繪窗邊喝熱飲的女子與虎斑白貓共賞金秋落葉，厚重紋理紙上的油畫棒筆觸溫暖療癒。",
+     "tags": [
+      "油畫棒",
+      "秋日療癒",
+      "人與貓",
+      "手繪質感"
+     ]
+    },
+    "ko": {
+     "title": "가을 창가 여인과 고양이 오일 파스텔 일러스트",
+     "summary": "높은 창문 너머 황금빛 단풍을 바라보는 여인과 고양이의 뒷모습을 질감 있는 종이 위 따뜻한 오일 파스텔 터치로 그려냅니다.",
+     "tags": [
+      "오일 파스텔",
+      "가을 감성",
+      "고양이",
+      "파인 아트"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-ecommerce-41",
+   "category": "product-ecommerce",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "product-ecommerce-41.webp"
+    ],
+    "poster": "product-ecommerce-41-sm.webp",
+    "width": 893,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "sourceUrl": "https://x.com/pictsbyai/status/2115357400672993667",
+   "needsReference": false,
+   "preview": "A young adult man with sun-kissed tan skin (#C28B6B) and medium-brown wavy hair in a tousled mid-length shag reaching his mid-ears and upper nape—complete with loose curls, natural temple flyaways, a matte finish, and dark sunglasses pushed atop his head—lounges in a",
+   "complete": false,
+   "prompt": "A young adult man with sun-kissed tan skin (#C28B6B) and medium-brown wavy hair in a tousled mid-length shag reaching his mid-ears and upper nape—complete with loose curls, natural temple flyaways, a matte finish, and dark sunglasses pushed atop his head—lounges in a posed-candid medium shot at the center-left. He wears an unbuttoned cobalt royal blue linen shirt (#21468B) with rolled sleeves, ivory white shorts (#EAE6DA), a chest pendant necklace, a silver wristwatch on his left wrist, and two silver Cartier-style bangles on his right wrist. With a calm, direct gaze and neutral eyebrows, he leans right into a pristine cream leather private jet captain's chair with his torso turned 15 degrees, right shoulder dipped, and left leg elevated. His relaxed right hand forms a loose fist against his chin, while his left hand rests on his thigh holding a white triple-lens iPhone Pro in a white MagSafe case with the index finger along the top edge and remaining fingers curled beneath. Surrounding him in deep spatial depth is a luxury aircraft cabin featuring a matte warm-beige microsuede headliner (#D5D0C0) with subtle nap shading, recessed circular reading lights, a metallic sconce, three oval windows showing bright sky, a glossy dark mahogany side console (#3B2219) holding white napkins and a water bottle edge on the right, and rear cream leather seats with seatbelt buckles and a wood bulkhead monitor on the left. Soft 45-degree daylight from the right windows mixes with warm overhead LED cove lighting and cream interior bounce fill, creating medium contrast with short, soft-edged gray shadows along his left cheek, under his chin, and inside shirt folds, paired with blown-out window exteriors and subtle specular highlights on his forehead, cheek, and silver jewelry. Captured in a realistic old-money lifestyle aesthetic on a 24mm–28mm smartphone lens at f/1.8, ISO 160, and 1/120s from a low one-point perspective with deep depth of field, slightly soft sharpness, low digital sensor noise, warm color grading, and lifted shadows, framed in a 9:16 vertical aspect ratio.",
+   "text": {
+    "en": {
+     "title": "Private Jet Cabin Old-Money Lifestyle Portrait",
+     "summary": "Creates a candid vertical smartphone-style portrait of a tanned man in a cobalt linen shirt lounging inside a cream leather private jet.",
+     "tags": [
+      "Private Jet",
+      "Lifestyle Photo",
+      "Old Money",
+      "9:16 Portrait"
+     ]
+    },
+    "zh": {
+     "title": "私人飞机客舱老钱风松弛人像",
+     "summary": "打造9:16手机抓拍感老钱风大片，古铜肤色青年身着宝蓝亚麻衬衫惬意倚坐在奶油真皮私人飞机座椅中。",
+     "tags": [
+      "私人飞机",
+      "老钱风",
+      "生活感抓拍",
+      "竖屏人像"
+     ]
+    },
+    "zh-TW": {
+     "title": "私人飛機客艙老錢風鬆弛人像",
+     "summary": "打造 9:16 手機抓拍感老錢風大片，古銅膚色青年身穿寶藍亞麻襯衫愜意倚坐在奶油真皮私人飛機座椅中。",
+     "tags": [
+      "私人飛機",
+      "老錢風",
+      "生活感抓拍",
+      "直式人像"
+     ]
+    },
+    "ko": {
+     "title": "프라이빗 제트 기내 올드머니 라이프스타일 인물",
+     "summary": "코발트 블루 린넨 셔츠를 입은 남성이 크림 가죽 프라이빗 제트 좌석에 기대어 있는 자연스러운 9:16 스마트폰 스냅 감성 화보입니다.",
+     "tags": [
+      "프라이빗 제트",
+      "올드머니",
+      "라이프스타일",
+      "세로 인물"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-44",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-44.webp"
+    ],
+    "poster": "portrait-photography-44-sm.webp",
+    "width": 1600,
+    "height": 893
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "churvikv",
+    "url": "https://x.com/churvikv"
+   },
+   "sourceUrl": "https://x.com/churvikv/status/2113559219874017464",
+   "needsReference": false,
+   "preview": "Sculpted seed-bead and glitter relief artwork, wide 16:9 panoramic composition, every surface built from millions of tiny raised beads, granules and foam-clay florets, matte and tactile. Edge to edge, no frame, no border. RIVER: a twisting blue river winds from the bottom edge",
+   "complete": false,
+   "prompt": "Sculpted seed-bead and glitter relief artwork, wide 16:9 panoramic composition, every surface built from millions of tiny raised beads, granules and foam-clay florets, matte and tactile. Edge to edge, no frame, no border.\n\nRIVER: a twisting blue river winds from the bottom edge up through the middle to a misty lake at the centre, its surface a mosaic of pale blue and turquoise bead-water dotted with scattered flat white pebble beads.\n\nBANKS: the river is bordered by rolling sculpted banks and terraces, each a separate raised mass of tiny beads, shading through dusted rose, mauve, pale lilac, sage green, olive, ochre and warm tan, forming layered hills that step back into the distance.\n\nLEFT TREES: tall slender trees with dark charcoal-bead trunks rise from the left bank, their canopies built from dense clusters of golden-yellow, apricot and orange beads, one large canopy swelling across the upper left corner.\n\nRIGHT TREES: taller white trees dominate the right, their trunks the same dark bead-work, their crowns a dense cloud of pearl-white and cream beads, branches spreading across the upper right and reaching to the top edge.\n\nDISTANCE: a wall of autumn forest in red, rust, orange and gold beads lines both sides of a pale misty clearing, dissolving into soft grey fog at its base.\n\nCATHEDRAL: at the exact centre stands a white baroque cathedral with a tall ribbed central dome, a smaller dome on each flank, thin bell towers with cupolas, arched windows and gold bead finials on every spire, its silhouette soft-edged and glowing through the fog.\n\nSKY: a pale silver-grey bead sky, slightly iridescent with faint lilac and peach blush low on the horizon behind the cathedral. Two small pale bead moons hang in the upper centre, one brighter, one faint.\n\nPALETTE: pearl white, dusty rose, mauve, sage, ochre, apricot gold, rust orange, turquoise blue, charcoal. Beaded texture throughout, serene, dreamlike, clean and unlettered.",
+   "text": {
+    "en": {
+     "title": "Panoramic Seed-Bead Relief Landscape & Cathedral",
+     "summary": "Builds a wide 16:9 tactile mosaic relief made from millions of tiny seed beads depicting a misty river, autumn trees, and a white cathedral.",
+     "tags": [
+      "Bead Relief",
+      "Tactile Art",
+      "Misty Cathedral",
+      "16:9 Landscape"
+     ]
+    },
+    "zh": {
+     "title": "米珠浮雕拼接雾中大教堂全景画",
+     "summary": "16:9全景微粒米珠与亮片立体浮雕艺术，用数百万颗彩色细珠拼出蜿蜒蓝河、秋林梯田与雾气缭绕的白色巴洛克教堂。",
+     "tags": [
+      "米珠浮雕",
+      "立体拼贴",
+      "雾中教堂",
+      "全景风景"
+     ]
+    },
+    "zh-TW": {
+     "title": "米珠浮雕拼接霧中大教堂全景畫",
+     "summary": "16:9 全景微粒米珠與亮片立體浮雕藝術，以數百萬顆彩色細珠拼出蜿蜒藍河、秋林梯田與霧氣繚繞的白色巴洛克教堂。",
+     "tags": [
+      "米珠浮雕",
+      "立體拼貼",
+      "霧中教堂",
+      "全景風景"
+     ]
+    },
+    "ko": {
+     "title": "시드 비즈 부조 안개 낀 대성당 파노라마 아트워크",
+     "summary": "수백만 개의 미세한 비즈와 클레이로 강과 가을 숲, 안개 속 바로크 양식 대성당을 입체감 있게 표현한 16:9 텍스처 아트입니다.",
+     "tags": [
+      "비즈 부조",
+      "입체 텍스처",
+      "대성당 풍경",
+      "16:9 파노라마"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-32",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-32.webp"
+    ],
+    "poster": "posters-typography-32-sm.webp",
+    "width": 1195,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "sourceUrl": "https://x.com/pictsbyai/status/2115719788748042652",
+   "needsReference": false,
+   "preview": "A young handsome male in his early 20s sits right of center in the driver's bucket seat of a Porsche 718 GTS, wearing a cornflower blue (#5C82B8) and white vertical-striped button-down shirt—unbuttoned at the collar with a navy embroidered polo logo on the left chest—paired with",
+   "complete": false,
+   "prompt": "A young handsome male in his early 20s sits right of center in the driver's bucket seat of a Porsche 718 GTS, wearing a cornflower blue (#5C82B8) and white vertical-striped button-down shirt—unbuttoned at the collar with a navy embroidered polo logo on the left chest—paired with baggy light acid-wash denim jeans (#9EB5C4). His medium-length, wavy light-brown hair reaches mid-ear and the nape of the neck, parted slightly left of center in a tousled flow with upward-swept curtain bangs, a natural matte finish, and loose flyaway strands at the crown and temple. With his torso angled 45 degrees toward the wheel, right shoulder extended forward, and left shoulder pulled back, he turns his head in near-full profile to his left, looking sharply backward with wide, alert eyes, relaxed eyebrows, and slightly parted lips in a candid, focused expression. His right hand grips the 11 o'clock position of the black Alcantara steering wheel with fingers wrapped over the rim and thumb tucked behind, while his relaxed left hand rests on the black Alcantara center console with curled index and middle fingertips lightly touching the edge, displaying a stainless steel link watch with a black dial on his wrist. In the foreground, a pristine black leather and Alcantara passenger bucket seat with crimson red (#B81D24) contrast stitching and a red seatbelt buckle frames the bottom-right, while the midground features the Porsche crest steering wheel, a red nylon door pull loop, an instrument hood with red stitching, and a sloped center console housing a silver metallic shift knob, leather boot, glossy black sans-serif labeled buttons alongside faint red GTS headrest embroidery. Beyond the driver's window, an aged utilitarian garage wall of unfinished, patchy matte olive-brown and beige-gray plaster shows vertical dark stains, weathered streaks, and a dimly visible electrical box and pipes. A single, hard, camera-mounted flash fires from the passenger side in a high-contrast, low-key setup, casting short, harsh, deep jet-black (#0B0B0D) shadows against the headrest and into the cabin while creating crisp specular highlights across his warm peach skin (#DFA389) at the forehead, nose bridge, and cheek, as well as the shift knob and watch bezel, evoking a sophisticated yet candid late-night atmosphere. Captured from a slightly high angle on the passenger side using a 35mm lens at f/4, 1/60s, and ISO 400, this realistic digital photograph features tack-sharp focus, deep depth of field, minimal shadow noise, crushed blacks, warmed skin tones, and a 2000s digicam and old-money aesthetic, framed in a 3:4 vertical aspect ratio.",
+   "text": {
+    "en": {
+     "title": "Hard-Flash Porsche Cockpit Night Digicam Portrait",
+     "summary": "Captures a 2000s digicam-style candid portrait of a young man turning back from the Alcantara driver's seat of a Porsche 718 GTS.",
+     "tags": [
+      "Digicam Flash",
+      "Porsche Cockpit",
+      "Candid Portrait",
+      "3:4 Vertical"
+     ]
+    },
+    "zh": {
+     "title": "保时捷驾驶舱硬闪光灯复古数码抓拍",
+     "summary": "还原千禧年数码相机硬闪光灯质感，蓝白条纹衬衫青年坐在保时捷718 GTS翻毛皮驾驶座上回头凝视，氛围高级冷冽。",
+     "tags": [
+      "机顶闪光灯",
+      "跑车座舱",
+      "复古数码",
+      "竖屏抓拍"
+     ]
+    },
+    "zh-TW": {
+     "title": "保時捷駕駛艙硬閃光燈復古數位抓拍",
+     "summary": "還原千禧年數位相機硬閃光燈質感，藍白條紋襯衫青年坐在保時捷 718 GTS 麂皮駕駛座上回頭凝視，氛圍高級冷冽。",
+     "tags": [
+      "機頂閃光燈",
+      "跑車座艙",
+      "復古數位",
+      "直式抓拍"
+     ]
+    },
+    "ko": {
+     "title": "포르쉐 운전석 하드 플래시 디지캠 감성 스냅",
+     "summary": "포르쉐 718 GTS 알칸타라 운전석에서 뒤를 돌아보는 남성을 2000년대 디지캠 스타일의 강렬한 직광 플래시로 담은 3:4 화보입니다.",
+     "tags": [
+      "하드 플래시",
+      "포르쉐 실내",
+      "디지캠 감성",
+      "3:4 인물"
+     ]
+    }
+   }
+  },
+  {
+   "id": "posters-typography-33",
+   "category": "posters-typography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "posters-typography-33.webp"
+    ],
+    "poster": "posters-typography-33-sm.webp",
+    "width": 1376,
+    "height": 768
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "sourceUrl": "https://x.com/Gdgtify/status/2113000873714442552",
+   "needsReference": false,
+   "preview": "2x2 grid, 16:9, do this for 4 famous scientists: CONCEPT ANCHOR 1: \"Experimental geometric wordmark — custom-built uppercase letterforms, monoline geometry, alternating thick and thin strokes, deliberately interrupted character segments, mechanically precise shapes, optical",
+   "complete": false,
+   "prompt": "2x2 grid, 16:9, do this for 4 famous scientists: CONCEPT ANCHOR 1:\n\"Experimental geometric wordmark — custom-built uppercase\nletterforms, monoline geometry, alternating thick and thin\nstrokes, deliberately interrupted character segments,\nmechanically precise shapes, optical alignment,\narchitectural negative space.\"\n\n::\n\nCONCEPT ANCHOR 2:\n\"Semantic symbol typography — recognizable visual symbols\nintegrated directly into the anatomy of letters, including\nmodified counters, transformed stems, symbolic crossbars,\nillustrative terminals, and conceptual ligatures.\"\n\n::\n\nCONCEPT ANCHOR 3:\n\"Vintage scientific and engineering lettering — parallel\ntechnical lines, concentric rings, rotational diagrams,\nrhythmic stroke repetition, exploded mechanical shapes,\ntechnical-drawing precision, scientific schematic clarity.\"\n\n::\n\nCONCEPT ANCHOR 4:\n\"Swiss modernist minimalist identity — immaculate white\nbackground, pure black graphic elements, striking negative\nspace, precisely controlled typography, asymmetrical visual\nbalance, intellectually playful reduction.\"\n\nINSTRUCTION:\n\nFind the precise visual intersection of these four concepts.\n\nIgnore the literal technological terminology\nand subject matter in the references.\n\nExtract only their visual design DNA.\n\nCreate an extraordinary experimental typographic\nwordmark for $ SUBJECT.\n\nThe letters must become an intelligent visual\nexpression of the subject's defining meaning.\n\nThis is not ordinary text decorated with icons.\n\nThe word itself must transform into a symbolic\npiece of visual engineering.\n\nSUBJECT ANALYSIS:\n\nFirst determine:\n\n1. The most recognizable word or short phrase\n   representing $ SUBJECT.\n\n2. Its strongest defining visual characteristic.\n\n3. Its dominant conceptual properties.\n\n4. Three to five relevant visual symbols.\n\n5. The geometric behaviors that best communicate\n   the subject.\n\n6. Which letters offer the most promising\n   opportunities for transformation.\n\nSEMANTIC TRANSFORMATION:\n\nIf the subject represents:\n\nMOTION:\nUse directional strokes, displacement, repeated\ncontours, kinetic breaks, and rhythmic geometry.\n\nNATURE:\nTranslate growth, branching, organic repetition,\nand environmental forms into letter anatomy.\n\nSCIENCE:\nUse scientific geometry, orbital paths, schematic\nforms, diagrams, and precision linework.\n\nMUSIC:\nIncorporate visual rhythm, wave structures,\noscillations, and musical relationships.\n\nARCHITECTURE:\nTransform stems and counters into arches,\nstructural supports, beams, and architectural voids.\n\nTECHNOLOGY:\nUse mechanical precision, circuitry, modular\nsystems, communication patterns, or interface geometry.\n\nEMOTION:\nUse spatial tension, expansion, compression,\ncontrast, distortion, or expressive continuity.\n\nHISTORY:\nUse carefully selected era-specific geometric\nor typographic influences.\n\nABSTRACT CONCEPTS:\nInvent a meaningful visual metaphor and\ntranslate it into letter construction.\n\nOTHER SUBJECTS:\nInfer a unique transformation appropriate\nto the subject's actual meaning.\n\nLETTERFORM CONSTRUCTION:\n\nStart with a custom geometric uppercase wordmark.\n\nTransform selected characters through:\n\n- parallel stroke multiplication\n- interrupted or fragmented stems\n- negative-space symbols\n- custom ligatures\n- extended horizontal bars\n- geometric letter substitutions\n- contour-line repetition\n- directional stroke bending\n- optical illusion effects\n- embedded subject-specific pictograms\n- carefully controlled line thickness\n- mathematical relationships between shapes\n\nPreserve character recognition.\n\nAt least two characters should exhibit\nmeaningful custom transformations.\n\nEvery transformation must serve the\nconcept rather than exist as decoration.\n\nCOMPOSITION:\n\nPresent ONE unified wordmark centered within\na generous white canvas.\n\nUse a horizontal composition for longer names.\n\nUse a compact stacked lockup when the text\nnaturally benefits from multiple lines.\n\nAllow selected characters to extend beyond\nthe standard letter height when necessary.\n\nMaintain carefully balanced optical spacing.\n\nLet negative space contribute as much\nas the black geometry.\n\nVISUAL STYLE:\n\n- pure black lettering\n- clean white background\n- high-contrast vector-like precision\n- crisp geometric contours\n- controlled thin parallel lines\n- variable stroke density\n- subject-driven symbolic elements\n- elegant modular structure\n- visually clever typographic surprises\n\nSTRICT RULES:\n\nNo unnecessary illustrations.\nNo photographic objects.\nNo gradients.\nNo 3D extrusion.\nNo decorative backgrounds.\nNo mockups.\nNo unrelated symbols.\nNo default electrical motifs.\n\nDo not sacrifice readability for cleverness.\n\nOUTPUT:\n\nA visually ingenious minimalist typographic\nidentity for $ SUBJECT where the wordmark itself\nbecomes a symbolic machine, diagram, sculpture,\nor optical expression of the subject.\n\nElegant from far away.\nSurprisingly intelligent up close.\nImmediately recognizable.\nDistinctly original.",
+   "text": {
+    "en": {
+     "title": "Swiss Modernist Experimental Wordmark System",
+     "summary": "Generates a 2x2 grid of pure black-and-white geometric wordmarks that embed scientific diagrams and semantic symbols into letter anatomy.",
+     "tags": [
+      "Swiss Typography",
+      "Wordmark",
+      "Semantic Design",
+      "2x2 Grid"
+     ]
+    },
+    "zh": {
+     "title": "瑞士现代主义语义工程实验字标四宫格",
+     "summary": "以纯黑白瑞士极简主义构图生成2x2概念字标，将科学图谱、平行线与符号巧思直接融入大写字母结构之中。",
+     "tags": [
+      "瑞士字体",
+      "实验字标",
+      "语义图形",
+      "四宫格"
+     ]
+    },
+    "zh-TW": {
+     "title": "瑞士現代主義語義工程實驗字標四宮格",
+     "summary": "以純黑白瑞士極簡主義構圖生成 2x2 概念字標，將科學圖譜、平行線與符號巧思直接融入大寫字母結構之中。",
+     "tags": [
+      "瑞士字體",
+      "實驗字標",
+      "語義圖形",
+      "四宮格"
+     ]
+    },
+    "ko": {
+     "title": "스위스 모더니즘 실험적 워드마크 2x2 시스템",
+     "summary": "과학 도표와 상징적 기호를 알파벳 구조 자체에 결합한 순수 흑백 스위스 모더니즘 워드마크 4종을 생성합니다.",
+     "tags": [
+      "스위스 타이포",
+      "워드마크",
+      "기호 디자인",
+      "2x2 그리드"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-41",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-41.webp"
+    ],
+    "poster": "image-editing-41-sm.webp",
+    "width": 1289,
+    "height": 1600
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "ou_zhen599",
+    "url": "https://x.com/ou_zhen599"
+   },
+   "sourceUrl": "https://x.com/ou_zhen599/status/2112554653724623041",
+   "needsReference": false,
+   "preview": "A Cannes-level luxury jewelry poster for the fictional fine-jewelry maison AURELUNE, designed as a product-first sculptural editorial portrait that fuses exact tonal discipline, collector-grade gemstone precision, and curator-level restraint. Preserve the original light",
+   "complete": false,
+   "prompt": "A Cannes-level luxury jewelry poster for the fictional fine-jewelry maison AURELUNE, designed as a product-first sculptural editorial portrait that fuses exact tonal discipline, collector-grade gemstone precision, and curator-level restraint. Preserve the original light hierarchy and composition: a frontal centered woman with sleek middle-parted hair and crossed arms, rendered as a near-black sculptural form against a pale gray field, with only the jewelry glowing as warm golden points of light. The image should feel less like fashion portraiture and more like a living monument carrying three concentrated jewels.\n\nUse a full-bleed vertical format with no border or margin, centered and nearly symmetrical. Crop tightly from the top of the head to below the crossed forearms. The woman faces directly forward, still and neutral, hair tightly pulled back from a center part. Her crossed arms form a clean X-like arrangement across the torso, creating broad matte-black organic shapes through the lower half. The pale gray background stays soft, even, and minimally graded, so the dark figure reads as a quiet silhouette. The jewelry provides the only true color accents: one gemstone earring on each side and one matching pendant at the collarbone center. Preserve the severe central balance, restrained negative space, and exact relationship between gray ground, black body, and golden jewel highlights.\n\nThe hero set is a minimal high-jewelry trio: two rectangular golden gemstone earrings and one matching rectangular pendant necklace. The stones should feel like rare yellow sapphire, imperial topaz, or honey-gold citrine, cut with crisp vertical geometry and internal warm fire. Their color must remain rich but controlled, never orange or flashy, reading as noble concentrated gold-light within an otherwise monochrome composition. The necklace uses a fine delicate chain with one centered gemstone drop at the throat. The earrings hang from minimal refined hoops or hidden fittings, perfectly balanced and aligned. Metal should feel pale champagne gold or brushed warm gold, crisp and precious, understated enough to let the stones remain the focal glow.\n\nThe model remains still, frontal, and iconic, functioning almost as a sculptural pedestal. Chin neutral, gaze direct but subdued behind shadow, neck long, shoulders bare. The arms stay elegantly crossed with smooth transitions from shoulder to forearm, hands mostly hidden and non-distracting. Jewelry placement must be exact: pendant centered on the sternum line, earrings balanced symmetrically to the ear contours and jawline. No extra jewelry, no garment, no props, no ornament. The body serves only as a controlled field of shadow for the gems.\n\nThe environment is fully abstract and studio-controlled. The background remains soft pale gray with minimal tonal breathing. Depth comes from the matte-black sculptural contour of the body, slight modeling on face and shoulders, and gemstone glow emerging as concentrated points of light. No scene, architecture, atmosphere, or wall shadows. The result should feel silent, rare, and monumentally calm.\n\nPreserve the original value distribution. Use a disciplined palette of 75% black-to-charcoal shadow on the figure, 20% pale gray background, 4% warm gemstone gold, and 1% subtle skin and metal highlight. Use soft frontal and slightly overhead studio light that keeps the figure low-value and velvety while allowing delicate contour definition at cheekbones, shoulders, collarbones, and crossed arms. The gemstones must carry the richest warmth and clearest highlights in the frame. Skin should remain matte, sculptural, and understated. Shadows must stay soft, breathable, and controlled, never muddy or harsh.\n\nRender with hyper-real editorial beauty photography and polished but restrained retouching. Skin should be refined yet believable; hair sleek and lacquered with a precise highlight on the parting. The gemstones must show thickness, facet clarity, internal golden depth, and controlled reflection. The chain and mounts must feel delicate, crisp, and expensive, with no plastic shine. The whole image should feel like a museum exhibition poster for a jewelry installation: minimal, severe, and immaculate.\n\nPlace a minimal maison emblem and the brand name AURELUNE in small refined editorial lettering near the top center or upper-left only if needed. Add an understated headline in the lower negative space only if necessary: Light, Held Still. Add a smaller subline: Golden Stone Collection. Typography must remain tiny, airy, and quiet in soft charcoal or pale gray-gold, never disturbing the tonal balance or jewelry axis.\n\nFull-bleed luxury jewelry poster, product-dominant, exact tonal hierarchy preserved, hyper-real, minimalist, editorial, no border, no empty margin, no extra accessories, no malformed anatomy, no exaggerated facial detail, no muddy gray background, no noisy skin texture, no plastic-looking gemstones, no broken chain, no asymmetrical earring placement, no gibberish text, no clutter, no props, no style drift, no topology collapse.",
+   "text": {
+    "en": {
+     "title": "Sculptural Silhouette Luxury Golden Jewelry Poster",
+     "summary": "Creates a museum-grade vertical jewelry campaign poster with a dark silhouetted woman framing three glowing golden gemstones on pale gray.",
+     "tags": [
+      "Luxury Jewelry",
+      "Sculptural Pose",
+      "Minimal Poster",
+      "Editorial"
+     ]
+    },
+    "zh": {
+     "title": "极简剪影感奢华黄金珠宝展陈海报",
+     "summary": "浅灰背景搭配深邃暗影化女性雕塑感构图，仅以耳坠与锁骨吊坠三颗暖金色宝石作为视觉焦点的顶级珠宝海报。",
+     "tags": [
+      "奢华珠宝",
+      "雕塑感构图",
+      "极简海报",
+      "时尚大片"
+     ]
+    },
+    "zh-TW": {
+     "title": "極簡剪影感奢華黃金珠寶展陳海報",
+     "summary": "淺灰背景搭配深邃暗影化女性雕塑感構圖，僅以耳墜與鎖骨吊墜三顆暖金色寶石作為視覺焦點的頂級珠寶海報。",
+     "tags": [
+      "奢華珠寶",
+      "雕塑感構圖",
+      "極簡海報",
+      "時尚大片"
+     ]
+    },
+    "ko": {
+     "title": "조각적 실루엣 럭셔리 골드 주얼리 포스터",
+     "summary": "옅은 회색 배경과 어두운 실루엣 인물 위로 세 개의 따뜻한 골드 보석만 빛나도록 절제한 하이엔드 주얼리 전시 포스터입니다.",
+     "tags": [
+      "럭셔리 주얼리",
+      "조각적 구도",
+      "미니멀 포스터",
+      "에디토리얼"
+     ]
+    }
+   }
   }
  ]
 }

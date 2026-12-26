@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README_ko.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/ko/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📷 인물·사진 · Awesome Nano Banana 2.1 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 41개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 44개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 폰 스냅, 화보, 필름 감성 인물. 일부는 참고 사진 속 얼굴을 고정합니다.
 
@@ -61,9 +61,12 @@
 - [금속 안경 뒤돌아보기 인물화](#portrait-photography-39)
 - [90년대 필름 카메라 직광 플래시 야간 스냅](#portrait-photography-40)
 - [달리풍 단단한 사물 용해 2x2 초현실 그리드](#portrait-photography-41)
+- [여행 스케치북 흑백 건축 펜 드로잉](#portrait-photography-42)
+- [화이트 럭셔리 SUV 앞 올드머니 스트릿 화보](#portrait-photography-43)
+- [시드 비즈 부조 안개 낀 대성당 파노라마 아트워크](#portrait-photography-44)
 
 <a id="portrait-photography-01"></a>
-### 101. 보정 없는 UGC 크리에이터 Jess
+### 111. 보정 없는 UGC 크리에이터 Jess
 
 작성자 [@jackson99ai](https://x.com/jackson99ai) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-01#portrait-photography-01)** · [원본 게시물](https://x.com/jackson99ai/status/2107636549927985231)
 
@@ -76,7 +79,7 @@ Character: Jess, 26, UGC content creator, authentic smartphone-camera realism, n
 ```
 
 <a id="portrait-photography-02"></a>
-### 102. 드라마 광고 속 엄마 Ana
+### 112. 드라마 광고 속 엄마 Ana
 
 작성자 [@jackson99ai](https://x.com/jackson99ai) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-02#portrait-photography-02)** · [원본 게시물](https://x.com/jackson99ai/status/2107636141109153812)
 
@@ -89,7 +92,7 @@ Character: Ana, 38, Brazilian mother, realistic photographic, for an emotional d
 ```
 
 <a id="portrait-photography-03"></a>
-### 103. 플래시 스트리트: 면 먹는 여성
+### 113. 플래시 스트리트: 면 먹는 여성
 
 작성자 [@hardik_lut83675](https://x.com/hardik_lut83675) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-03#portrait-photography-03)** · [원본 게시물](https://x.com/hardik_lut83675/status/2107577134919127195)
 
@@ -148,7 +151,7 @@ Character: Ana, 38, Brazilian mother, realistic photographic, for an emotional d
 ```
 
 <a id="portrait-photography-04"></a>
-### 104. 해골 스케이트보드를 든 거리 인물
+### 114. 해골 스케이트보드를 든 거리 인물
 
 작성자 [@dreamydigiarts](https://x.com/dreamydigiarts) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-04#portrait-photography-04)** · [원본 게시물](https://x.com/dreamydigiarts/status/2107561535531016504)
 
@@ -177,7 +180,7 @@ Style Details: High-resolution photography with vibrant colors and a modern stre
 ```
 
 <a id="portrait-photography-05"></a>
-### 105. 가을 인도 위 빨간 드레스와 모자
+### 115. 가을 인도 위 빨간 드레스와 모자
 
 작성자 [@dreamydigiarts](https://x.com/dreamydigiarts) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-05#portrait-photography-05)** · [원본 게시물](https://x.com/dreamydigiarts/status/2107547341851070950)
 
@@ -202,7 +205,7 @@ Lighting: Bright natural sunlight streaming from above through the branches crea
 ```
 
 <a id="portrait-photography-06"></a>
-### 106. 밤 시부야 교차로의 네 친구
+### 116. 밤 시부야 교차로의 네 친구
 
 작성자 [@Yuupapa_free](https://x.com/Yuupapa_free) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-06#portrait-photography-06)** · [원본 게시물](https://x.com/Yuupapa_free/status/2107644949730869493)
 
@@ -224,7 +227,7 @@ Lighting: Bright natural sunlight streaming from above through the branches crea
 ```
 
 <a id="portrait-photography-07"></a>
-### 107. 폐가에서 찍은 아마추어 셀카
+### 117. 폐가에서 찍은 아마추어 셀카
 
 작성자 [@blitast_studio](https://x.com/blitast_studio) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-07#portrait-photography-07)** · [원본 게시물](https://x.com/blitast_studio/status/2107588543493329088)
 
@@ -237,7 +240,7 @@ Lighting: Bright natural sunlight streaming from above through the branches crea
 ```
 
 <a id="portrait-photography-08"></a>
-### 108. 주유소 음료 냉장고 옆 야간 인물
+### 118. 주유소 음료 냉장고 옆 야간 인물
 
 작성자 [@DanjiTosaka](https://x.com/DanjiTosaka) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-08#portrait-photography-08)** · [원본 게시물](https://x.com/DanjiTosaka/status/2107551234366537916)
 
@@ -252,7 +255,7 @@ A photorealistic full-length side profile of a tall young Korean woman with a sl
 ```
 
 <a id="portrait-photography-09"></a>
-### 109. 위에서 찍은 횡단보도 스트리트 패션
+### 119. 위에서 찍은 횡단보도 스트리트 패션
 
 작성자 [@hardik_lut83675](https://x.com/hardik_lut83675) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-09#portrait-photography-09)** · [원본 게시물](https://x.com/hardik_lut83675/status/2108332864999661910)
 
@@ -336,7 +339,7 @@ A photorealistic full-length side profile of a tall young Korean woman with a sl
 ```
 
 <a id="portrait-photography-10"></a>
-### 110. 80년대 판타지 영화 속 금발 마녀
+### 120. 80년대 판타지 영화 속 금발 마녀
 
 작성자 [@nonameoasis](https://x.com/nonameoasis) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-10#portrait-photography-10)** · [원본 게시물](https://x.com/nonameoasis/status/2108234166114341071)
 
@@ -351,7 +354,7 @@ hq quality film scene of a classic blonde witch. 1980s fantasy film, 35 mm film 
 ```
 
 <a id="portrait-photography-11"></a>
-### 111. 업로드 사진으로 만든 키아로스쿠로 클로즈업
+### 121. 업로드 사진으로 만든 키아로스쿠로 클로즈업
 
 작성자 [@rovvmut_](https://x.com/rovvmut_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-11#portrait-photography-11)** · [원본 게시물](https://x.com/rovvmut_/status/2107691827323392159)
 
@@ -366,7 +369,7 @@ A hyper-realistic, 8K resolution cinematic close-up portrait of the person in th
 ```
 
 <a id="portrait-photography-12"></a>
-### 112. 무궁화 사이 필름 감성 인물
+### 122. 무궁화 사이 필름 감성 인물
 
 작성자 [@ZaraIrahh](https://x.com/ZaraIrahh) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-12#portrait-photography-12)** · [원본 게시물](https://x.com/ZaraIrahh/status/2107705937012142393)
 
@@ -405,7 +408,7 @@ center part, middle part, ribbons, bows, headwear, hat, full body, waist-down, s
 ```
 
 <a id="portrait-photography-13"></a>
-### 113. 계단에서 머리 묶는 아이폰 플래시 캔디드
+### 123. 계단에서 머리 묶는 아이폰 플래시 캔디드
 
 작성자 [@MahiraEhan](https://x.com/MahiraEhan) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-13#portrait-photography-13)** · [원본 게시물](https://x.com/MahiraEhan/status/2107702956258685009)
 
@@ -446,7 +449,7 @@ Do not use 8K, ultra sharp, HDR, beauty filters, airbrushing, plastic skin, arti
 ```
 
 <a id="portrait-photography-14"></a>
-### 114. 흑백 원형 프레임 콘크리트 계단 인물
+### 124. 흑백 원형 프레임 콘크리트 계단 인물
 
 작성자 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-14#portrait-photography-14)** · [원본 게시물](https://x.com/ChillaiKalan__/status/2107688620081738000)
 
@@ -465,7 +468,7 @@ Shot on an 85mm f/1.4 portrait lens, shallow depth of field, the stairs, handrai
 ```
 
 <a id="portrait-photography-15"></a>
-### 115. 자동차 사이드미러 속 60년대 화보
+### 125. 자동차 사이드미러 속 60년대 화보
 
 작성자 [@mehvishs25](https://x.com/mehvishs25) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-15#portrait-photography-15)** · [원본 게시물](https://x.com/mehvishs25/status/2107858748882690121)
 
@@ -492,7 +495,7 @@ The overall mood should feel chic, nostalgic, elegant, and slightly mysterious �
 ```
 
 <a id="portrait-photography-16"></a>
-### 116. 빈칸을 채우는 임원 인물 템플릿
+### 126. 빈칸을 채우는 임원 인물 템플릿
 
 작성자 [@westkast](https://x.com/westkast) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-16#portrait-photography-16)** · [원본 게시물](https://x.com/westkast/status/2107911336298500547)
 
@@ -510,7 +513,7 @@ Change the words between brackets.
 ```
 
 <a id="portrait-photography-17"></a>
-### 117. 블루·오렌지 조명의 수염 남성
+### 127. 블루·오렌지 조명의 수염 남성
 
 작성자 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-17#portrait-photography-17)** · [원본 게시물](https://x.com/iamsofiaijaz/status/2108033000432906246)
 
@@ -523,7 +526,7 @@ Photorealistic cinematic portrait of a handsome adult man with thick, naturally 
 ```
 
 <a id="portrait-photography-18"></a>
-### 118. 구름 위 옥 테라스의 선녀
+### 128. 구름 위 옥 테라스의 선녀
 
 작성자 [@hiwise_aigc](https://x.com/hiwise_aigc) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-18#portrait-photography-18)** · [원본 게시물](https://x.com/hiwise_aigc/status/2107874526050890003)
 
@@ -543,7 +546,7 @@ Photorealistic cinematic portrait of a handsome adult man with thick, naturally 
 ```
 
 <a id="portrait-photography-19"></a>
-### 119. 한 얼굴로 만든 일본 필름 스냅 시리즈
+### 129. 한 얼굴로 만든 일본 필름 스냅 시리즈
 
 작성자 [@Tomw852](https://x.com/Tomw852) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-19#portrait-photography-19)** · [원본 게시물](https://x.com/Tomw852/status/2108357829153132776)
 
@@ -562,7 +565,7 @@ Photorealistic cinematic portrait of a handsome adult man with thick, naturally 
 ```
 
 <a id="portrait-photography-20"></a>
-### 120. 창가 빛 속 물레 앞 노도예가
+### 130. 창가 빛 속 물레 앞 노도예가
 
 작성자 [@BernieCheuinbf](https://x.com/BernieCheuinbf) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-20#portrait-photography-20)** · [원본 게시물](https://x.com/BernieCheuinbf/status/2108198584231358468)
 
@@ -575,7 +578,7 @@ Ultra-realistic cinematic portrait: an elderly Asian ceramic artist sitting in a
 ```
 
 <a id="portrait-photography-21"></a>
-### 121. 코발트 링 세트 속 플래티넘 보브
+### 131. 코발트 링 세트 속 플래티넘 보브
 
 작성자 [@Emmma___0](https://x.com/Emmma___0) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-21#portrait-photography-21)** · [원본 게시물](https://x.com/Emmma___0/status/2109146295252459682)
 
@@ -606,7 +609,7 @@ Vertical portrait composition, 2:3 aspect ratio.
 ```
 
 <a id="portrait-photography-22"></a>
-### 122. 90년대 카페 어안 거울 셀카
+### 132. 90년대 카페 어안 거울 셀카
 
 작성자 [@TheVirtualMuse](https://x.com/TheVirtualMuse) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-22#portrait-photography-22)** · [원본 게시물](https://x.com/TheVirtualMuse/status/2108762311251116034)
 
@@ -637,7 +640,7 @@ FINAL LOOK: A beautiful, effortlessly candid vintage café mirror selfie that lo
 ```
 
 <a id="portrait-photography-23"></a>
-### 123. 대형 꽃다발을 든 럭셔리 화보
+### 133. 대형 꽃다발을 든 럭셔리 화보
 
 작성자 [@TheVirtualMuse](https://x.com/TheVirtualMuse) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-23#portrait-photography-23)** · [원본 게시물](https://x.com/TheVirtualMuse/status/2109224903732089215)
 
@@ -736,7 +739,7 @@ Aspect Ratio: 9:16 vertical.
 ```
 
 <a id="portrait-photography-24"></a>
-### 124. 오버사이즈 체크 블레이저의 로우앵글 흑백 남성 화보
+### 134. 오버사이즈 체크 블레이저의 로우앵글 흑백 남성 화보
 
 작성자 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-24#portrait-photography-24)** · [원본 게시물](https://x.com/harboriis/status/2112907381470539803)
 
@@ -761,7 +764,7 @@ Important: Maintain a natural, unretouched appearance. Avoid exaggerated facial 
 ```
 
 <a id="portrait-photography-25"></a>
-### 125. 온실 속 몬스테라 잎과 햇살 그림자가 어우러진 인물
+### 135. 온실 속 몬스테라 잎과 햇살 그림자가 어우러진 인물
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-25#portrait-photography-25)** · [원본 게시물](https://x.com/bmx_ai13/status/2114613454292283394)
 
@@ -774,7 +777,7 @@ Inside a hyper realistic, lush botanical conservatory. Face is partially obscure
 ```
 
 <a id="portrait-photography-26"></a>
-### 126. 진주 안대와 블라인드 햇살의 서울 펜트하우스 모닝 화보
+### 136. 진주 안대와 블라인드 햇살의 서울 펜트하우스 모닝 화보
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-26#portrait-photography-26)** · [원본 게시물](https://x.com/bmx_ai13/status/2115259504862597255)
 
@@ -787,7 +790,7 @@ A 2026 high fashion editorial morning portrait of a Gen Z Korean female model we
 ```
 
 <a id="portrait-photography-27"></a>
-### 127. 버건디 새틴 하이칼라 드레스 뷰티 에디토리얼
+### 137. 버건디 새틴 하이칼라 드레스 뷰티 에디토리얼
 
 작성자 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-27#portrait-photography-27)** · [원본 게시물](https://x.com/MissDelulu9/status/2109630710642528421)
 
@@ -810,7 +813,7 @@ Photography style: Luxury beauty campaign, Vogue-inspired editorial photography,
 ```
 
 <a id="portrait-photography-28"></a>
-### 128. 참고 이미지의 눈매만 한 줄기 빛으로 비춘 흑백 클로즈업
+### 138. 참고 이미지의 눈매만 한 줄기 빛으로 비춘 흑백 클로즈업
 
 작성자 [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-28#portrait-photography-28)** · [원본 게시물](https://x.com/Faeiz4Ai/status/2120108002648694809)
 
@@ -829,7 +832,7 @@ FOCUS: Extreme close-up emphasizing the natural beauty of the eyes, intricate ir
 ```
 
 <a id="portrait-photography-29"></a>
-### 129. 노을 지는 루프톱의 차콜 오버코트 남성 화보
+### 139. 노을 지는 루프톱의 차콜 오버코트 남성 화보
 
 작성자 [@pictsbyai](https://x.com/pictsbyai) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-29#portrait-photography-29)** · [원본 게시물](https://x.com/pictsbyai/status/2114270237004628019)
 
@@ -844,7 +847,7 @@ A candid, medium-full editorial photograph of a confident young handsome male mo
 ```
 
 <a id="portrait-photography-30"></a>
-### 130. 니트 비니와 레드 재킷을 입은 스튜디오 남성 인물
+### 140. 니트 비니와 레드 재킷을 입은 스튜디오 남성 인물
 
 작성자 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-30#portrait-photography-30)** · [원본 게시물](https://x.com/harboriis/status/2116049356562587715)
 
@@ -875,7 +878,7 @@ Important Details: Maintain natural facial proportions, realistic wavy hair, det
 ```
 
 <a id="portrait-photography-31"></a>
-### 131. 실사 인물과 같은 모습의 2D 치비 캐릭터가 함께 노는 합성
+### 141. 실사 인물과 같은 모습의 2D 치비 캐릭터가 함께 노는 합성
 
 작성자 [@July_AI_Creator](https://x.com/July_AI_Creator) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-31#portrait-photography-31)** · [원본 게시물](https://x.com/July_AI_Creator/status/2112838116532953568)
 
@@ -914,7 +917,7 @@ Important Details: Maintain natural facial proportions, realistic wavy hair, det
 ```
 
 <a id="portrait-photography-32"></a>
-### 132. 노을 숲에서 나무에 기대 책을 읽는 코티지코어 화보
+### 142. 노을 숲에서 나무에 기대 책을 읽는 코티지코어 화보
 
 작성자 [@TheVirtualMuse](https://x.com/TheVirtualMuse) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-32#portrait-photography-32)** · [원본 게시물](https://x.com/TheVirtualMuse/status/2110737749733195788)
 
@@ -979,7 +982,7 @@ Extremely beautiful yet believable, emotionally captivating, naturally elegant, 
 ```
 
 <a id="portrait-photography-33"></a>
-### 133. 붉은 조명 속 둥근 선글라스 3×3 포즈 화보 시리즈
+### 143. 붉은 조명 속 둥근 선글라스 3×3 포즈 화보 시리즈
 
 작성자 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-33#portrait-photography-33)** · [원본 게시물](https://x.com/iamsofiaijaz/status/2107778017401647325)
 
@@ -1001,7 +1004,7 @@ Option 3: Profile / Looking Away Pose
 ```
 
 <a id="portrait-photography-34"></a>
-### 134. 버건디·골드 연기에 감싸인 참고 이미지 3/4 화보
+### 144. 버건디·골드 연기에 감싸인 참고 이미지 3/4 화보
 
 작성자 [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-34#portrait-photography-34)** · [원본 게시물](https://x.com/Faeiz4Ai/status/2115359737654988865)
 
@@ -1018,7 +1021,7 @@ STRICT IDENTITY LOCK: No facial changes, no wardrobe or accessory alterations, n
 ```
 
 <a id="portrait-photography-35"></a>
-### 135. 차가운 그라데이션 배경과 흩날리는 머리카락 미니멀 화보
+### 145. 차가운 그라데이션 배경과 흩날리는 머리카락 미니멀 화보
 
 작성자 [@weiinberg](https://x.com/weiinberg) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-35#portrait-photography-35)** · [원본 게시물](https://x.com/weiinberg/status/2112776041064476736)
 
@@ -1031,7 +1034,7 @@ MINIMALIST MODERN LUXURY CAMPAIGN, FEMALE  MODEL as in <<<image_1>>> IN PROFILE,
 ```
 
 <a id="portrait-photography-36"></a>
-### 136. 라일락 아이패치와 아이스 커피를 든 거울 셀카
+### 146. 라일락 아이패치와 아이스 커피를 든 거울 셀카
 
 작성자 [@Emmma___0](https://x.com/Emmma___0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-36#portrait-photography-36)** · [원본 게시물](https://x.com/Emmma___0/status/2116021471957201018)
 
@@ -1044,7 +1047,7 @@ Create an aesthetic, close-up mirror selfie of a young woman. She has long, beau
 ```
 
 <a id="portrait-photography-37"></a>
-### 137. 레드 후드 재킷과 호박색 선글라스의 로우앵글 화보
+### 147. 레드 후드 재킷과 호박색 선글라스의 로우앵글 화보
 
 작성자 [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-37#portrait-photography-37)** · [원본 게시물](https://x.com/Faeiz4Ai/status/2120764072652087579)
 
@@ -1069,7 +1072,7 @@ STRICT RULE: The reference image controls facial identity exclusively. Never cha
 ```
 
 <a id="portrait-photography-38"></a>
-### 138. JSON K-POP 아이돌 접사
+### 148. JSON K-POP 아이돌 접사
 
 작성자 [@IamEmily2050](https://x.com/IamEmily2050) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-38#portrait-photography-38)** · [원본 게시물](https://x.com/IamEmily2050/status/1985682978182480251)
 
@@ -1142,7 +1145,7 @@ STRICT RULE: The reference image controls facial identity exclusively. Never cha
 ```
 
 <a id="portrait-photography-39"></a>
-### 139. 금속 안경 뒤돌아보기 인물화
+### 149. 금속 안경 뒤돌아보기 인물화
 
 작성자 [@qisi_ai](https://x.com/qisi_ai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-39#portrait-photography-39)** · [원본 게시물](https://x.com/qisi_ai/status/1999375955622789516)
 
@@ -1211,7 +1214,7 @@ STRICT RULE: The reference image controls facial identity exclusively. Never cha
 ```
 
 <a id="portrait-photography-40"></a>
-### 140. 90년대 필름 카메라 직광 플래시 야간 스냅
+### 150. 90년대 필름 카메라 직광 플래시 야간 스냅
 
 작성자 [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-40#portrait-photography-40)** · [원본 게시물](https://x.com/pictsbyai/status/2128028644530413663)
 
@@ -1226,7 +1229,7 @@ A candid nocturnal street portrait of a young man with warm tan skin and short c
 ```
 
 <a id="portrait-photography-41"></a>
-### 141. 달리풍 단단한 사물 용해 2x2 초현실 그리드
+### 151. 달리풍 단단한 사물 용해 2x2 초현실 그리드
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-41#portrait-photography-41)** · [원본 게시물](https://x.com/Gdgtify/status/2115144749032333331)
 
@@ -1253,6 +1256,77 @@ Function Melt_It ($ Object)
 </instructions>
 
 }
+```
+
+<a id="portrait-photography-42"></a>
+### 152. 여행 스케치북 흑백 건축 펜 드로잉
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-42#portrait-photography-42)** · [원본 게시물](https://x.com/Naiknelofar788/status/2110593708953686148)
+
+세밀한 검은색 펜 선과 크로스해칭으로 지정한 도시의 랜드마크와 거리를 담아낸 모노크롬 여행 스케치 일러스트입니다.
+
+<a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-42#portrait-photography-42"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/portrait-photography-42.webp" width="320" alt="여행 스케치북 흑백 건축 펜 드로잉 – Nano Banana 2.1"></a>
+
+**프롬프트:**
+
+```text
+Create a highly detailed black-and-white architectural sketch of a beautiful street in [CITY, COUNTRY], featuring [FAMOUS LANDMARK] as the main subject. Capture the authentic character of the city through its traditional architecture, distinctive rooftops, intricate windows, textured walls, cobblestone streets, and charming surrounding buildings.
+
+Use a hand-drawn ink illustration style with fine black pen lines, realistic architectural details, cross-hatching, sketchy textures, and delicate shading. Include subtle street elements such as a parked vintage car, bare trees, street lamps, and small details that bring the scene to life.
+
+The composition should resemble a page from an artist’s travel sketchbook, with the landmark naturally integrated into its real urban surroundings. Use varied line weights, imperfect hand-drawn strokes, and intricate textures to create depth and dimension.
+
+Style: Monochrome architectural line art, fine-liner pen sketch, urban sketching, realistic perspective, intricate ink detailing, travel journal aesthetic, white paper background, high contrast, no colors, no watercolor, no digital painting.
+
+Important: Keep the landmark architecturally accurate and instantly recognizable. Avoid generic AI-generated buildings. Focus on the city’s real architectural identity and authentic street atmosphere.
+
+Aspect ratio: 4:5 — portrait composition.
+```
+
+<a id="portrait-photography-43"></a>
+### 153. 화이트 럭셔리 SUV 앞 올드머니 스트릿 화보
+
+작성자 [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-43#portrait-photography-43)** · [원본 게시물](https://x.com/pictsbyai/status/2114632624950092003)
+
+한적한 런던 주택가에서 오프화이트 롤스로이스 컬리넌에 기대어 선 남성의 차분하고 세련된 올드머니 감성 전신 스냅입니다.
+
+<a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-43#portrait-photography-43"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/portrait-photography-43.webp" width="320" alt="화이트 럭셔리 SUV 앞 올드머니 스트릿 화보 – Nano Banana 2.1"></a>
+
+**프롬프트:**
+
+```text
+A full-body, eye-level street-style photograph captures a young adult man centered in the frame, leaning casually backward against the front right fender of a pristine off-white Rolls-Royce Cullinan SUV. He has brown hair, styled swept-back without a hard part, displaying natural volume, a matte finish, and minor flyaways. His face is turned at a forty-five-degree angle toward the viewer's left, holding a contemplative, confident, and composed expression with a relaxed gaze, neutral eyebrows, and closed, unsmiling lips. He wears a deep navy V-neck cardigan buttoned over an untucked light blue collared shirt, paired with relaxed light heather gray sweatpants and chunky forest green and cream retro runner sneakers. His posture is relaxed with slightly sloped shoulders, his weight supported by the luxury vehicle behind him and his left foot planted on the ground while his right ankle crosses casually over his left. His arms are folded organically across his lower chest, with four relaxed fingers of his right hand resting lightly on his left bicep and inner elbow area. In the foreground, rough, dark charcoal-gray asphalt stretches across the street with a faint white line marking in the bottom right corner, leading to the midground where the dominant white SUV sits angled on the left and center, showcasing silver multi-spoke wheels, classic serif RR monogram badges on the center cap and fender, chrome window trim, and a noticeable circular reflection distortion on the front right bumper corner. To the right of the vehicle, an open sidewalk paved with rectangular light beige-gray concrete slabs creates an asymmetric, layered balance, while a matte black Victorian-style metal street lamp with a glass lantern top rises directly behind the subject. The deep background reveals a quiet, upscale London-style residential neighborhood featuring matte off-white stucco-rendered masonry and painted brick architecture; on the left stands a smooth-textured townhouse adorned with an ornate black wrought-iron balcony railing, and on the right stretches a slightly weathered cream garden wall displaying subtle vertical water streaking beneath coping stones, a classical stone balustrade, a black paneled door, and an exterior wall sconce. Along the upper right wall ledge sits a row of brown terracotta pots thriving with trailing pink geraniums and green foliage, while dense, dark forest-green deciduous trees and climbing ivy frame the upper portion of the scene. The environment is bathed in soft, moderate, natural overcast daylight from a single diffused overhead sky source coming from above and slightly to the left, supplemented by ambient bounce fill from the surrounding white walls and reflective car body. This neutral-to-cool lighting casts short shadows with soft, gradual edges that gently sculpt the right side of the subject's face and deepen into gray and black beneath the car chassis, while preserving specular highlights across his forehead, cheekbone, the glossy car hood, and the windshield. Dominated by a cool, neutral color palette of off-white, charcoal, deep navy, forest green, heather gray, and a subtle light blue accent, the image exhibits moderate saturation and low-to-medium contrast, evoking a calm, sophisticated, and affluent old-money lifestyle mood. Shot straight-on with a 35mm lens at f/4, ISO 200, and a 1/250s shutter speed, this clean, grain-free digital photograph maintains tack-sharp focus on the subject's clothing textures and the smooth glossy vehicle while rendering the identifiable background architecture in a slightly soft, deep depth of field, finished with post-processing that preserves natural skin tones alongside a subtle contrast boost, slightly cooled highlights, and muted foliage greens, all framed in a 3:4 aspect ratio.
+```
+
+<a id="portrait-photography-44"></a>
+### 154. 시드 비즈 부조 안개 낀 대성당 파노라마 아트워크
+
+작성자 [@churvikv](https://x.com/churvikv) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-44#portrait-photography-44)** · [원본 게시물](https://x.com/churvikv/status/2113559219874017464)
+
+수백만 개의 미세한 비즈와 클레이로 강과 가을 숲, 안개 속 바로크 양식 대성당을 입체감 있게 표현한 16:9 텍스처 아트입니다.
+
+<a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-44#portrait-photography-44"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/portrait-photography-44.webp" width="480" alt="시드 비즈 부조 안개 낀 대성당 파노라마 아트워크 – Nano Banana 2.1"></a>
+
+**프롬프트:**
+
+```text
+Sculpted seed-bead and glitter relief artwork, wide 16:9 panoramic composition, every surface built from millions of tiny raised beads, granules and foam-clay florets, matte and tactile. Edge to edge, no frame, no border.
+
+RIVER: a twisting blue river winds from the bottom edge up through the middle to a misty lake at the centre, its surface a mosaic of pale blue and turquoise bead-water dotted with scattered flat white pebble beads.
+
+BANKS: the river is bordered by rolling sculpted banks and terraces, each a separate raised mass of tiny beads, shading through dusted rose, mauve, pale lilac, sage green, olive, ochre and warm tan, forming layered hills that step back into the distance.
+
+LEFT TREES: tall slender trees with dark charcoal-bead trunks rise from the left bank, their canopies built from dense clusters of golden-yellow, apricot and orange beads, one large canopy swelling across the upper left corner.
+
+RIGHT TREES: taller white trees dominate the right, their trunks the same dark bead-work, their crowns a dense cloud of pearl-white and cream beads, branches spreading across the upper right and reaching to the top edge.
+
+DISTANCE: a wall of autumn forest in red, rust, orange and gold beads lines both sides of a pale misty clearing, dissolving into soft grey fog at its base.
+
+CATHEDRAL: at the exact centre stands a white baroque cathedral with a tall ribbed central dome, a smaller dome on each flank, thin bell towers with cupolas, arched windows and gold bead finials on every spire, its silhouette soft-edged and glowing through the fog.
+
+SKY: a pale silver-grey bead sky, slightly iridescent with faint lilac and peach blush low on the horizon behind the cathedral. Two small pale bead moons hang in the upper centre, one brighter, one faint.
+
+PALETTE: pearl white, dusty rose, mauve, sage, ochre, apricot gold, rust orange, turquoise blue, charcoal. Beaded texture throughout, serene, dreamlike, clean and unlettered.
 ```
 
 [← README로 돌아가기](../README_ko.md)

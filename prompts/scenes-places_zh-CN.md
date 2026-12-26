@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README_zh-CN.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/zh/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -42,7 +42,7 @@
 - [玻璃展柜中斯特拉迪瓦里名琴实拍](#scenes-places-20)
 
 <a id="scenes-places-01"></a>
-### 174. 镜面盐湖上的一把红伞
+### 187. 镜面盐湖上的一把红伞
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-01#scenes-places-01)** · [原帖](https://x.com/EmilioSchwaiger/status/2107669756845191508)
 
@@ -55,7 +55,7 @@ A minimal photograph of a single red umbrella on an endless pale salt flat under
 ```
 
 <a id="scenes-places-02"></a>
-### 175. 靛蓝暮色下的山脊孤影
+### 188. 靛蓝暮色下的山脊孤影
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-02#scenes-places-02)** · [原帖](https://x.com/EmilioSchwaiger/status/2107609368434754002)
 
@@ -68,7 +68,7 @@ A vast gradient sky from deep indigo to soft apricot at dusk, a tiny lone figure
 ```
 
 <a id="scenes-places-03"></a>
-### 176. 从太空看印度上空的地平线
+### 189. 从太空看印度上空的地平线
 
 作者 [@vedthinks](https://x.com/vedthinks) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-03#scenes-places-03)** · [原帖](https://x.com/vedthinks/status/2107556452651118988)
 
@@ -81,7 +81,7 @@ Create the high quality 4k res picture of a earth horizon short from the space a
 ```
 
 <a id="scenes-places-04"></a>
-### 177. 博斯普鲁斯海边的夜间烤肉丸小车
+### 190. 博斯普鲁斯海边的夜间烤肉丸小车
 
 作者 [@ozansihay](https://x.com/ozansihay) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-04#scenes-places-04)** · [原帖](https://x.com/ozansihay/status/2107544398531637407)
 
@@ -94,7 +94,7 @@ Ultra-realistic night street photograph on the Istanbul Bosphorus waterfront. A 
 ```
 
 <a id="scenes-places-05"></a>
-### 178. 晨光里在壁画下献花的男孩
+### 191. 晨光里在壁画下献花的男孩
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-05#scenes-places-05)** · [原帖](https://x.com/bmx_ai13/status/2107528919838867531)
 
@@ -107,7 +107,7 @@ At sunrise in an old Indian neighborhood, a young barefoot boy sits on a low sto
 ```
 
 <a id="scenes-places-06"></a>
-### 179. 俯瞰成骷髅的郁金香公园
+### 192. 俯瞰成骷髅的郁金香公园
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-06#scenes-places-06)** · [原帖](https://x.com/AIWithRaza/status/2107541381153493327)
 
@@ -120,7 +120,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="scenes-places-07"></a>
-### 180. 咖啡馆测试：左手写字与满杯红酒
+### 193. 咖啡馆测试：左手写字与满杯红酒
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-07#scenes-places-07)** · [原帖](https://x.com/AIWithRaza/status/2107533432154964187)
 
@@ -133,7 +133,7 @@ A photorealistic photo of a cozy café interior in soft afternoon window light, 
 ```
 
 <a id="scenes-places-08"></a>
-### 181. 空荡商店街里的巨型折纸锦鲤
+### 194. 空荡商店街里的巨型折纸锦鲤
 
 作者 [@Aki_LIG](https://x.com/Aki_LIG) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-08#scenes-places-08)** · [原帖](https://x.com/Aki_LIG/status/2107971985640956014)
 
@@ -146,7 +146,7 @@ Photograph an extraordinary original art installation in an empty old Japanese s
 ```
 
 <a id="scenes-places-09"></a>
-### 182. 雾湖小舟与一行小字
+### 195. 雾湖小舟与一行小字
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-09#scenes-places-09)** · [原帖](https://x.com/EmilioSchwaiger/status/2107790561126010965)
 
@@ -159,7 +159,7 @@ A tiny wooden rowing boat on a perfectly still misty lake at blue hour, muted gr
 ```
 
 <a id="scenes-places-10"></a>
-### 183. 三只半人马同时后空翻
+### 196. 三只半人马同时后空翻
 
 作者 [@HarshithLucky3](https://x.com/HarshithLucky3) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-10#scenes-places-10)** · [原帖](https://x.com/HarshithLucky3/status/2107215302320947424)
 
@@ -172,7 +172,7 @@ A tiny wooden rowing boat on a perfectly still misty lake at blue hour, muted gr
 ```
 
 <a id="scenes-places-11"></a>
-### 184. 棋子影子连成城市天际线
+### 197. 棋子影子连成城市天际线
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-11#scenes-places-11)** · [原帖](https://x.com/EmilioSchwaiger/status/2107699973869494754)
 
@@ -185,7 +185,7 @@ A top-down photo of a chessboard mid-game, the long shadows of the pieces cast b
 ```
 
 <a id="scenes-places-12"></a>
-### 185. 指针正好 4:37 的咖啡馆挂钟
+### 198. 指针正好 4:37 的咖啡馆挂钟
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-12#scenes-places-12)** · [原帖](https://x.com/EmilioSchwaiger/status/2107916406498984411)
 
@@ -198,7 +198,7 @@ A sunlit Viennese café wall with a brass station clock reading exactly 4:37, a 
 ```
 
 <a id="scenes-places-13"></a>
-### 186. 草原积云下的骑马牛仔
+### 199. 草原积云下的骑马牛仔
 
 作者 [@im_shahid7](https://x.com/im_shahid7) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-13#scenes-places-13)** · [原帖](https://x.com/im_shahid7/status/2109289268107776324)
 
@@ -211,7 +211,7 @@ Vertical landscape photography, vast grassland horizon, a cowboy with black wide
 ```
 
 <a id="scenes-places-14"></a>
-### 187. 千禧年初网吧里的低像素摄像头情侣合照
+### 200. 千禧年初网吧里的低像素摄像头情侣合照
 
 作者 [@favprompt](https://x.com/favprompt) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-14#scenes-places-14)** · [原帖](https://x.com/favprompt/status/2112947693710360593)
 
@@ -234,7 +234,7 @@ Format: "4:3 landscape"
 ```
 
 <a id="scenes-places-15"></a>
-### 188. 夕阳科莫湖畔穿礼服品咖啡的男士侧影
+### 201. 夕阳科莫湖畔穿礼服品咖啡的男士侧影
 
 作者 [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-15#scenes-places-15)** · [原帖](https://x.com/pictsbyai/status/2114995012962234778)
 
@@ -249,7 +249,7 @@ A young handsome man with light stubble along his jawline stands in profile on t
 ```
 
 <a id="scenes-places-16"></a>
-### 189. 暖色酒店套房里旋转动态模糊的电影剧照
+### 202. 暖色酒店套房里旋转动态模糊的电影剧照
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-16#scenes-places-16)** · [原帖](https://x.com/bmx_ai13/status/2108420943857029552)
 
@@ -262,7 +262,7 @@ Cinematic film still, a Korean woman in a luxury hotel suite, head tilted back, 
 ```
 
 <a id="scenes-places-17"></a>
-### 190. 雨夜集市上的六国文字霓虹招牌街拍
+### 203. 雨夜集市上的六国文字霓虹招牌街拍
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-17#scenes-places-17)** · [原帖](https://x.com/AIWithRaza/status/2107532293732790541)
 
@@ -275,7 +275,7 @@ A photorealistic night photo of a crowded street market in the rain, neon and la
 ```
 
 <a id="scenes-places-18"></a>
-### 191. 剖面鹦鹉螺壳里的八个历史时代
+### 204. 剖面鹦鹉螺壳里的八个历史时代
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-18#scenes-places-18)** · [原帖](https://x.com/AIWithRaza/status/2107539688760222070)
 
@@ -288,7 +288,7 @@ A breathtaking macro photograph of a chambered nautilus shell cut in half, resti
 ```
 
 <a id="scenes-places-19"></a>
-### 192. 航拍俯瞰：郁金香公园拼出骷髅
+### 205. 航拍俯瞰：郁金香公园拼出骷髅
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-19#scenes-places-19)** · [原帖](https://x.com/AIWithRaza/status/2107541646686740941)
 
@@ -301,7 +301,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="scenes-places-20"></a>
-### 193. 玻璃展柜中斯特拉迪瓦里名琴实拍
+### 206. 玻璃展柜中斯特拉迪瓦里名琴实拍
 
 作者 [@PElfines71321](https://x.com/PElfines71321) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-20#scenes-places-20)** · [原帖](https://x.com/PElfines71321/status/2107522248508850395)
 

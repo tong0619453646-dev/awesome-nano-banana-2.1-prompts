@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README_ko.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/ko/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🛍️ 제품·이커머스 · Awesome Nano Banana 2.1 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 39개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 41개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 흰 배경 컷, 배경 교체, 컬러 미리보기, 가상 피팅, 시즌 연출. 제품 자체는 그대로 둡니다.
 
@@ -59,6 +59,8 @@
 - [트로피컬 리조트 테라스 스마트폰 스냅](#product-ecommerce-37)
 - [유럽 빈티지 가로등 흐린 날 스트리트 룩](#product-ecommerce-38)
 - [아늑한 크리스마스 인테리어 액자 목업](#product-ecommerce-39)
+- [멈춘 회중시계 격자 위를 뛰는 거대 흰 토끼 3D](#product-ecommerce-40)
+- [프라이빗 제트 기내 올드머니 라이프스타일 인물](#product-ecommerce-41)
 
 <a id="product-ecommerce-01"></a>
 ### 1. 개수·위치 지정 플랫레이, 10시 42분 시계
@@ -752,6 +754,36 @@ A young man with short dark brown wavy hair, a textured mid-forehead fringe, nat
 A cozy, moody Christmas mockup for my fellow designers! 🎄 Perfect for showcasing holiday artwork, printable wall art, and illustrations in a warm, festive setting. Easily customize the colors and decor to suit your own designs. Mockup created with Nano Banana 2.1 and generated with 
 👉PROMPT: A vertical, wooden-framed picture frame with a white mat and blank center is centered on a plush, shaggy festive green armchair. The chair has black metal legs and is positioned in a dimly lit living room with dark green walls. In the background, a white Christmas tree with twinkle lights is visible alongside a bookshelf, a floor lamp, and a dark sofa, creating a cozy, moody holiday interior. A strand of white twinkle lights lies on the floor in front of the chair. The lighting is focused on the frame and the chair, highlighting the texture of the faux fur.
 @magnific
+```
+
+<a id="product-ecommerce-40"></a>
+### 40. 멈춘 회중시계 격자 위를 뛰는 거대 흰 토끼 3D
+
+작성자 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-40#product-ecommerce-40)** · [원본 게시물](https://x.com/RealLeeForest/status/2115111288955158783)
+
+초원을 가로지르는 거대한 흰 토끼와 공중에 얼어붙어 다리를 이루는 회중시계 톱니바퀴를 정교한 3D 시네마틱 조명으로 담아냈습니다.
+
+<a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-40#product-ecommerce-40"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/product-ecommerce-40.webp" width="320" alt="멈춘 회중시계 격자 위를 뛰는 거대 흰 토끼 3D – Nano Banana 2.1"></a>
+
+**프롬프트:**
+
+```text
+3D render of a colossal white rabbit mid-hop across a meadow, air crystallized into a lattice of suspended pocket watches whose locked gears form permanent bridges and platforms of frozen time, strong material detail and cinematic lighting.
+```
+
+<a id="product-ecommerce-41"></a>
+### 41. 프라이빗 제트 기내 올드머니 라이프스타일 인물
+
+작성자 [@pictsbyai](https://x.com/pictsbyai) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-41#product-ecommerce-41)** · [원본 게시물](https://x.com/pictsbyai/status/2115357400672993667)
+
+코발트 블루 린넨 셔츠를 입은 남성이 크림 가죽 프라이빗 제트 좌석에 기대어 있는 자연스러운 9:16 스마트폰 스냅 감성 화보입니다.
+
+<a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-41#product-ecommerce-41"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/product-ecommerce-41.webp" width="320" alt="프라이빗 제트 기내 올드머니 라이프스타일 인물 – Nano Banana 2.1"></a>
+
+**프롬프트:**
+
+```text
+A young adult man with sun-kissed tan skin (#C28B6B) and medium-brown wavy hair in a tousled mid-length shag reaching his mid-ears and upper nape—complete with loose curls, natural temple flyaways, a matte finish, and dark sunglasses pushed atop his head—lounges in a posed-candid medium shot at the center-left. He wears an unbuttoned cobalt royal blue linen shirt (#21468B) with rolled sleeves, ivory white shorts (#EAE6DA), a chest pendant necklace, a silver wristwatch on his left wrist, and two silver Cartier-style bangles on his right wrist. With a calm, direct gaze and neutral eyebrows, he leans right into a pristine cream leather private jet captain's chair with his torso turned 15 degrees, right shoulder dipped, and left leg elevated. His relaxed right hand forms a loose fist against his chin, while his left hand rests on his thigh holding a white triple-lens iPhone Pro in a white MagSafe case with the index finger along the top edge and remaining fingers curled beneath. Surrounding him in deep spatial depth is a luxury aircraft cabin featuring a matte warm-beige microsuede headliner (#D5D0C0) with subtle nap shading, recessed circular reading lights, a metallic sconce, three oval windows showing bright sky, a glossy dark mahogany side console (#3B2219) holding white napkins and a water bottle edge on the right, and rear cream leather seats with seatbelt buckles and a wood bulkhead monitor on the left. Soft 45-degree daylight from the right windows mixes with warm overhead LED cove lighting and cream interior bounce fill, creating medium contrast with short, soft-edged gray shadows along his left cheek, under his chin, and inside shirt folds, paired with blown-out window exteriors and subtle specular highlights on his forehead, cheek, and silver jewelry. Captured in a realistic old-money lifestyle aesthetic on a 24mm–28mm smartphone lens at f/1.8, ISO 160, and 1/120s from a low one-point perspective with deep depth of field, slightly soft sharpness, low digital sensor noise, warm color grading, and lifted shadows, framed in a 9:16 vertical aspect ratio.
 ```
 
 [← README로 돌아가기](../README_ko.md)

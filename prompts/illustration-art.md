@@ -3,7 +3,7 @@
 <a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -54,7 +54,7 @@
 - [3D Heart-Shaped Bookworm Clipart Print Design](#illustration-art-34)
 
 <a id="illustration-art-01"></a>
-### 142. Headless turnaround sheet with one face close-up
+### 155. Headless turnaround sheet with one face close-up
 
 by [@jackson99ai](https://x.com/jackson99ai) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-01#illustration-art-01)** · [Original post](https://x.com/jackson99ai/status/2107635724480610563)
 
@@ -67,7 +67,7 @@ Wide 16:9 character model sheet in HEADLESS TURNAROUND layout. Left third: ONE l
 ```
 
 <a id="illustration-art-02"></a>
-### 143. Fluffy Mothman by a moonlit lake
+### 156. Fluffy Mothman by a moonlit lake
 
 by [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-02#illustration-art-02)** · [Original post](https://x.com/heathergreen/status/2107591740647416041)
 
@@ -80,7 +80,7 @@ An adorably cute Mothman cryptid creature with soft, fluffy details and oversize
 ```
 
 <a id="illustration-art-03"></a>
-### 144. Christmas dinosaur tangled in fairy lights
+### 157. Christmas dinosaur tangled in fairy lights
 
 by [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-03#illustration-art-03)** · [Original post](https://x.com/heathergreen/status/2107577675304853789)
 
@@ -93,7 +93,7 @@ A cute green dinosaur wearing a Santa hat is sitting and tangled in colorful Chr
 ```
 
 <a id="illustration-art-04"></a>
-### 145. Philosopher opening into a labyrinth banknote
+### 158. Philosopher opening into a labyrinth banknote
 
 by [@ibexdream](https://x.com/ibexdream) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-04#illustration-art-04)** · [Original post](https://x.com/ibexdream/status/2107520949557875182)
 
@@ -108,7 +108,7 @@ Copperplate engraving, muted ivory stock, deep navy and fluorescent coral inks, 
 ```
 
 <a id="illustration-art-05"></a>
-### 146. Human history inside a nautilus shell
+### 159. Human history inside a nautilus shell
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-05#illustration-art-05)** · [Original post](https://x.com/AIWithRaza/status/2107539621169016910)
 
@@ -121,7 +121,7 @@ A breathtaking macro photograph of a chambered nautilus shell cut in half, resti
 ```
 
 <a id="illustration-art-06"></a>
-### 147. Four-panel comic with the same four characters
+### 160. Four-panel comic with the same four characters
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-06#illustration-art-06)** · [Original post](https://x.com/AIWithRaza/status/2107534561685221433)
 
@@ -134,7 +134,7 @@ A 4-panel comic strip in a clean modern style. The same four characters appear i
 ```
 
 <a id="illustration-art-07"></a>
-### 148. Paint tubes squeezing out four relief paintings
+### 161. Paint tubes squeezing out four relief paintings
 
 by [@Gdgtify](https://x.com/Gdgtify) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-07#illustration-art-07)** · [Original post](https://x.com/Gdgtify/status/2108132040474280332)
 
@@ -151,7 +151,7 @@ Output: 2x2 grid, each grid with a different painting
 ```
 
 <a id="illustration-art-08"></a>
-### 149. Optical line-field illusions in a 2×2 grid
+### 162. Optical line-field illusions in a 2×2 grid
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-08#illustration-art-08)** · [Original post](https://x.com/Gdgtify/status/2108231697171169618)
 
@@ -214,7 +214,7 @@ maximize(
 ```
 
 <a id="illustration-art-09"></a>
-### 150. Glowing mushrooms in a moonlit forest
+### 163. Glowing mushrooms in a moonlit forest
 
 by [@Shinebynous](https://x.com/Shinebynous) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-09#illustration-art-09)** · [Original post](https://x.com/Shinebynous/status/2108096230211412085)
 
@@ -227,7 +227,7 @@ Mysterious mushroom-shaped creatures, glowing pink spores, a fantasy forest sett
 ```
 
 <a id="illustration-art-10"></a>
-### 151. Embroidered night train through snowy mountains
+### 164. Embroidered night train through snowy mountains
 
 by [@Aki_LIG](https://x.com/Aki_LIG) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-10#illustration-art-10)** · [Original post](https://x.com/Aki_LIG/status/2107842447577321841)
 
@@ -240,7 +240,7 @@ An exquisite original hand-embroidered textile artwork photographed in rich macr
 ```
 
 <a id="illustration-art-11"></a>
-### 152. Girl on a galaxy lake among aurora lotuses
+### 165. Girl on a galaxy lake among aurora lotuses
 
 by [@ryoiwa24](https://x.com/ryoiwa24) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-11#illustration-art-11)** · [Original post](https://x.com/ryoiwa24/status/2107776204766134593)
 
@@ -255,7 +255,7 @@ by [@ryoiwa24](https://x.com/ryoiwa24) · 1:1 · **[▶ Run on APIKO](https://ap
 ```
 
 <a id="illustration-art-12"></a>
-### 153. Fortress-building game screen with a HUD
+### 166. Fortress-building game screen with a HUD
 
 by [@LeeLeepenkman](https://x.com/LeeLeepenkman) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-12#illustration-art-12)** · [Original post](https://x.com/LeeLeepenkman/status/2107707838365872365)
 
@@ -268,7 +268,7 @@ game where you design fortresses nice cool aesthetic peaceful nice castle nice g
 ```
 
 <a id="illustration-art-13"></a>
-### 154. Gentle Bigfoot with a yellow songbird
+### 167. Gentle Bigfoot with a yellow songbird
 
 by [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-13#illustration-art-13)** · [Original post](https://x.com/heathergreen/status/2107954121550750088)
 
@@ -281,7 +281,7 @@ An adorably cute, gentle Bigfoot peeks playfully from behind a moss-covered tree
 ```
 
 <a id="illustration-art-14"></a>
-### 155. Maximalist armillary sphere in cloisonné and gold
+### 168. Maximalist armillary sphere in cloisonné and gold
 
 by [@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-14#illustration-art-14)** · [Original post](https://x.com/ProofOfVibe_HQ/status/2107808924871389588)
 
@@ -297,7 +297,7 @@ Maximalist imperial mechanical armillary sphere sculpture, 9:16 vertical poster.
 ```
 
 <a id="illustration-art-15"></a>
-### 156. Geometric fashion illustration in a green hoodie
+### 169. Geometric fashion illustration in a green hoodie
 
 by [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-15#illustration-art-15)** · [Original post](https://x.com/ChillaiKalan__/status/2109123213351632977)
 
@@ -312,7 +312,7 @@ Use a warm ivory background with plenty of negative space, soft ground shadows, 
 ```
 
 <a id="illustration-art-16"></a>
-### 157. Palm-sized autumn dollhouse themed to an attached character
+### 170. Palm-sized autumn dollhouse themed to an attached character
 
 by [@OoChihiroOO](https://x.com/OoChihiroOO) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-16#illustration-art-16)** · [Original post](https://x.com/OoChihiroOO/status/2113056534397956149)
 
@@ -335,7 +335,7 @@ by [@OoChihiroOO](https://x.com/OoChihiroOO) · 1:1 · **[▶ Run on APIKO](http
 ```
 
 <a id="illustration-art-17"></a>
-### 158. Alcohol-marker illustration of a hand holding an autumn mug
+### 171. Alcohol-marker illustration of a hand holding an autumn mug
 
 by [@heathergreen](https://x.com/heathergreen) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-17#illustration-art-17)** · [Original post](https://x.com/heathergreen/status/2114886547958804844)
 
@@ -352,7 +352,7 @@ Drawn entirely with alcohol art markers on lightly textured paper, featuring bol
 ```
 
 <a id="illustration-art-18"></a>
-### 159. Overhead soft-matte 3D flat-lay of autumn pumpkins and maple leaves
+### 172. Overhead soft-matte 3D flat-lay of autumn pumpkins and maple leaves
 
 by [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-18#illustration-art-18)** · [Original post](https://x.com/heathergreen/status/2115247182060380565)
 
@@ -371,7 +371,7 @@ Straight-down overhead camera angle, evenly distributed composition, soft cinema
 ```
 
 <a id="illustration-art-19"></a>
-### 160. 3D paper-cut fashion illustration in color-blocked patterns
+### 173. 3D paper-cut fashion illustration in color-blocked patterns
 
 by [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-19#illustration-art-19)** · [Original post](https://x.com/ChillaiKalan__/status/2109534297367724221)
 
@@ -384,7 +384,7 @@ Create a high-end editorial fashion illustration of a stylish woman wearing a bo
 ```
 
 <a id="illustration-art-20"></a>
-### 161. Layered paper-cut fashion figure with sunglasses and structured bag
+### 174. Layered paper-cut fashion figure with sunglasses and structured bag
 
 by [@Tech_Apex0](https://x.com/Tech_Apex0) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-20#illustration-art-20)** · [Original post](https://x.com/Tech_Apex0/status/2109687049666347113)
 
@@ -397,7 +397,7 @@ Create a high-end editorial fashion illustration of a stylish woman wearing a bo
 ```
 
 <a id="illustration-art-21"></a>
-### 162. Mixed-media storybook close-up with oversized head and matching animal
+### 175. Mixed-media storybook close-up with oversized head and matching animal
 
 by [@MissDelulu9](https://x.com/MissDelulu9) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-21#illustration-art-21)** · [Original post](https://x.com/MissDelulu9/status/2112461761266032799)
 
@@ -410,7 +410,7 @@ Extreme close-up mixed-media storybook illustration of [HUMAN] with [ANIMAL] bes
 ```
 
 <a id="illustration-art-22"></a>
-### 163. Geometric fashion illustration of two friends pointing at the camera
+### 176. Geometric fashion illustration of two friends pointing at the camera
 
 by [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-22#illustration-art-22)** · [Original post](https://x.com/saniaspeaks_/status/2110940513209549117)
 
@@ -437,7 +437,7 @@ No coffee cup, no drink, no object in the left girl's free hand, no extra people
 ```
 
 <a id="illustration-art-23"></a>
-### 164. Storybook animal trio in hooded and collared capes
+### 177. Storybook animal trio in hooded and collared capes
 
 by [@iamrealsnow](https://x.com/iamrealsnow) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-23#illustration-art-23)** · [Original post](https://x.com/iamrealsnow/status/2113141068929826897)
 
@@ -457,7 +457,7 @@ A cute cream-colored rabbit character with tall ears, wearing a simple plum cape
 ```
 
 <a id="illustration-art-25"></a>
-### 165. Giant sky turtle carrying a floating film-studio island
+### 178. Giant sky turtle carrying a floating film-studio island
 
 by [@wilzap](https://x.com/wilzap) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-25#illustration-art-25)** · [Original post](https://x.com/wilzap/status/2112169111291908222)
 
@@ -470,7 +470,7 @@ A stylized 3D cartoon fantasy scene of a giant ancient sea turtle swimming throu
 ```
 
 <a id="illustration-art-26"></a>
-### 166. Painterly anime character sheet with platinum hair and expressions
+### 179. Painterly anime character sheet with platinum hair and expressions
 
 by [@0xjaimes_](https://x.com/0xjaimes_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-26#illustration-art-26)** · [Original post](https://x.com/0xjaimes_/status/2109529856731935196)
 
@@ -523,7 +523,7 @@ STRICT CONSISTENCY RULES
 ```
 
 <a id="illustration-art-28"></a>
-### 167. Pencil-and-watercolor owl with an autumn leaf on its head
+### 180. Pencil-and-watercolor owl with an autumn leaf on its head
 
 by [@heathergreen](https://x.com/heathergreen) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-28#illustration-art-28)** · [Original post](https://x.com/heathergreen/status/2115609565324845383)
 
@@ -536,7 +536,7 @@ A charming hand-drawn owl perched on a delicate branch, gazing upward as a singl
 ```
 
 <a id="illustration-art-29"></a>
-### 168. Folk-art gouache stack of six patterned cats
+### 181. Folk-art gouache stack of six patterned cats
 
 by [@heathergreen](https://x.com/heathergreen) · 4:5 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-29#illustration-art-29)** · [Original post](https://x.com/heathergreen/status/2121392669242863664)
 
@@ -549,7 +549,7 @@ A whimsical, folk-art style illustration featuring a vertical stack of six styli
 ```
 
 <a id="illustration-art-30"></a>
-### 169. 1950s holiday comic of a raccoon stealing Christmas cookies
+### 182. 1950s holiday comic of a raccoon stealing Christmas cookies
 
 by [@heathergreen](https://x.com/heathergreen) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-30#illustration-art-30)** · [Original post](https://x.com/heathergreen/status/2113556045121384836)
 
@@ -564,7 +564,7 @@ PROMPT: Illustrate a hilariously untrustworthy raccoon dressed as a Christmas el
 ```
 
 <a id="illustration-art-31"></a>
-### 170. Collectible Chibi Cultural Mascot Character
+### 183. Collectible Chibi Cultural Mascot Character
 
 by [@Gdgtify](https://x.com/Gdgtify) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-31#illustration-art-31)** · [Original post](https://x.com/Gdgtify/status/2115861723639132498)
 
@@ -579,7 +579,7 @@ Cute chibi cultural character — oversized head, simplified features, toy-like 
 ```
 
 <a id="illustration-art-32"></a>
-### 171. Nested Flow-Field Quilled Paper Sculpture
+### 184. Nested Flow-Field Quilled Paper Sculpture
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-32#illustration-art-32)** · [Original post](https://x.com/Gdgtify/status/2115058179193381063)
 
@@ -604,7 +604,7 @@ A macro-lit sculptural artwork made of dyed satin paper quilling strips with gol
 ```
 
 <a id="illustration-art-33"></a>
-### 172. Glittery 3D Winter Wonderland Santa Illustration
+### 185. Glittery 3D Winter Wonderland Santa Illustration
 
 by [@heathergreen](https://x.com/heathergreen) · 4:5 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-33#illustration-art-33)** · [Original post](https://x.com/heathergreen/status/2129576594909925655)
 
@@ -619,7 +619,7 @@ glittery 3D winter wonderland illustration, Santa standing among snow-laden ever
 ```
 
 <a id="illustration-art-34"></a>
-### 173. 3D Heart-Shaped Bookworm Clipart Print Design
+### 186. 3D Heart-Shaped Bookworm Clipart Print Design
 
 by [@heathergreen](https://x.com/heathergreen) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-34#illustration-art-34)** · [Original post](https://x.com/heathergreen/status/2128423034847404392)
 

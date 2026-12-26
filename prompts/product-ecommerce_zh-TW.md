@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README_zh-TW.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🛍️ 商品與電商 · Awesome Nano Banana 2.1 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 39 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 41 則。提示詞保持原文，未翻譯。
 
 > 白底主圖、換場景、配色預覽、虛擬試穿和節日場景，商品本身保持不變。
 
@@ -59,6 +59,8 @@
 - [熱帶度假露台手機實拍全身像](#product-ecommerce-37)
 - [歐式復古路燈陰天男裝街拍](#product-ecommerce-38)
 - [溫馨聖誕氛圍畫框樣機展示圖](#product-ecommerce-39)
+- [巨型白兔躍過凝固懷錶晶格奇幻 3D](#product-ecommerce-40)
+- [私人飛機客艙老錢風鬆弛人像](#product-ecommerce-41)
 
 <a id="product-ecommerce-01"></a>
 ### 1. 指定數量與位置的俯拍靜物，時鐘 10:42
@@ -752,6 +754,36 @@ A young man with short dark brown wavy hair, a textured mid-forehead fringe, nat
 A cozy, moody Christmas mockup for my fellow designers! 🎄 Perfect for showcasing holiday artwork, printable wall art, and illustrations in a warm, festive setting. Easily customize the colors and decor to suit your own designs. Mockup created with Nano Banana 2.1 and generated with 
 👉PROMPT: A vertical, wooden-framed picture frame with a white mat and blank center is centered on a plush, shaggy festive green armchair. The chair has black metal legs and is positioned in a dimly lit living room with dark green walls. In the background, a white Christmas tree with twinkle lights is visible alongside a bookshelf, a floor lamp, and a dark sofa, creating a cozy, moody holiday interior. A strand of white twinkle lights lies on the floor in front of the chair. The lighting is focused on the frame and the chair, highlighting the texture of the faux fur.
 @magnific
+```
+
+<a id="product-ecommerce-40"></a>
+### 40. 巨型白兔躍過凝固懷錶晶格奇幻 3D
+
+作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-40#product-ecommerce-40)** · [原帖](https://x.com/RealLeeForest/status/2115111288955158783)
+
+3D 渲染巨型白兔躍過草地的瞬間，空氣凝結成懸浮懷錶齒輪組成的時空橋樑，材質細節與電影感光影極為細膩。
+
+<a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-40#product-ecommerce-40"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/product-ecommerce-40.webp" width="320" alt="巨型白兔躍過凝固懷錶晶格奇幻 3D – Nano Banana 2.1"></a>
+
+**提示詞:**
+
+```text
+3D render of a colossal white rabbit mid-hop across a meadow, air crystallized into a lattice of suspended pocket watches whose locked gears form permanent bridges and platforms of frozen time, strong material detail and cinematic lighting.
+```
+
+<a id="product-ecommerce-41"></a>
+### 41. 私人飛機客艙老錢風鬆弛人像
+
+作者 [@pictsbyai](https://x.com/pictsbyai) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-41#product-ecommerce-41)** · [原帖](https://x.com/pictsbyai/status/2115357400672993667)
+
+打造 9:16 手機抓拍感老錢風大片，古銅膚色青年身穿寶藍亞麻襯衫愜意倚坐在奶油真皮私人飛機座椅中。
+
+<a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-41#product-ecommerce-41"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/product-ecommerce-41.webp" width="320" alt="私人飛機客艙老錢風鬆弛人像 – Nano Banana 2.1"></a>
+
+**提示詞:**
+
+```text
+A young adult man with sun-kissed tan skin (#C28B6B) and medium-brown wavy hair in a tousled mid-length shag reaching his mid-ears and upper nape—complete with loose curls, natural temple flyaways, a matte finish, and dark sunglasses pushed atop his head—lounges in a posed-candid medium shot at the center-left. He wears an unbuttoned cobalt royal blue linen shirt (#21468B) with rolled sleeves, ivory white shorts (#EAE6DA), a chest pendant necklace, a silver wristwatch on his left wrist, and two silver Cartier-style bangles on his right wrist. With a calm, direct gaze and neutral eyebrows, he leans right into a pristine cream leather private jet captain's chair with his torso turned 15 degrees, right shoulder dipped, and left leg elevated. His relaxed right hand forms a loose fist against his chin, while his left hand rests on his thigh holding a white triple-lens iPhone Pro in a white MagSafe case with the index finger along the top edge and remaining fingers curled beneath. Surrounding him in deep spatial depth is a luxury aircraft cabin featuring a matte warm-beige microsuede headliner (#D5D0C0) with subtle nap shading, recessed circular reading lights, a metallic sconce, three oval windows showing bright sky, a glossy dark mahogany side console (#3B2219) holding white napkins and a water bottle edge on the right, and rear cream leather seats with seatbelt buckles and a wood bulkhead monitor on the left. Soft 45-degree daylight from the right windows mixes with warm overhead LED cove lighting and cream interior bounce fill, creating medium contrast with short, soft-edged gray shadows along his left cheek, under his chin, and inside shirt folds, paired with blown-out window exteriors and subtle specular highlights on his forehead, cheek, and silver jewelry. Captured in a realistic old-money lifestyle aesthetic on a 24mm–28mm smartphone lens at f/1.8, ISO 160, and 1/120s from a low one-point perspective with deep depth of field, slightly soft sharpness, low digital sensor noise, warm color grading, and lifted shadows, framed in a 9:16 vertical aspect ratio.
 ```
 
 [← 回到 README](../README_zh-TW.md)

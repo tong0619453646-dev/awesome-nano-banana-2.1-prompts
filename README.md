@@ -3,7 +3,7 @@
 <a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="assets/banner.jpg" alt="Awesome Nano Banana 2.1 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](README.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 Introduction
 
-**Nano Banana 2.1 prompts: 193 copy-ready examples with their results, from product photos and photo edits to multilingual menus, posters and portraits.**
+**Nano Banana 2.1 prompts: 206 copy-ready examples with their results, from product photos and photo edits to multilingual menus, posters and portraits.**
 
 Each prompt comes with the image it produced. Copy it, or send it to the playground and change the details.
 
@@ -83,10 +83,10 @@ Four structures that recur in the prompts on this page.
 ## 📑 Menu
 
 - [⭐ Featured](#featured) (6)
-- [🛍️ Products and e-commerce](prompts/product-ecommerce.md) (39) — Packshots, scene swaps, colorways, try-ons and seasonal sets that keep the product itself unchanged.
-- [✏️ Photo editing](prompts/image-editing.md) (35) — Retouching, restoration, style changes and wallpapers made from a photo you upload.
-- [🔤 Text, menus and posters](prompts/posters-typography.md) (26) — Chalkboards, newspapers, shop signs and posters where every word and price has to come out right.
-- [📷 Portraits and photography](prompts/portrait-photography.md) (41) — Phone snapshots, editorials and film-look portraits, some locked to the face in a reference photo.
+- [🛍️ Products and e-commerce](prompts/product-ecommerce.md) (41) — Packshots, scene swaps, colorways, try-ons and seasonal sets that keep the product itself unchanged.
+- [✏️ Photo editing](prompts/image-editing.md) (38) — Retouching, restoration, style changes and wallpapers made from a photo you upload.
+- [🔤 Text, menus and posters](prompts/posters-typography.md) (31) — Chalkboards, newspapers, shop signs and posters where every word and price has to come out right.
+- [📷 Portraits and photography](prompts/portrait-photography.md) (44) — Phone snapshots, editorials and film-look portraits, some locked to the face in a reference photo.
 - [🎨 Illustration and art](prompts/illustration-art.md) (32) — Character sheets, comics, picture-book creatures, embroidery, paper craft and optical illusions.
 - [🏙️ Scenes and places](prompts/scenes-places.md) (20) — Landscapes, streets and interiors, plus scenes built to test counting, clocks and hands.
 - [❓ FAQ](#faq)
@@ -96,7 +96,7 @@ Four structures that recur in the prompts on this page.
 ## ⭐ Featured
 
 <a id="illustration-art-05"></a>
-### 146. Human history inside a nautilus shell
+### 159. Human history inside a nautilus shell
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-05#illustration-art-05)** · [Original post](https://x.com/AIWithRaza/status/2107539621169016910)
 
@@ -109,7 +109,7 @@ A breathtaking macro photograph of a chambered nautilus shell cut in half, resti
 ```
 
 <a id="scenes-places-06"></a>
-### 179. Tulip park that forms a skull from above
+### 192. Tulip park that forms a skull from above
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-06#scenes-places-06)** · [Original post](https://x.com/AIWithRaza/status/2107541381153493327)
 
@@ -122,7 +122,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="posters-typography-03"></a>
-### 77. Chalkboard menu in four scripts
+### 82. Chalkboard menu in four scripts
 
 by [@Dheepanratnam](https://x.com/Dheepanratnam) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-03#posters-typography-03)** · [Original post](https://x.com/Dheepanratnam/status/2107534300044316830)
 
@@ -152,7 +152,7 @@ by [@Dheepanratnam](https://x.com/Dheepanratnam) · 3:4 · **[▶ Run on APIKO](
 ```
 
 <a id="scenes-places-08"></a>
-### 181. Giant origami koi in an empty arcade
+### 194. Giant origami koi in an empty arcade
 
 by [@Aki_LIG](https://x.com/Aki_LIG) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-08#scenes-places-08)** · [Original post](https://x.com/Aki_LIG/status/2107971985640956014)
 
@@ -165,7 +165,7 @@ Photograph an extraordinary original art installation in an empty old Japanese s
 ```
 
 <a id="illustration-art-10"></a>
-### 151. Embroidered night train through snowy mountains
+### 164. Embroidered night train through snowy mountains
 
 by [@Aki_LIG](https://x.com/Aki_LIG) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-10#illustration-art-10)** · [Original post](https://x.com/Aki_LIG/status/2107842447577321841)
 
@@ -194,10 +194,10 @@ by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 �
 Keep the product unchanged. Place it standing in shallow, crystal-clear turquoise pool water, with dancing sunlight caustics across the product and gentle ripples around its base. Bright tropical sunlight, refreshing summer campaign look.
 ```
 
-- **[🛍️ All 39 Products and e-commerce cases](prompts/product-ecommerce.md)**
-- **[✏️ All 35 Photo editing cases](prompts/image-editing.md)**
-- **[🔤 All 26 Text, menus and posters cases](prompts/posters-typography.md)**
-- **[📷 All 41 Portraits and photography cases](prompts/portrait-photography.md)**
+- **[🛍️ All 41 Products and e-commerce cases](prompts/product-ecommerce.md)**
+- **[✏️ All 38 Photo editing cases](prompts/image-editing.md)**
+- **[🔤 All 31 Text, menus and posters cases](prompts/posters-typography.md)**
+- **[📷 All 44 Portraits and photography cases](prompts/portrait-photography.md)**
 - **[🎨 All 32 Illustration and art cases](prompts/illustration-art.md)**
 - **[🏙️ All 20 Scenes and places cases](prompts/scenes-places.md)**
 

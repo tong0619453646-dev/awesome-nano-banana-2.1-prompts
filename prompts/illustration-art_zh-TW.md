@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README_zh-TW.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -54,7 +54,7 @@
 - [心形書海3D文創印花插畫](#illustration-art-34)
 
 <a id="illustration-art-01"></a>
-### 142. 只有一張臉的無頭三視圖設定
+### 155. 只有一張臉的無頭三視圖設定
 
 作者 [@jackson99ai](https://x.com/jackson99ai) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-01#illustration-art-01)** · [原帖](https://x.com/jackson99ai/status/2107635724480610563)
 
@@ -67,7 +67,7 @@ Wide 16:9 character model sheet in HEADLESS TURNAROUND layout. Left third: ONE l
 ```
 
 <a id="illustration-art-02"></a>
-### 143. 月夜湖邊的毛茸茸天蛾人
+### 156. 月夜湖邊的毛茸茸天蛾人
 
 作者 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-02#illustration-art-02)** · [原帖](https://x.com/heathergreen/status/2107591740647416041)
 
@@ -80,7 +80,7 @@ An adorably cute Mothman cryptid creature with soft, fluffy details and oversize
 ```
 
 <a id="illustration-art-03"></a>
-### 144. 纏滿彩燈的聖誕小恐龍
+### 157. 纏滿彩燈的聖誕小恐龍
 
 作者 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-03#illustration-art-03)** · [原帖](https://x.com/heathergreen/status/2107577675304853789)
 
@@ -93,7 +93,7 @@ A cute green dinosaur wearing a Santa hat is sitting and tangled in colorful Chr
 ```
 
 <a id="illustration-art-04"></a>
-### 145. 身影化作迷宮的哲學家紙鈔
+### 158. 身影化作迷宮的哲學家紙鈔
 
 作者 [@ibexdream](https://x.com/ibexdream) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-04#illustration-art-04)** · [原帖](https://x.com/ibexdream/status/2107520949557875182)
 
@@ -108,7 +108,7 @@ Copperplate engraving, muted ivory stock, deep navy and fluorescent coral inks, 
 ```
 
 <a id="illustration-art-05"></a>
-### 146. 鸚鵡螺殼裡的人類歷史
+### 159. 鸚鵡螺殼裡的人類歷史
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-05#illustration-art-05)** · [原帖](https://x.com/AIWithRaza/status/2107539621169016910)
 
@@ -121,7 +121,7 @@ A breathtaking macro photograph of a chambered nautilus shell cut in half, resti
 ```
 
 <a id="illustration-art-06"></a>
-### 147. 同樣四個角色的四格漫畫
+### 160. 同樣四個角色的四格漫畫
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-06#illustration-art-06)** · [原帖](https://x.com/AIWithRaza/status/2107534561685221433)
 
@@ -134,7 +134,7 @@ A 4-panel comic strip in a clean modern style. The same four characters appear i
 ```
 
 <a id="illustration-art-07"></a>
-### 148. 顏料管擠出四幅浮雕畫
+### 161. 顏料管擠出四幅浮雕畫
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-07#illustration-art-07)** · [原帖](https://x.com/Gdgtify/status/2108132040474280332)
 
@@ -151,7 +151,7 @@ Output: 2x2 grid, each grid with a different painting
 ```
 
 <a id="illustration-art-08"></a>
-### 149. 2×2 網格的線場視錯覺
+### 162. 2×2 網格的線場視錯覺
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-08#illustration-art-08)** · [原帖](https://x.com/Gdgtify/status/2108231697171169618)
 
@@ -214,7 +214,7 @@ maximize(
 ```
 
 <a id="illustration-art-09"></a>
-### 150. 月夜森林裡的發光蘑菇
+### 163. 月夜森林裡的發光蘑菇
 
 作者 [@Shinebynous](https://x.com/Shinebynous) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-09#illustration-art-09)** · [原帖](https://x.com/Shinebynous/status/2108096230211412085)
 
@@ -227,7 +227,7 @@ Mysterious mushroom-shaped creatures, glowing pink spores, a fantasy forest sett
 ```
 
 <a id="illustration-art-10"></a>
-### 151. 刺繡雪山夜行列車
+### 164. 刺繡雪山夜行列車
 
 作者 [@Aki_LIG](https://x.com/Aki_LIG) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-10#illustration-art-10)** · [原帖](https://x.com/Aki_LIG/status/2107842447577321841)
 
@@ -240,7 +240,7 @@ An exquisite original hand-embroidered textile artwork photographed in rich macr
 ```
 
 <a id="illustration-art-11"></a>
-### 152. 銀河湖面上的少女與極光蓮花
+### 165. 銀河湖面上的少女與極光蓮花
 
 作者 [@ryoiwa24](https://x.com/ryoiwa24) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-11#illustration-art-11)** · [原帖](https://x.com/ryoiwa24/status/2107776204766134593)
 
@@ -255,7 +255,7 @@ An exquisite original hand-embroidered textile artwork photographed in rich macr
 ```
 
 <a id="illustration-art-12"></a>
-### 153. 帶 HUD 的城堡建造遊戲畫面
+### 166. 帶 HUD 的城堡建造遊戲畫面
 
 作者 [@LeeLeepenkman](https://x.com/LeeLeepenkman) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-12#illustration-art-12)** · [原帖](https://x.com/LeeLeepenkman/status/2107707838365872365)
 
@@ -268,7 +268,7 @@ game where you design fortresses nice cool aesthetic peaceful nice castle nice g
 ```
 
 <a id="illustration-art-13"></a>
-### 154. 大腳怪掌心的小黃鳥
+### 167. 大腳怪掌心的小黃鳥
 
 作者 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-13#illustration-art-13)** · [原帖](https://x.com/heathergreen/status/2107954121550750088)
 
@@ -281,7 +281,7 @@ An adorably cute, gentle Bigfoot peeks playfully from behind a moss-covered tree
 ```
 
 <a id="illustration-art-14"></a>
-### 155. 景泰藍與金絲的極繁渾天儀
+### 168. 景泰藍與金絲的極繁渾天儀
 
 作者 [@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-14#illustration-art-14)** · [原帖](https://x.com/ProofOfVibe_HQ/status/2107808924871389588)
 
@@ -297,7 +297,7 @@ Maximalist imperial mechanical armillary sphere sculpture, 9:16 vertical poster.
 ```
 
 <a id="illustration-art-15"></a>
-### 156. 綠色帽T的幾何時裝插畫
+### 169. 綠色帽T的幾何時裝插畫
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-15#illustration-art-15)** · [原帖](https://x.com/ChillaiKalan__/status/2109123213351632977)
 
@@ -312,7 +312,7 @@ Use a warm ivory background with plenty of negative space, soft ground shadows, 
 ```
 
 <a id="illustration-art-16"></a>
-### 157. 掌心上的角色主題秋日微縮娃娃屋
+### 170. 掌心上的角色主題秋日微縮娃娃屋
 
 作者 [@OoChihiroOO](https://x.com/OoChihiroOO) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-16#illustration-art-16)** · [原帖](https://x.com/OoChihiroOO/status/2113056534397956149)
 
@@ -335,7 +335,7 @@ Use a warm ivory background with plenty of negative space, soft ground shadows, 
 ```
 
 <a id="illustration-art-17"></a>
-### 158. 麥克筆手繪：手捧秋日熱飲陶杯
+### 171. 麥克筆手繪：手捧秋日熱飲陶杯
 
 作者 [@heathergreen](https://x.com/heathergreen) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-17#illustration-art-17)** · [原帖](https://x.com/heathergreen/status/2114886547958804844)
 
@@ -352,7 +352,7 @@ Drawn entirely with alcohol art markers on lightly textured paper, featuring bol
 ```
 
 <a id="illustration-art-18"></a>
-### 159. 霧面 3D 俯拍：秋日南瓜與楓葉靜物
+### 172. 霧面 3D 俯拍：秋日南瓜與楓葉靜物
 
 作者 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-18#illustration-art-18)** · [原帖](https://x.com/heathergreen/status/2115247182060380565)
 
@@ -371,7 +371,7 @@ Straight-down overhead camera angle, evenly distributed composition, soft cinema
 ```
 
 <a id="illustration-art-19"></a>
-### 160. 撞色印花穿搭的 3D 剪紙風時裝插畫
+### 173. 撞色印花穿搭的 3D 剪紙風時裝插畫
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-19#illustration-art-19)** · [原帖](https://x.com/ChillaiKalan__/status/2109534297367724221)
 
@@ -384,7 +384,7 @@ Create a high-end editorial fashion illustration of a stylish woman wearing a bo
 ```
 
 <a id="illustration-art-20"></a>
-### 161. 墨鏡手提包的立體剪紙時尚插畫
+### 174. 墨鏡手提包的立體剪紙時尚插畫
 
 作者 [@Tech_Apex0](https://x.com/Tech_Apex0) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-20#illustration-art-20)** · [原帖](https://x.com/Tech_Apex0/status/2109687049666347113)
 
@@ -397,7 +397,7 @@ Create a high-end editorial fashion illustration of a stylish woman wearing a bo
 ```
 
 <a id="illustration-art-21"></a>
-### 162. 大頭比例複合媒材繪本角色與動物範本
+### 175. 大頭比例複合媒材繪本角色與動物範本
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-21#illustration-art-21)** · [原帖](https://x.com/MissDelulu9/status/2112461761266032799)
 
@@ -410,7 +410,7 @@ Extreme close-up mixed-media storybook illustration of [HUMAN] with [ANIMAL] bes
 ```
 
 <a id="illustration-art-22"></a>
-### 163. 並肩指向鏡頭的雙人幾何時裝插畫
+### 176. 並肩指向鏡頭的雙人幾何時裝插畫
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-22#illustration-art-22)** · [原帖](https://x.com/saniaspeaks_/status/2110940513209549117)
 
@@ -437,7 +437,7 @@ No coffee cup, no drink, no object in the left girl's free hand, no extra people
 ```
 
 <a id="illustration-art-23"></a>
-### 164. 披風造型的繪本三隻小動物角色
+### 177. 披風造型的繪本三隻小動物角色
 
 作者 [@iamrealsnow](https://x.com/iamrealsnow) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-23#illustration-art-23)** · [原帖](https://x.com/iamrealsnow/status/2113141068929826897)
 
@@ -457,7 +457,7 @@ A cute cream-colored rabbit character with tall ears, wearing a simple plum cape
 ```
 
 <a id="illustration-art-25"></a>
-### 165. 背負浮空電影製片島的星空巨龜
+### 178. 背負浮空電影製片島的星空巨龜
 
 作者 [@wilzap](https://x.com/wilzap) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-25#illustration-art-25)** · [原帖](https://x.com/wilzap/status/2112169111291908222)
 
@@ -470,7 +470,7 @@ A stylized 3D cartoon fantasy scene of a giant ancient sea turtle swimming throu
 ```
 
 <a id="illustration-art-26"></a>
-### 166. 白金長髮少女的厚塗日漫設定與表情表
+### 179. 白金長髮少女的厚塗日漫設定與表情表
 
 作者 [@0xjaimes_](https://x.com/0xjaimes_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-26#illustration-art-26)** · [原帖](https://x.com/0xjaimes_/status/2109529856731935196)
 
@@ -523,7 +523,7 @@ STRICT CONSISTENCY RULES
 ```
 
 <a id="illustration-art-28"></a>
-### 167. 頭頂落葉的鉛筆水彩小貓頭鷹
+### 180. 頭頂落葉的鉛筆水彩小貓頭鷹
 
 作者 [@heathergreen](https://x.com/heathergreen) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-28#illustration-art-28)** · [原帖](https://x.com/heathergreen/status/2115609565324845383)
 
@@ -536,7 +536,7 @@ A charming hand-drawn owl perched on a delicate branch, gazing upward as a singl
 ```
 
 <a id="illustration-art-29"></a>
-### 168. 六隻花紋貓咪疊羅漢的民俗風水彩畫
+### 181. 六隻花紋貓咪疊羅漢的民俗風水彩畫
 
 作者 [@heathergreen](https://x.com/heathergreen) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-29#illustration-art-29)** · [原帖](https://x.com/heathergreen/status/2121392669242863664)
 
@@ -549,7 +549,7 @@ A whimsical, folk-art style illustration featuring a vertical stack of six styli
 ```
 
 <a id="illustration-art-30"></a>
-### 169. 50 年代聖誕漫畫：偷餅乾的小浣熊
+### 182. 50 年代聖誕漫畫：偷餅乾的小浣熊
 
 作者 [@heathergreen](https://x.com/heathergreen) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-30#illustration-art-30)** · [原帖](https://x.com/heathergreen/status/2113556045121384836)
 
@@ -564,7 +564,7 @@ PROMPT: Illustrate a hilariously untrustworthy raccoon dressed as a Christmas el
 ```
 
 <a id="illustration-art-31"></a>
-### 170. Q版潮流文化吉祥物公仔設計
+### 183. Q版潮流文化吉祥物公仔設計
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-31#illustration-art-31)** · [原帖](https://x.com/Gdgtify/status/2115861723639132498)
 
@@ -579,7 +579,7 @@ Cute chibi cultural character — oversized head, simplified features, toy-like 
 ```
 
 <a id="illustration-art-32"></a>
-### 171. 流場嵌套捲紙金箔微距雕塑
+### 184. 流場嵌套捲紙金箔微距雕塑
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-32#illustration-art-32)** · [原帖](https://x.com/Gdgtify/status/2115058179193381063)
 
@@ -604,7 +604,7 @@ Cute chibi cultural character — oversized head, simplified features, toy-like 
 ```
 
 <a id="illustration-art-33"></a>
-### 172. 璀璨3D冬日森林聖誕老人插畫
+### 185. 璀璨3D冬日森林聖誕老人插畫
 
 作者 [@heathergreen](https://x.com/heathergreen) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-33#illustration-art-33)** · [原帖](https://x.com/heathergreen/status/2129576594909925655)
 
@@ -619,7 +619,7 @@ glittery 3D winter wonderland illustration, Santa standing among snow-laden ever
 ```
 
 <a id="illustration-art-34"></a>
-### 173. 心形書海3D文創印花插畫
+### 186. 心形書海3D文創印花插畫
 
 作者 [@heathergreen](https://x.com/heathergreen) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-34#illustration-art-34)** · [原帖](https://x.com/heathergreen/status/2128423034847404392)
 

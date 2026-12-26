@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README_zh-CN.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/zh/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📷 人像与摄影 · Awesome Nano Banana 2.1 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 41 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 44 条。提示词保持原文，未翻译。
 
 > 手机随拍、时装大片和胶片人像，部分会锁定参考照片里的脸。
 
@@ -61,9 +61,12 @@
 - [金属细框眼镜清冷回眸影棚肖像](#portrait-photography-39)
 - [九零年代胶片机直闪夜景人像](#portrait-photography-40)
 - [达利风刚性物体融化四宫格](#portrait-photography-41)
+- [旅行手账风黑白建筑钢笔速写](#portrait-photography-42)
+- [伦敦豪宅区白车旁老钱风街拍全身像](#portrait-photography-43)
+- [米珠浮雕拼接雾中大教堂全景画](#portrait-photography-44)
 
 <a id="portrait-photography-01"></a>
-### 101. 未修图的 UGC 博主 Jess
+### 111. 未修图的 UGC 博主 Jess
 
 作者 [@jackson99ai](https://x.com/jackson99ai) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-01#portrait-photography-01)** · [原帖](https://x.com/jackson99ai/status/2107636549927985231)
 
@@ -76,7 +79,7 @@ Character: Jess, 26, UGC content creator, authentic smartphone-camera realism, n
 ```
 
 <a id="portrait-photography-02"></a>
-### 102. 剧情广告里的母亲 Ana
+### 112. 剧情广告里的母亲 Ana
 
 作者 [@jackson99ai](https://x.com/jackson99ai) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-02#portrait-photography-02)** · [原帖](https://x.com/jackson99ai/status/2107636141109153812)
 
@@ -89,7 +92,7 @@ Character: Ana, 38, Brazilian mother, realistic photographic, for an emotional d
 ```
 
 <a id="portrait-photography-03"></a>
-### 103. 直闪街拍：大口吃面的女生
+### 113. 直闪街拍：大口吃面的女生
 
 作者 [@hardik_lut83675](https://x.com/hardik_lut83675) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-03#portrait-photography-03)** · [原帖](https://x.com/hardik_lut83675/status/2107577134919127195)
 
@@ -148,7 +151,7 @@ Character: Ana, 38, Brazilian mother, realistic photographic, for an emotional d
 ```
 
 <a id="portrait-photography-04"></a>
-### 104. 拿骷髅滑板的街头人像
+### 114. 拿骷髅滑板的街头人像
 
 作者 [@dreamydigiarts](https://x.com/dreamydigiarts) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-04#portrait-photography-04)** · [原帖](https://x.com/dreamydigiarts/status/2107561535531016504)
 
@@ -177,7 +180,7 @@ Style Details: High-resolution photography with vibrant colors and a modern stre
 ```
 
 <a id="portrait-photography-05"></a>
-### 105. 秋日人行道上的红裙红帽
+### 115. 秋日人行道上的红裙红帽
 
 作者 [@dreamydigiarts](https://x.com/dreamydigiarts) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-05#portrait-photography-05)** · [原帖](https://x.com/dreamydigiarts/status/2107547341851070950)
 
@@ -202,7 +205,7 @@ Lighting: Bright natural sunlight streaming from above through the branches crea
 ```
 
 <a id="portrait-photography-06"></a>
-### 106. 夜晚涩谷路口的四人合照
+### 116. 夜晚涩谷路口的四人合照
 
 作者 [@Yuupapa_free](https://x.com/Yuupapa_free) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-06#portrait-photography-06)** · [原帖](https://x.com/Yuupapa_free/status/2107644949730869493)
 
@@ -224,7 +227,7 @@ Lighting: Bright natural sunlight streaming from above through the branches crea
 ```
 
 <a id="portrait-photography-07"></a>
-### 107. 废弃鬼屋里的随手自拍
+### 117. 废弃鬼屋里的随手自拍
 
 作者 [@blitast_studio](https://x.com/blitast_studio) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-07#portrait-photography-07)** · [原帖](https://x.com/blitast_studio/status/2107588543493329088)
 
@@ -237,7 +240,7 @@ Lighting: Bright natural sunlight streaming from above through the branches crea
 ```
 
 <a id="portrait-photography-08"></a>
-### 108. 加油站冷柜旁的夜间人像
+### 118. 加油站冷柜旁的夜间人像
 
 作者 [@DanjiTosaka](https://x.com/DanjiTosaka) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-08#portrait-photography-08)** · [原帖](https://x.com/DanjiTosaka/status/2107551234366537916)
 
@@ -252,7 +255,7 @@ A photorealistic full-length side profile of a tall young Korean woman with a sl
 ```
 
 <a id="portrait-photography-09"></a>
-### 109. 俯拍斑马线街头穿搭
+### 119. 俯拍斑马线街头穿搭
 
 作者 [@hardik_lut83675](https://x.com/hardik_lut83675) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-09#portrait-photography-09)** · [原帖](https://x.com/hardik_lut83675/status/2108332864999661910)
 
@@ -336,7 +339,7 @@ A photorealistic full-length side profile of a tall young Korean woman with a sl
 ```
 
 <a id="portrait-photography-10"></a>
-### 110. 80 年代奇幻电影里的金发女巫
+### 120. 80 年代奇幻电影里的金发女巫
 
 作者 [@nonameoasis](https://x.com/nonameoasis) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-10#portrait-photography-10)** · [原帖](https://x.com/nonameoasis/status/2108234166114341071)
 
@@ -351,7 +354,7 @@ hq quality film scene of a classic blonde witch. 1980s fantasy film, 35 mm film 
 ```
 
 <a id="portrait-photography-11"></a>
-### 111. 上传照片做明暗对照特写
+### 121. 上传照片做明暗对照特写
 
 作者 [@rovvmut_](https://x.com/rovvmut_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-11#portrait-photography-11)** · [原帖](https://x.com/rovvmut_/status/2107691827323392159)
 
@@ -366,7 +369,7 @@ A hyper-realistic, 8K resolution cinematic close-up portrait of the person in th
 ```
 
 <a id="portrait-photography-12"></a>
-### 112. 扶桑花丛中的胶片人像
+### 122. 扶桑花丛中的胶片人像
 
 作者 [@ZaraIrahh](https://x.com/ZaraIrahh) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-12#portrait-photography-12)** · [原帖](https://x.com/ZaraIrahh/status/2107705937012142393)
 
@@ -405,7 +408,7 @@ center part, middle part, ribbons, bows, headwear, hat, full body, waist-down, s
 ```
 
 <a id="portrait-photography-13"></a>
-### 113. 台阶上扎马尾的 iPhone 闪光抓拍
+### 123. 台阶上扎马尾的 iPhone 闪光抓拍
 
 作者 [@MahiraEhan](https://x.com/MahiraEhan) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-13#portrait-photography-13)** · [原帖](https://x.com/MahiraEhan/status/2107702956258685009)
 
@@ -446,7 +449,7 @@ Do not use 8K, ultra sharp, HDR, beauty filters, airbrushing, plastic skin, arti
 ```
 
 <a id="portrait-photography-14"></a>
-### 114. 黑白圆窗构图：混凝土楼梯人像
+### 124. 黑白圆窗构图：混凝土楼梯人像
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-14#portrait-photography-14)** · [原帖](https://x.com/ChillaiKalan__/status/2107688620081738000)
 
@@ -465,7 +468,7 @@ Shot on an 85mm f/1.4 portrait lens, shallow depth of field, the stairs, handrai
 ```
 
 <a id="portrait-photography-15"></a>
-### 115. 车外后视镜里的 60 年代时装照
+### 125. 车外后视镜里的 60 年代时装照
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-15#portrait-photography-15)** · [原帖](https://x.com/mehvishs25/status/2107858748882690121)
 
@@ -492,7 +495,7 @@ The overall mood should feel chic, nostalgic, elegant, and slightly mysterious �
 ```
 
 <a id="portrait-photography-16"></a>
-### 116. 可替换变量的高管肖像模板
+### 126. 可替换变量的高管肖像模板
 
 作者 [@westkast](https://x.com/westkast) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-16#portrait-photography-16)** · [原帖](https://x.com/westkast/status/2107911336298500547)
 
@@ -510,7 +513,7 @@ Change the words between brackets.
 ```
 
 <a id="portrait-photography-17"></a>
-### 117. 蓝橙电影光下的卷发胡子男
+### 127. 蓝橙电影光下的卷发胡子男
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-17#portrait-photography-17)** · [原帖](https://x.com/iamsofiaijaz/status/2108033000432906246)
 
@@ -523,7 +526,7 @@ Photorealistic cinematic portrait of a handsome adult man with thick, naturally 
 ```
 
 <a id="portrait-photography-18"></a>
-### 118. 云海白玉台上的东方仙女
+### 128. 云海白玉台上的东方仙女
 
 作者 [@hiwise_aigc](https://x.com/hiwise_aigc) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-18#portrait-photography-18)** · [原帖](https://x.com/hiwise_aigc/status/2107874526050890003)
 
@@ -543,7 +546,7 @@ Photorealistic cinematic portrait of a handsome adult man with thick, naturally 
 ```
 
 <a id="portrait-photography-19"></a>
-### 119. 同一张脸的日系胶片写真
+### 129. 同一张脸的日系胶片写真
 
 作者 [@Tomw852](https://x.com/Tomw852) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-19#portrait-photography-19)** · [原帖](https://x.com/Tomw852/status/2108357829153132776)
 
@@ -562,7 +565,7 @@ Photorealistic cinematic portrait of a handsome adult man with thick, naturally 
 ```
 
 <a id="portrait-photography-20"></a>
-### 120. 窗光里拉坯的老陶艺师
+### 130. 窗光里拉坯的老陶艺师
 
 作者 [@BernieCheuinbf](https://x.com/BernieCheuinbf) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-20#portrait-photography-20)** · [原帖](https://x.com/BernieCheuinbf/status/2108198584231358468)
 
@@ -575,7 +578,7 @@ Ultra-realistic cinematic portrait: an elderly Asian ceramic artist sitting in a
 ```
 
 <a id="portrait-photography-21"></a>
-### 121. 钴蓝圆环布景里的铂金短发
+### 131. 钴蓝圆环布景里的铂金短发
 
 作者 [@Emmma___0](https://x.com/Emmma___0) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-21#portrait-photography-21)** · [原帖](https://x.com/Emmma___0/status/2109146295252459682)
 
@@ -606,7 +609,7 @@ Vertical portrait composition, 2:3 aspect ratio.
 ```
 
 <a id="portrait-photography-22"></a>
-### 122. 90 年代咖啡馆鱼眼镜面自拍
+### 132. 90 年代咖啡馆鱼眼镜面自拍
 
 作者 [@TheVirtualMuse](https://x.com/TheVirtualMuse) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-22#portrait-photography-22)** · [原帖](https://x.com/TheVirtualMuse/status/2108762311251116034)
 
@@ -637,7 +640,7 @@ FINAL LOOK: A beautiful, effortlessly candid vintage café mirror selfie that lo
 ```
 
 <a id="portrait-photography-23"></a>
-### 123. 抱巨型花束的奢华时装照
+### 133. 抱巨型花束的奢华时装照
 
 作者 [@TheVirtualMuse](https://x.com/TheVirtualMuse) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-23#portrait-photography-23)** · [原帖](https://x.com/TheVirtualMuse/status/2109224903732089215)
 
@@ -736,7 +739,7 @@ Aspect Ratio: 9:16 vertical.
 ```
 
 <a id="portrait-photography-24"></a>
-### 124. 低机位黑白格纹西装男装人像
+### 134. 低机位黑白格纹西装男装人像
 
 作者 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-24#portrait-photography-24)** · [原帖](https://x.com/harboriis/status/2112907381470539803)
 
@@ -761,7 +764,7 @@ Important: Maintain a natural, unretouched appearance. Avoid exaggerated facial 
 ```
 
 <a id="portrait-photography-25"></a>
-### 125. 热带玻璃温室里被龟背竹遮挡的人像
+### 135. 热带玻璃温室里被龟背竹遮挡的人像
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-25#portrait-photography-25)** · [原帖](https://x.com/bmx_ai13/status/2114613454292283394)
 
@@ -774,7 +777,7 @@ Inside a hyper realistic, lush botanical conservatory. Face is partially obscure
 ```
 
 <a id="portrait-photography-26"></a>
-### 126. 百叶窗晨光下的珍珠眼罩时尚照
+### 136. 百叶窗晨光下的珍珠眼罩时尚照
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-26#portrait-photography-26)** · [原帖](https://x.com/bmx_ai13/status/2115259504862597255)
 
@@ -787,7 +790,7 @@ A 2026 high fashion editorial morning portrait of a Gen Z Korean female model we
 ```
 
 <a id="portrait-photography-27"></a>
-### 127. 酒红缎面高领礼服回眸美妆大片
+### 137. 酒红缎面高领礼服回眸美妆大片
 
 作者 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-27#portrait-photography-27)** · [原帖](https://x.com/MissDelulu9/status/2109630710642528421)
 
@@ -810,7 +813,7 @@ Photography style: Luxury beauty campaign, Vogue-inspired editorial photography,
 ```
 
 <a id="portrait-photography-28"></a>
-### 128. 参考图暗室：一束细光照亮双眼
+### 138. 参考图暗室：一束细光照亮双眼
 
 作者 [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-28#portrait-photography-28)** · [原帖](https://x.com/Faeiz4Ai/status/2120108002648694809)
 
@@ -829,7 +832,7 @@ FOCUS: Extreme close-up emphasizing the natural beauty of the eyes, intricate ir
 ```
 
 <a id="portrait-photography-29"></a>
-### 129. 日落天台穿着炭灰大衣的男装人像
+### 139. 日落天台穿着炭灰大衣的男装人像
 
 作者 [@pictsbyai](https://x.com/pictsbyai) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-29#portrait-photography-29)** · [原帖](https://x.com/pictsbyai/status/2114270237004628019)
 
@@ -844,7 +847,7 @@ A candid, medium-full editorial photograph of a confident young handsome male mo
 ```
 
 <a id="portrait-photography-30"></a>
-### 130. 毛线帽与亮红色拉链夹克棚拍人像
+### 140. 毛线帽与亮红色拉链夹克棚拍人像
 
 作者 [@harboriis](https://x.com/harboriis) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-30#portrait-photography-30)** · [原帖](https://x.com/harboriis/status/2116049356562587715)
 
@@ -875,7 +878,7 @@ Important Details: Maintain natural facial proportions, realistic wavy hair, det
 ```
 
 <a id="portrait-photography-31"></a>
-### 131. 真人与同款 2D Q版小人互动合照
+### 141. 真人与同款 2D Q版小人互动合照
 
 作者 [@July_AI_Creator](https://x.com/July_AI_Creator) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-31#portrait-photography-31)** · [原帖](https://x.com/July_AI_Creator/status/2112838116532953568)
 
@@ -914,7 +917,7 @@ Important Details: Maintain natural facial proportions, realistic wavy hair, det
 ```
 
 <a id="portrait-photography-32"></a>
-### 132. 林间夕阳下靠树读书的田园风人像
+### 142. 林间夕阳下靠树读书的田园风人像
 
 作者 [@TheVirtualMuse](https://x.com/TheVirtualMuse) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-32#portrait-photography-32)** · [原帖](https://x.com/TheVirtualMuse/status/2110737749733195788)
 
@@ -979,7 +982,7 @@ Extremely beautiful yet believable, emotionally captivating, naturally elegant, 
 ```
 
 <a id="portrait-photography-33"></a>
-### 133. 红橙光影圆墨镜男士九宫格人像
+### 143. 红橙光影圆墨镜男士九宫格人像
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-33#portrait-photography-33)** · [原帖](https://x.com/iamsofiaijaz/status/2107778017401647325)
 
@@ -1001,7 +1004,7 @@ Option 3: Profile / Looking Away Pose
 ```
 
 <a id="portrait-photography-34"></a>
-### 134. 酒红与沙金烟雾环绕的侧身参考图人像
+### 144. 酒红与沙金烟雾环绕的侧身参考图人像
 
 作者 [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-34#portrait-photography-34)** · [原帖](https://x.com/Faeiz4Ai/status/2115359737654988865)
 
@@ -1018,7 +1021,7 @@ STRICT IDENTITY LOCK: No facial changes, no wardrobe or accessory alterations, n
 ```
 
 <a id="portrait-photography-35"></a>
-### 135. 冷调渐变背景下的墨镜侧影大片
+### 145. 冷调渐变背景下的墨镜侧影大片
 
 作者 [@weiinberg](https://x.com/weiinberg) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-35#portrait-photography-35)** · [原帖](https://x.com/weiinberg/status/2112776041064476736)
 
@@ -1031,7 +1034,7 @@ MINIMALIST MODERN LUXURY CAMPAIGN, FEMALE  MODEL as in <<<image_1>>> IN PROFILE,
 ```
 
 <a id="portrait-photography-36"></a>
-### 136. 贴着淡紫眼膜喝冰咖啡的对镜自拍
+### 146. 贴着淡紫眼膜喝冰咖啡的对镜自拍
 
 作者 [@Emmma___0](https://x.com/Emmma___0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-36#portrait-photography-36)** · [原帖](https://x.com/Emmma___0/status/2116021471957201018)
 
@@ -1044,7 +1047,7 @@ Create an aesthetic, close-up mirror selfie of a young woman. She has long, beau
 ```
 
 <a id="portrait-photography-37"></a>
-### 137. 红色连帽夹克配琥珀圆墨镜的仰拍人像
+### 147. 红色连帽夹克配琥珀圆墨镜的仰拍人像
 
 作者 [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-37#portrait-photography-37)** · [原帖](https://x.com/Faeiz4Ai/status/2120764072652087579)
 
@@ -1069,7 +1072,7 @@ STRICT RULE: The reference image controls facial identity exclusively. Never cha
 ```
 
 <a id="portrait-photography-38"></a>
-### 138. JSON韩系爱豆美妆近景人像
+### 148. JSON韩系爱豆美妆近景人像
 
 作者 [@IamEmily2050](https://x.com/IamEmily2050) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-38#portrait-photography-38)** · [原帖](https://x.com/IamEmily2050/status/1985682978182480251)
 
@@ -1142,7 +1145,7 @@ STRICT RULE: The reference image controls facial identity exclusively. Never cha
 ```
 
 <a id="portrait-photography-39"></a>
-### 139. 金属细框眼镜清冷回眸影棚肖像
+### 149. 金属细框眼镜清冷回眸影棚肖像
 
 作者 [@qisi_ai](https://x.com/qisi_ai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-39#portrait-photography-39)** · [原帖](https://x.com/qisi_ai/status/1999375955622789516)
 
@@ -1211,7 +1214,7 @@ STRICT RULE: The reference image controls facial identity exclusively. Never cha
 ```
 
 <a id="portrait-photography-40"></a>
-### 140. 九零年代胶片机直闪夜景人像
+### 150. 九零年代胶片机直闪夜景人像
 
 作者 [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-40#portrait-photography-40)** · [原帖](https://x.com/pictsbyai/status/2128028644530413663)
 
@@ -1226,7 +1229,7 @@ A candid nocturnal street portrait of a young man with warm tan skin and short c
 ```
 
 <a id="portrait-photography-41"></a>
-### 141. 达利风刚性物体融化四宫格
+### 151. 达利风刚性物体融化四宫格
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-41#portrait-photography-41)** · [原帖](https://x.com/Gdgtify/status/2115144749032333331)
 
@@ -1253,6 +1256,77 @@ Function Melt_It ($ Object)
 </instructions>
 
 }
+```
+
+<a id="portrait-photography-42"></a>
+### 152. 旅行手账风黑白建筑钢笔速写
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-42#portrait-photography-42)** · [原帖](https://x.com/Naiknelofar788/status/2110593708953686148)
+
+用精细黑色钢笔线条与交叉排线绘制指定城市地标与复古街景，呈现纯正的手绘旅行速写本质感。
+
+<a href="https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-42#portrait-photography-42"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/portrait-photography-42.webp" width="320" alt="旅行手账风黑白建筑钢笔速写 – Nano Banana 2.1"></a>
+
+**提示词:**
+
+```text
+Create a highly detailed black-and-white architectural sketch of a beautiful street in [CITY, COUNTRY], featuring [FAMOUS LANDMARK] as the main subject. Capture the authentic character of the city through its traditional architecture, distinctive rooftops, intricate windows, textured walls, cobblestone streets, and charming surrounding buildings.
+
+Use a hand-drawn ink illustration style with fine black pen lines, realistic architectural details, cross-hatching, sketchy textures, and delicate shading. Include subtle street elements such as a parked vintage car, bare trees, street lamps, and small details that bring the scene to life.
+
+The composition should resemble a page from an artist’s travel sketchbook, with the landmark naturally integrated into its real urban surroundings. Use varied line weights, imperfect hand-drawn strokes, and intricate textures to create depth and dimension.
+
+Style: Monochrome architectural line art, fine-liner pen sketch, urban sketching, realistic perspective, intricate ink detailing, travel journal aesthetic, white paper background, high contrast, no colors, no watercolor, no digital painting.
+
+Important: Keep the landmark architecturally accurate and instantly recognizable. Avoid generic AI-generated buildings. Focus on the city’s real architectural identity and authentic street atmosphere.
+
+Aspect ratio: 4:5 — portrait composition.
+```
+
+<a id="portrait-photography-43"></a>
+### 153. 伦敦豪宅区白车旁老钱风街拍全身像
+
+作者 [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-43#portrait-photography-43)** · [原帖](https://x.com/pictsbyai/status/2114632624950092003)
+
+在伦敦住宅区阴天柔光下，青年男子倚靠白色库里南SUV的全身街拍照，呈现内敛松弛的复古老钱质感。
+
+<a href="https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-43#portrait-photography-43"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/portrait-photography-43.webp" width="320" alt="伦敦豪宅区白车旁老钱风街拍全身像 – Nano Banana 2.1"></a>
+
+**提示词:**
+
+```text
+A full-body, eye-level street-style photograph captures a young adult man centered in the frame, leaning casually backward against the front right fender of a pristine off-white Rolls-Royce Cullinan SUV. He has brown hair, styled swept-back without a hard part, displaying natural volume, a matte finish, and minor flyaways. His face is turned at a forty-five-degree angle toward the viewer's left, holding a contemplative, confident, and composed expression with a relaxed gaze, neutral eyebrows, and closed, unsmiling lips. He wears a deep navy V-neck cardigan buttoned over an untucked light blue collared shirt, paired with relaxed light heather gray sweatpants and chunky forest green and cream retro runner sneakers. His posture is relaxed with slightly sloped shoulders, his weight supported by the luxury vehicle behind him and his left foot planted on the ground while his right ankle crosses casually over his left. His arms are folded organically across his lower chest, with four relaxed fingers of his right hand resting lightly on his left bicep and inner elbow area. In the foreground, rough, dark charcoal-gray asphalt stretches across the street with a faint white line marking in the bottom right corner, leading to the midground where the dominant white SUV sits angled on the left and center, showcasing silver multi-spoke wheels, classic serif RR monogram badges on the center cap and fender, chrome window trim, and a noticeable circular reflection distortion on the front right bumper corner. To the right of the vehicle, an open sidewalk paved with rectangular light beige-gray concrete slabs creates an asymmetric, layered balance, while a matte black Victorian-style metal street lamp with a glass lantern top rises directly behind the subject. The deep background reveals a quiet, upscale London-style residential neighborhood featuring matte off-white stucco-rendered masonry and painted brick architecture; on the left stands a smooth-textured townhouse adorned with an ornate black wrought-iron balcony railing, and on the right stretches a slightly weathered cream garden wall displaying subtle vertical water streaking beneath coping stones, a classical stone balustrade, a black paneled door, and an exterior wall sconce. Along the upper right wall ledge sits a row of brown terracotta pots thriving with trailing pink geraniums and green foliage, while dense, dark forest-green deciduous trees and climbing ivy frame the upper portion of the scene. The environment is bathed in soft, moderate, natural overcast daylight from a single diffused overhead sky source coming from above and slightly to the left, supplemented by ambient bounce fill from the surrounding white walls and reflective car body. This neutral-to-cool lighting casts short shadows with soft, gradual edges that gently sculpt the right side of the subject's face and deepen into gray and black beneath the car chassis, while preserving specular highlights across his forehead, cheekbone, the glossy car hood, and the windshield. Dominated by a cool, neutral color palette of off-white, charcoal, deep navy, forest green, heather gray, and a subtle light blue accent, the image exhibits moderate saturation and low-to-medium contrast, evoking a calm, sophisticated, and affluent old-money lifestyle mood. Shot straight-on with a 35mm lens at f/4, ISO 200, and a 1/250s shutter speed, this clean, grain-free digital photograph maintains tack-sharp focus on the subject's clothing textures and the smooth glossy vehicle while rendering the identifiable background architecture in a slightly soft, deep depth of field, finished with post-processing that preserves natural skin tones alongside a subtle contrast boost, slightly cooled highlights, and muted foliage greens, all framed in a 3:4 aspect ratio.
+```
+
+<a id="portrait-photography-44"></a>
+### 154. 米珠浮雕拼接雾中大教堂全景画
+
+作者 [@churvikv](https://x.com/churvikv) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-44#portrait-photography-44)** · [原帖](https://x.com/churvikv/status/2113559219874017464)
+
+16:9全景微粒米珠与亮片立体浮雕艺术，用数百万颗彩色细珠拼出蜿蜒蓝河、秋林梯田与雾气缭绕的白色巴洛克教堂。
+
+<a href="https://apiko.app/zh/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=portrait-photography-44#portrait-photography-44"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/portrait-photography-44.webp" width="480" alt="米珠浮雕拼接雾中大教堂全景画 – Nano Banana 2.1"></a>
+
+**提示词:**
+
+```text
+Sculpted seed-bead and glitter relief artwork, wide 16:9 panoramic composition, every surface built from millions of tiny raised beads, granules and foam-clay florets, matte and tactile. Edge to edge, no frame, no border.
+
+RIVER: a twisting blue river winds from the bottom edge up through the middle to a misty lake at the centre, its surface a mosaic of pale blue and turquoise bead-water dotted with scattered flat white pebble beads.
+
+BANKS: the river is bordered by rolling sculpted banks and terraces, each a separate raised mass of tiny beads, shading through dusted rose, mauve, pale lilac, sage green, olive, ochre and warm tan, forming layered hills that step back into the distance.
+
+LEFT TREES: tall slender trees with dark charcoal-bead trunks rise from the left bank, their canopies built from dense clusters of golden-yellow, apricot and orange beads, one large canopy swelling across the upper left corner.
+
+RIGHT TREES: taller white trees dominate the right, their trunks the same dark bead-work, their crowns a dense cloud of pearl-white and cream beads, branches spreading across the upper right and reaching to the top edge.
+
+DISTANCE: a wall of autumn forest in red, rust, orange and gold beads lines both sides of a pale misty clearing, dissolving into soft grey fog at its base.
+
+CATHEDRAL: at the exact centre stands a white baroque cathedral with a tall ribbed central dome, a smaller dome on each flank, thin bell towers with cupolas, arched windows and gold bead finials on every spire, its silhouette soft-edged and glowing through the fog.
+
+SKY: a pale silver-grey bead sky, slightly iridescent with faint lilac and peach blush low on the horizon behind the cathedral. Two small pale bead moons hang in the upper centre, one brighter, one faint.
+
+PALETTE: pearl white, dusty rose, mauve, sage, ochre, apricot gold, rust orange, turquoise blue, charcoal. Beaded texture throughout, serene, dreamlike, clean and unlettered.
 ```
 
 [← 返回 README](../README_zh-CN.md)

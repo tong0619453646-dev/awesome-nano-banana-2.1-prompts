@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README_ko.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/ko/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🔤 글자·메뉴·포스터 · Awesome Nano Banana 2.1 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 26개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 31개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 칠판 메뉴, 신문, 간판, 포스터처럼 글자와 가격이 정확해야 하는 이미지.
 
@@ -46,9 +46,14 @@
 - [2x2 퓨처리스트 와이어프레임 SF 포스터](#posters-typography-25)
 - [빈티지 할로윈 검은 고양이 동화 포스터](#posters-typography-26)
 - [2x2 네거티브 스페이스 착시 실루엣 포스터](#posters-typography-27)
+- [엔지니어링 블루프린트 흑백 타이포 2x2 그리드](#posters-typography-29)
+- [레트로 플로럴 해골 빈티지 포스터 일러스트](#posters-typography-30)
+- [가을 창가 여인과 고양이 오일 파스텔 일러스트](#posters-typography-31)
+- [포르쉐 운전석 하드 플래시 디지캠 감성 스냅](#posters-typography-32)
+- [스위스 모더니즘 실험적 워드마크 2x2 시스템](#posters-typography-33)
 
 <a id="posters-typography-01"></a>
-### 75. 빈 카페 앞 칠판 메뉴
+### 80. 빈 카페 앞 칠판 메뉴
 
 작성자 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-01#posters-typography-01)** · [원본 게시물](https://x.com/EmilioSchwaiger/status/2107639572918124553)
 
@@ -61,7 +66,7 @@ A chalkboard menu outside a tiny Viennese café, handwritten in chalk: "Melange 
 ```
 
 <a id="posters-typography-02"></a>
-### 76. 메이플 시럽으로 쓴 SUNDAY
+### 81. 메이플 시럽으로 쓴 SUNDAY
 
 작성자 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-02#posters-typography-02)** · [원본 게시물](https://x.com/EmilioSchwaiger/status/2107579187888287942)
 
@@ -74,7 +79,7 @@ A photo of a tall stack of fluffy pancakes on a diner plate, the maple syrup dri
 ```
 
 <a id="posters-typography-03"></a>
-### 77. 네 가지 문자로 쓴 카페 칠판 메뉴
+### 82. 네 가지 문자로 쓴 카페 칠판 메뉴
 
 작성자 [@Dheepanratnam](https://x.com/Dheepanratnam) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-03#posters-typography-03)** · [원본 게시물](https://x.com/Dheepanratnam/status/2107534300044316830)
 
@@ -104,7 +109,7 @@ A photo of a tall stack of fluffy pancakes on a diner plate, the maple syrup dri
 ```
 
 <a id="posters-typography-04"></a>
-### 78. 본문까지 읽히는 신문 1면
+### 83. 본문까지 읽히는 신문 1면
 
 작성자 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-04#posters-typography-04)** · [원본 게시물](https://x.com/AIWithRaza/status/2107533856601751752)
 
@@ -117,7 +122,7 @@ A photorealistic close-up of a printed newspaper front page lying on a wooden de
 ```
 
 <a id="posters-typography-05"></a>
-### 79. 타이틀 로고 포함 마법소녀 키비주얼
+### 84. 타이틀 로고 포함 마법소녀 키비주얼
 
 작성자 [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-05#posters-typography-05)** · [원본 게시물](https://x.com/SSSS_CRYPTOMAN/status/2107617855906975865)
 
@@ -130,7 +135,7 @@ A photorealistic close-up of a printed newspaper front page lying on a wooden de
 ```
 
 <a id="posters-typography-06"></a>
-### 80. 웹 검색으로 만든 출시 포스터
+### 85. 웹 검색으로 만든 출시 포스터
 
 작성자 [@nicekate8888](https://x.com/nicekate8888) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-06#posters-typography-06)** · [원본 게시물](https://x.com/nicekate8888/status/2107507607183478923)
 
@@ -143,7 +148,7 @@ Nano Banana 2.1 已推出，请搜索信息，并生成适合小红书的海报�
 ```
 
 <a id="posters-typography-07"></a>
-### 81. 여섯 문자 간판이 있는 비 오는 야시장
+### 86. 여섯 문자 간판이 있는 비 오는 야시장
 
 작성자 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-07#posters-typography-07)** · [원본 게시물](https://x.com/AIWithRaza/status/2107532529070985393)
 
@@ -156,7 +161,7 @@ A photorealistic night photo of a crowded street market in the rain, neon and la
 ```
 
 <a id="posters-typography-08"></a>
-### 82. 잡지 펼침면: 파리 런웨이의 분재 쿠튀르
+### 87. 잡지 펼침면: 파리 런웨이의 분재 쿠튀르
 
 작성자 [@PElfines71321](https://x.com/PElfines71321) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-08#posters-typography-08)** · [원본 게시물](https://x.com/PElfines71321/status/2107531113384345668)
 
@@ -169,7 +174,7 @@ A photorealistic night photo of a crowded street market in the rain, neon and la
 ```
 
 <a id="posters-typography-09"></a>
-### 83. 넓은 여백의 스위스 그리드 전시 포스터
+### 88. 넓은 여백의 스위스 그리드 전시 포스터
 
 작성자 [@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-09#posters-typography-09)** · [원본 게시물](https://x.com/ProofOfVibe_HQ/status/2107808924871389588)
 
@@ -185,7 +190,7 @@ Avant-garde editorial exhibition poster, 9:16 vertical. Swiss Modernism layout. 
 ```
 
 <a id="posters-typography-10"></a>
-### 84. 반쪽 얼굴과 얼굴 조각으로 채운 이름
+### 89. 반쪽 얼굴과 얼굴 조각으로 채운 이름
 
 작성자 [@Emmma___0](https://x.com/Emmma___0) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-10#posters-typography-10)** · [원본 게시물](https://x.com/Emmma___0/status/2108777847800426542)
 
@@ -202,7 +207,7 @@ Transform the uploaded image into a modern studio portrait. Preserve the subject
 ```
 
 <a id="posters-typography-11"></a>
-### 85. 제품 사진을 세일 포스터로
+### 90. 제품 사진을 세일 포스터로
 
 작성자 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-11#posters-typography-11)** · [원본 게시물](https://github.com/lygerone/awesome-nano-banana-prompts#turn-a-product-photo-into-a-sale-poster)
 
@@ -219,7 +224,7 @@ Turn this product photo into a sale poster. Keep the product unchanged and cente
 ```
 
 <a id="posters-typography-12"></a>
-### 86. 프로모션 이미지 할인율 바꾸기
+### 91. 프로모션 이미지 할인율 바꾸기
 
 작성자 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-12#posters-typography-12)** · [원본 게시물](https://github.com/lygerone/awesome-nano-banana-prompts#update-the-discount-on-a-promo-graphic)
 
@@ -236,7 +241,7 @@ Change the discount to "35% OFF" wherever it appears. Keep the typeface, colors,
 ```
 
 <a id="posters-typography-13"></a>
-### 87. 만화 인포그래픽과 3D 비유를 섞은 2×2 해설 포스터
+### 92. 만화 인포그래픽과 3D 비유를 섞은 2×2 해설 포스터
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-13#posters-typography-13)** · [원본 게시물](https://x.com/Gdgtify/status/2112129130799968578)
 
@@ -308,7 +313,7 @@ A hybrid concept-poster for $ SUBJECT that combines infographic clarity, editori
 ```
 
 <a id="posters-typography-14"></a>
-### 88. 일본어 굵은 제목과 미소녀 일러스트 유튜브 썸네일
+### 93. 일본어 굵은 제목과 미소녀 일러스트 유튜브 썸네일
 
 작성자 [@komaki_s60](https://x.com/komaki_s60) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-14#posters-typography-14)** · [원본 게시물](https://x.com/komaki_s60/status/2112453261861191791)
 
@@ -321,7 +326,7 @@ A hybrid concept-poster for $ SUBJECT that combines infographic clarity, editori
 ```
 
 <a id="posters-typography-15"></a>
-### 89. 위 실사 사진과 아래 일러스트로 나뉜 매거진 포스터
+### 94. 위 실사 사진과 아래 일러스트로 나뉜 매거진 포스터
 
 작성자 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-15#posters-typography-15)** · [원본 게시물](https://x.com/ChillaiKalan__/status/2111332272670417236)
 
@@ -342,7 +347,7 @@ Avoid clutter, excessive text, distorted anatomy, inconsistent facial features, 
 ```
 
 <a id="posters-typography-16"></a>
-### 90. 세피아 콜라주와 단일 포인트 컬러의 빈티지 여행 포스터
+### 95. 세피아 콜라주와 단일 포인트 컬러의 빈티지 여행 포스터
 
 작성자 [@iamrealsnow](https://x.com/iamrealsnow) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-16#posters-typography-16)** · [원본 게시물](https://x.com/iamrealsnow/status/2109137161828401408)
 
@@ -361,7 +366,7 @@ Vintage travel poster, tall portrait 4:5. Sand-colored aged paper with grain and
 ```
 
 <a id="posters-typography-17"></a>
-### 91. 라이프스타일 사진에서 파스텔 회화로 이어지는 포스터
+### 96. 라이프스타일 사진에서 파스텔 회화로 이어지는 포스터
 
 작성자 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-17#posters-typography-17)** · [원본 게시물](https://x.com/saniaspeaks_/status/2113118463824671218)
 
@@ -386,7 +391,7 @@ Do not introduce unnecessary text, dramatic borders, oversaturated colors, visua
 ```
 
 <a id="posters-typography-18"></a>
-### 92. 사진과 일러스트가 짝을 이루는 2단 에디토리얼 포스터
+### 97. 사진과 일러스트가 짝을 이루는 2단 에디토리얼 포스터
 
 작성자 [@Aqsahere_](https://x.com/Aqsahere_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-18#posters-typography-18)** · [원본 게시물](https://x.com/Aqsahere_/status/2113482539570716831)
 
@@ -411,7 +416,7 @@ Avoid visual clutter, excessive typography, thick borders, harsh saturation, dis
 ```
 
 <a id="posters-typography-19"></a>
-### 93. 2D 만화 지면 위로 솟은 3D 클레이 풍자 디오라마
+### 98. 2D 만화 지면 위로 솟은 3D 클레이 풍자 디오라마
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-19#posters-typography-19)** · [원본 게시물](https://x.com/Gdgtify/status/2109953794931134838)
 
@@ -448,7 +453,7 @@ SEMANTIC_VARIABLES (AI infers from {{SUBJECT}}):
 ```
 
 <a id="posters-typography-21"></a>
-### 94. 그림자가 속마음을 연기하는 폴라로이드 사진과 한 줄 메모
+### 99. 그림자가 속마음을 연기하는 폴라로이드 사진과 한 줄 메모
 
 작성자 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-21#posters-typography-21)** · [원본 게시물](https://x.com/AIWithRaza/status/2107548877629088059)
 
@@ -477,7 +482,7 @@ Negative: No extra subjects or props, no colored or detailed shadows, no glow or
 ```
 
 <a id="posters-typography-22"></a>
-### 95. 펑크 록 오려붙이기 콜라주 포스터
+### 100. 펑크 록 오려붙이기 콜라주 포스터
 
 작성자 [@CoopandKCmom](https://x.com/CoopandKCmom) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-22#posters-typography-22)** · [원본 게시물](https://x.com/CoopandKCmom/status/2124727709351715301)
 
@@ -492,7 +497,7 @@ A high-contrast, black-and-white punk rock aesthetic poster featuring the text [
 ```
 
 <a id="posters-typography-23"></a>
-### 96. 2x2 미니멀 서사 워드마크 포스터 그리드
+### 101. 2x2 미니멀 서사 워드마크 포스터 그리드
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-23#posters-typography-23)** · [원본 게시물](https://x.com/Gdgtify/status/2116533148255236104)
 
@@ -507,7 +512,7 @@ A high-contrast, black-and-white punk rock aesthetic poster featuring the text [
 ```
 
 <a id="posters-typography-24"></a>
-### 97. 코바늘 아미구루미 할로윈 저택 디오라마
+### 102. 코바늘 아미구루미 할로윈 저택 디오라마
 
 작성자 [@RenRose321](https://x.com/RenRose321) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-24#posters-typography-24)** · [원본 게시물](https://x.com/RenRose321/status/2116241175355052464)
 
@@ -524,7 +529,7 @@ A crochet-amigurumi Halloween diorama inspired by the Cancer Moon and Scorpio Su
 ```
 
 <a id="posters-typography-25"></a>
-### 98. 2x2 퓨처리스트 와이어프레임 SF 포스터
+### 103. 2x2 퓨처리스트 와이어프레임 SF 포스터
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-25#posters-typography-25)** · [원본 게시물](https://x.com/Gdgtify/status/2128402861251846145)
 
@@ -548,7 +553,7 @@ WHERE subject = '[TOPIC]';
 ```
 
 <a id="posters-typography-26"></a>
-### 99. 빈티지 할로윈 검은 고양이 동화 포스터
+### 104. 빈티지 할로윈 검은 고양이 동화 포스터
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-26#posters-typography-26)** · [원본 게시물](https://x.com/heathergreen/status/2115006337767907690)
 
@@ -563,7 +568,7 @@ A spooky, richly detailed vintage Halloween storybook illustration. Across the t
 ```
 
 <a id="posters-typography-27"></a>
-### 100. 2x2 네거티브 스페이스 착시 실루엣 포스터
+### 105. 2x2 네거티브 스페이스 착시 실루엣 포스터
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-27#posters-typography-27)** · [원본 게시물](https://x.com/Gdgtify/status/2126018398740246960)
 
@@ -687,6 +692,296 @@ two distinct meanings within one inseparable shape.
 Extreme simplicity. Maximum semantic depth.
 Single edge-to-edge composition.
 Adapt aspect ratio to the dominant shared contour.
+```
+
+<a id="posters-typography-29"></a>
+### 106. 엔지니어링 블루프린트 흑백 타이포 2x2 그리드
+
+작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-29#posters-typography-29)** · [원본 게시물](https://x.com/Gdgtify/status/2114640426112303535)
+
+볼드한 산세리프 글자 위로 미니멀한 실루엣 네거티브 공간과 0.25pt 제도선이 교차하는 1비트 흑백 벡터 로고 4종을 생성합니다.
+
+<a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-29#posters-typography-29"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/posters-typography-29.webp" width="480" alt="엔지니어링 블루프린트 흑백 타이포 2x2 그리드 – Nano Banana 2.1"></a>
+
+**프롬프트:**
+
+```text
+2x2 grid, 16:9, do this for 4 famous philosophers: class Engineering_Blueprint_Logo:
+    def __init__(self, subject="[NAME]", invention="[INVENTION/CONCEPT]"):
+        self.canvas = "Pure white background, 1-bit monochrome black ink graphic design"
+        self.layout_engine = "AI_INFER(Determine if the layout should be Orbital, Vertical, or Horizontal based on the physics of the invention)"
+        
+    def generate_schematic(self):
+        # AI INFERENCE: Deduce the heavy typography
+        typography = f"Massive, bold, sans-serif block letters spelling '{subject}'. The text structure aligns with the {self.layout_engine}."
+        
+        # The Splicing Illusion
+        cutout = f"A flat, minimalist silhouette of {invention} slices directly through the typography. Where it overlaps the black text, it is drawn in pure white negative space."
+        
+        # The Hairline Details
+        drafting_marks = "Hundreds of razor-thin (0.25pt) technical lines, crosshairs, orbital arcs, and measurement nodes intersecting the letters."
+        
+        return [typography, cutout, drafting_marks, self.canvas]
+
+# EXECUTE: Render as a flawless, scalable vector logo. The contrast between thick letterforms and delicate drafting lines is paramount.
+```
+
+<a id="posters-typography-30"></a>
+### 107. 레트로 플로럴 해골 빈티지 포스터 일러스트
+
+작성자 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-30#posters-typography-30)** · [원본 게시물](https://x.com/heathergreen/status/2113435240056185335)
+
+눈구멍에 꽃이 피고 머리 위에 버섯과 작은 털복숭이 생명체가 어우러진 핑크·퍼플·오렌지 톤의 빈티지 포스터 일러스트입니다.
+
+<a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-30#posters-typography-30"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/posters-typography-30.webp" width="320" alt="레트로 플로럴 해골 빈티지 포스터 일러스트 – Nano Banana 2.1"></a>
+
+**프롬프트:**
+
+```text
+A retro-inspired illustration in a palette of pink, purple, yellow, orange, and warm off-white, featuring a whimsical skull with flowers blooming from its eye sockets, mushrooms sprouting from the top of its head, and tiny furry creatures climbing over it. Centered, balanced composition with bold hand-drawn outlines, playful vintage poster styling, subtle print texture and gentle grain, rich decorative details, and a warm, nostalgic mood.
+```
+
+<a id="posters-typography-31"></a>
+### 108. 가을 창가 여인과 고양이 오일 파스텔 일러스트
+
+작성자 [@heathergreen](https://x.com/heathergreen) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-31#posters-typography-31)** · [원본 게시물](https://x.com/heathergreen/status/2114114713890230723)
+
+높은 창문 너머 황금빛 단풍을 바라보는 여인과 고양이의 뒷모습을 질감 있는 종이 위 따뜻한 오일 파스텔 터치로 그려냅니다.
+
+<a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-31#posters-typography-31"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/posters-typography-31.webp" width="480" alt="가을 창가 여인과 고양이 오일 파스텔 일러스트 – Nano Banana 2.1"></a>
+
+**프롬프트:**
+
+```text
+A cozy autumn afternoon, viewed from behind a woman sitting on the floor beside a tall window, quietly enjoying a warm drink while her cat sits beside her, both gazing out at the fall scenery. The woman has shoulder-length auburn hair, wears a soft cream oversized sweater, rust-colored leggings, and warm tan socks. A brown tabby-and-white cat sits close beside her, its tail curled comfortably around its paws.
+
+Outside the window, a large golden-yellow tree with loose, windswept branches sheds amber, ochre, and muted red leaves. A few pumpkins rest near the windowsill, and a simple strand of warm white round bulb fairy lights drapes casually along the window frame. Soft autumn sunlight filters through the glass, casting gentle, imperfect shadows across the floor.
+
+Rendered in expressive oil pastel artwork on textured heavyweight paper, with visible pastel strokes, layered pigment, softly smudged edges, broken color, and tactile chalky texture. Warm earthy palette of burnt sienna, rust, ochre, golden mustard, cream, olive green, and charcoal. Intimate, peaceful, slightly nostalgic mood, charming imperfect details, artistic mark-making, beautiful composition, rich tactile surfaces, handmade fine-art feel. Portrait-oriented composition, no text, no lettering, no watermark.
+```
+
+<a id="posters-typography-32"></a>
+### 109. 포르쉐 운전석 하드 플래시 디지캠 감성 스냅
+
+작성자 [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-32#posters-typography-32)** · [원본 게시물](https://x.com/pictsbyai/status/2115719788748042652)
+
+포르쉐 718 GTS 알칸타라 운전석에서 뒤를 돌아보는 남성을 2000년대 디지캠 스타일의 강렬한 직광 플래시로 담은 3:4 화보입니다.
+
+<a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-32#posters-typography-32"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/posters-typography-32.webp" width="320" alt="포르쉐 운전석 하드 플래시 디지캠 감성 스냅 – Nano Banana 2.1"></a>
+
+**프롬프트:**
+
+```text
+A young handsome male in his early 20s sits right of center in the driver's bucket seat of a Porsche 718 GTS, wearing a cornflower blue (#5C82B8) and white vertical-striped button-down shirt—unbuttoned at the collar with a navy embroidered polo logo on the left chest—paired with baggy light acid-wash denim jeans (#9EB5C4). His medium-length, wavy light-brown hair reaches mid-ear and the nape of the neck, parted slightly left of center in a tousled flow with upward-swept curtain bangs, a natural matte finish, and loose flyaway strands at the crown and temple. With his torso angled 45 degrees toward the wheel, right shoulder extended forward, and left shoulder pulled back, he turns his head in near-full profile to his left, looking sharply backward with wide, alert eyes, relaxed eyebrows, and slightly parted lips in a candid, focused expression. His right hand grips the 11 o'clock position of the black Alcantara steering wheel with fingers wrapped over the rim and thumb tucked behind, while his relaxed left hand rests on the black Alcantara center console with curled index and middle fingertips lightly touching the edge, displaying a stainless steel link watch with a black dial on his wrist. In the foreground, a pristine black leather and Alcantara passenger bucket seat with crimson red (#B81D24) contrast stitching and a red seatbelt buckle frames the bottom-right, while the midground features the Porsche crest steering wheel, a red nylon door pull loop, an instrument hood with red stitching, and a sloped center console housing a silver metallic shift knob, leather boot, glossy black sans-serif labeled buttons alongside faint red GTS headrest embroidery. Beyond the driver's window, an aged utilitarian garage wall of unfinished, patchy matte olive-brown and beige-gray plaster shows vertical dark stains, weathered streaks, and a dimly visible electrical box and pipes. A single, hard, camera-mounted flash fires from the passenger side in a high-contrast, low-key setup, casting short, harsh, deep jet-black (#0B0B0D) shadows against the headrest and into the cabin while creating crisp specular highlights across his warm peach skin (#DFA389) at the forehead, nose bridge, and cheek, as well as the shift knob and watch bezel, evoking a sophisticated yet candid late-night atmosphere. Captured from a slightly high angle on the passenger side using a 35mm lens at f/4, 1/60s, and ISO 400, this realistic digital photograph features tack-sharp focus, deep depth of field, minimal shadow noise, crushed blacks, warmed skin tones, and a 2000s digicam and old-money aesthetic, framed in a 3:4 vertical aspect ratio.
+```
+
+<a id="posters-typography-33"></a>
+### 110. 스위스 모더니즘 실험적 워드마크 2x2 시스템
+
+작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-33#posters-typography-33)** · [원본 게시물](https://x.com/Gdgtify/status/2113000873714442552)
+
+과학 도표와 상징적 기호를 알파벳 구조 자체에 결합한 순수 흑백 스위스 모더니즘 워드마크 4종을 생성합니다.
+
+<a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-33#posters-typography-33"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/posters-typography-33.webp" width="480" alt="스위스 모더니즘 실험적 워드마크 2x2 시스템 – Nano Banana 2.1"></a>
+
+**프롬프트:**
+
+```text
+2x2 grid, 16:9, do this for 4 famous scientists: CONCEPT ANCHOR 1:
+"Experimental geometric wordmark — custom-built uppercase
+letterforms, monoline geometry, alternating thick and thin
+strokes, deliberately interrupted character segments,
+mechanically precise shapes, optical alignment,
+architectural negative space."
+
+::
+
+CONCEPT ANCHOR 2:
+"Semantic symbol typography — recognizable visual symbols
+integrated directly into the anatomy of letters, including
+modified counters, transformed stems, symbolic crossbars,
+illustrative terminals, and conceptual ligatures."
+
+::
+
+CONCEPT ANCHOR 3:
+"Vintage scientific and engineering lettering — parallel
+technical lines, concentric rings, rotational diagrams,
+rhythmic stroke repetition, exploded mechanical shapes,
+technical-drawing precision, scientific schematic clarity."
+
+::
+
+CONCEPT ANCHOR 4:
+"Swiss modernist minimalist identity — immaculate white
+background, pure black graphic elements, striking negative
+space, precisely controlled typography, asymmetrical visual
+balance, intellectually playful reduction."
+
+INSTRUCTION:
+
+Find the precise visual intersection of these four concepts.
+
+Ignore the literal technological terminology
+and subject matter in the references.
+
+Extract only their visual design DNA.
+
+Create an extraordinary experimental typographic
+wordmark for $ SUBJECT.
+
+The letters must become an intelligent visual
+expression of the subject's defining meaning.
+
+This is not ordinary text decorated with icons.
+
+The word itself must transform into a symbolic
+piece of visual engineering.
+
+SUBJECT ANALYSIS:
+
+First determine:
+
+1. The most recognizable word or short phrase
+   representing $ SUBJECT.
+
+2. Its strongest defining visual characteristic.
+
+3. Its dominant conceptual properties.
+
+4. Three to five relevant visual symbols.
+
+5. The geometric behaviors that best communicate
+   the subject.
+
+6. Which letters offer the most promising
+   opportunities for transformation.
+
+SEMANTIC TRANSFORMATION:
+
+If the subject represents:
+
+MOTION:
+Use directional strokes, displacement, repeated
+contours, kinetic breaks, and rhythmic geometry.
+
+NATURE:
+Translate growth, branching, organic repetition,
+and environmental forms into letter anatomy.
+
+SCIENCE:
+Use scientific geometry, orbital paths, schematic
+forms, diagrams, and precision linework.
+
+MUSIC:
+Incorporate visual rhythm, wave structures,
+oscillations, and musical relationships.
+
+ARCHITECTURE:
+Transform stems and counters into arches,
+structural supports, beams, and architectural voids.
+
+TECHNOLOGY:
+Use mechanical precision, circuitry, modular
+systems, communication patterns, or interface geometry.
+
+EMOTION:
+Use spatial tension, expansion, compression,
+contrast, distortion, or expressive continuity.
+
+HISTORY:
+Use carefully selected era-specific geometric
+or typographic influences.
+
+ABSTRACT CONCEPTS:
+Invent a meaningful visual metaphor and
+translate it into letter construction.
+
+OTHER SUBJECTS:
+Infer a unique transformation appropriate
+to the subject's actual meaning.
+
+LETTERFORM CONSTRUCTION:
+
+Start with a custom geometric uppercase wordmark.
+
+Transform selected characters through:
+
+- parallel stroke multiplication
+- interrupted or fragmented stems
+- negative-space symbols
+- custom ligatures
+- extended horizontal bars
+- geometric letter substitutions
+- contour-line repetition
+- directional stroke bending
+- optical illusion effects
+- embedded subject-specific pictograms
+- carefully controlled line thickness
+- mathematical relationships between shapes
+
+Preserve character recognition.
+
+At least two characters should exhibit
+meaningful custom transformations.
+
+Every transformation must serve the
+concept rather than exist as decoration.
+
+COMPOSITION:
+
+Present ONE unified wordmark centered within
+a generous white canvas.
+
+Use a horizontal composition for longer names.
+
+Use a compact stacked lockup when the text
+naturally benefits from multiple lines.
+
+Allow selected characters to extend beyond
+the standard letter height when necessary.
+
+Maintain carefully balanced optical spacing.
+
+Let negative space contribute as much
+as the black geometry.
+
+VISUAL STYLE:
+
+- pure black lettering
+- clean white background
+- high-contrast vector-like precision
+- crisp geometric contours
+- controlled thin parallel lines
+- variable stroke density
+- subject-driven symbolic elements
+- elegant modular structure
+- visually clever typographic surprises
+
+STRICT RULES:
+
+No unnecessary illustrations.
+No photographic objects.
+No gradients.
+No 3D extrusion.
+No decorative backgrounds.
+No mockups.
+No unrelated symbols.
+No default electrical motifs.
+
+Do not sacrifice readability for cleverness.
+
+OUTPUT:
+
+A visually ingenious minimalist typographic
+identity for $ SUBJECT where the wordmark itself
+becomes a symbolic machine, diagram, sculpture,
+or optical expression of the subject.
+
+Elegant from far away.
+Surprisingly intelligent up close.
+Immediately recognizable.
+Distinctly original.
 ```
 
 [← README로 돌아가기](../README_ko.md)

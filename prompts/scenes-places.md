@@ -3,7 +3,7 @@
 <a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -42,7 +42,7 @@
 - [Press photo of a Stradivarius in a glass case](#scenes-places-20)
 
 <a id="scenes-places-01"></a>
-### 174. Red umbrella on a mirror salt flat
+### 187. Red umbrella on a mirror salt flat
 
 by [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-01#scenes-places-01)** · [Original post](https://x.com/EmilioSchwaiger/status/2107669756845191508)
 
@@ -55,7 +55,7 @@ A minimal photograph of a single red umbrella on an endless pale salt flat under
 ```
 
 <a id="scenes-places-02"></a>
-### 175. Lone figure under an indigo dusk sky
+### 188. Lone figure under an indigo dusk sky
 
 by [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-02#scenes-places-02)** · [Original post](https://x.com/EmilioSchwaiger/status/2107609368434754002)
 
@@ -68,7 +68,7 @@ A vast gradient sky from deep indigo to soft apricot at dusk, a tiny lone figure
 ```
 
 <a id="scenes-places-03"></a>
-### 176. Earth's horizon over India from space
+### 189. Earth's horizon over India from space
 
 by [@vedthinks](https://x.com/vedthinks) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-03#scenes-places-03)** · [Original post](https://x.com/vedthinks/status/2107556452651118988)
 
@@ -81,7 +81,7 @@ Create the high quality 4k res picture of a earth horizon short from the space a
 ```
 
 <a id="scenes-places-04"></a>
-### 177. Köfte caravan on the Bosphorus at night
+### 190. Köfte caravan on the Bosphorus at night
 
 by [@ozansihay](https://x.com/ozansihay) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-04#scenes-places-04)** · [Original post](https://x.com/ozansihay/status/2107544398531637407)
 
@@ -94,7 +94,7 @@ Ultra-realistic night street photograph on the Istanbul Bosphorus waterfront. A 
 ```
 
 <a id="scenes-places-05"></a>
-### 178. Boy leaving a flower beneath a faded mural
+### 191. Boy leaving a flower beneath a faded mural
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-05#scenes-places-05)** · [Original post](https://x.com/bmx_ai13/status/2107528919838867531)
 
@@ -107,7 +107,7 @@ At sunrise in an old Indian neighborhood, a young barefoot boy sits on a low sto
 ```
 
 <a id="scenes-places-06"></a>
-### 179. Tulip park that forms a skull from above
+### 192. Tulip park that forms a skull from above
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-06#scenes-places-06)** · [Original post](https://x.com/AIWithRaza/status/2107541381153493327)
 
@@ -120,7 +120,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="scenes-places-07"></a>
-### 180. Café scene: left-handed writing and a brim-full glass
+### 193. Café scene: left-handed writing and a brim-full glass
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-07#scenes-places-07)** · [Original post](https://x.com/AIWithRaza/status/2107533432154964187)
 
@@ -133,7 +133,7 @@ A photorealistic photo of a cozy café interior in soft afternoon window light, 
 ```
 
 <a id="scenes-places-08"></a>
-### 181. Giant origami koi in an empty arcade
+### 194. Giant origami koi in an empty arcade
 
 by [@Aki_LIG](https://x.com/Aki_LIG) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-08#scenes-places-08)** · [Original post](https://x.com/Aki_LIG/status/2107971985640956014)
 
@@ -146,7 +146,7 @@ Photograph an extraordinary original art installation in an empty old Japanese s
 ```
 
 <a id="scenes-places-09"></a>
-### 182. Rowboat on a misty lake with a small caption
+### 195. Rowboat on a misty lake with a small caption
 
 by [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-09#scenes-places-09)** · [Original post](https://x.com/EmilioSchwaiger/status/2107790561126010965)
 
@@ -159,7 +159,7 @@ A tiny wooden rowing boat on a perfectly still misty lake at blue hour, muted gr
 ```
 
 <a id="scenes-places-10"></a>
-### 183. Three centaurs doing backflips
+### 196. Three centaurs doing backflips
 
 by [@HarshithLucky3](https://x.com/HarshithLucky3) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-10#scenes-places-10)** · [Original post](https://x.com/HarshithLucky3/status/2107215302320947424)
 
@@ -172,7 +172,7 @@ by [@HarshithLucky3](https://x.com/HarshithLucky3) · 16:9 · **[▶ Run on APIK
 ```
 
 <a id="scenes-places-11"></a>
-### 184. Chess shadows forming a city skyline
+### 197. Chess shadows forming a city skyline
 
 by [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-11#scenes-places-11)** · [Original post](https://x.com/EmilioSchwaiger/status/2107699973869494754)
 
@@ -185,7 +185,7 @@ A top-down photo of a chessboard mid-game, the long shadows of the pieces cast b
 ```
 
 <a id="scenes-places-12"></a>
-### 185. Café clock reading exactly 4:37
+### 198. Café clock reading exactly 4:37
 
 by [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-12#scenes-places-12)** · [Original post](https://x.com/EmilioSchwaiger/status/2107916406498984411)
 
@@ -198,7 +198,7 @@ A sunlit Viennese café wall with a brass station clock reading exactly 4:37, a 
 ```
 
 <a id="scenes-places-13"></a>
-### 186. Cowboy under a sunlit cumulus on the plains
+### 199. Cowboy under a sunlit cumulus on the plains
 
 by [@im_shahid7](https://x.com/im_shahid7) · 4:5 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-13#scenes-places-13)** · [Original post](https://x.com/im_shahid7/status/2109289268107776324)
 
@@ -211,7 +211,7 @@ Vertical landscape photography, vast grassland horizon, a cowboy with black wide
 ```
 
 <a id="scenes-places-14"></a>
-### 187. Early-2000s webcam photo of a couple in an internet café
+### 200. Early-2000s webcam photo of a couple in an internet café
 
 by [@favprompt](https://x.com/favprompt) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-14#scenes-places-14)** · [Original post](https://x.com/favprompt/status/2112947693710360593)
 
@@ -234,7 +234,7 @@ Format: "4:3 landscape"
 ```
 
 <a id="scenes-places-15"></a>
-### 188. Golden-hour tuxedo portrait sipping espresso by Lake Como
+### 201. Golden-hour tuxedo portrait sipping espresso by Lake Como
 
 by [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-15#scenes-places-15)** · [Original post](https://x.com/pictsbyai/status/2114995012962234778)
 
@@ -249,7 +249,7 @@ A young handsome man with light stubble along his jawline stands in profile on t
 ```
 
 <a id="scenes-places-16"></a>
-### 189. Anamorphic thriller still spinning inside a warm-lit hotel suite
+### 202. Anamorphic thriller still spinning inside a warm-lit hotel suite
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-16#scenes-places-16)** · [Original post](https://x.com/bmx_ai13/status/2108420943857029552)
 
@@ -262,7 +262,7 @@ Cinematic film still, a Korean woman in a luxury hotel suite, head tilted back, 
 ```
 
 <a id="scenes-places-17"></a>
-### 190. Rainy night market with six legible multilingual shop signs
+### 203. Rainy night market with six legible multilingual shop signs
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-17#scenes-places-17)** · [Original post](https://x.com/AIWithRaza/status/2107532293732790541)
 
@@ -275,7 +275,7 @@ A photorealistic night photo of a crowded street market in the rain, neon and la
 ```
 
 <a id="scenes-places-18"></a>
-### 191. Halved nautilus shell holding eight eras of human history
+### 204. Halved nautilus shell holding eight eras of human history
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-18#scenes-places-18)** · [Original post](https://x.com/AIWithRaza/status/2107539688760222070)
 
@@ -288,7 +288,7 @@ A breathtaking macro photograph of a chambered nautilus shell cut in half, resti
 ```
 
 <a id="scenes-places-19"></a>
-### 192. Drone view of a tulip park forming a skull
+### 205. Drone view of a tulip park forming a skull
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-19#scenes-places-19)** · [Original post](https://x.com/AIWithRaza/status/2107541646686740941)
 
@@ -301,7 +301,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="scenes-places-20"></a>
-### 193. Press photo of a Stradivarius in a glass case
+### 206. Press photo of a Stradivarius in a glass case
 
 by [@PElfines71321](https://x.com/PElfines71321) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-20#scenes-places-20)** · [Original post](https://x.com/PElfines71321/status/2107522248508850395)
 

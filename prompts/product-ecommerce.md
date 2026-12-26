@@ -3,7 +3,7 @@
 <a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🛍️ Products and e-commerce · Awesome Nano Banana 2.1 Prompts
 
-[← Back to the README](../README.md) · 39 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 41 cases on this page. The prompts are not translated.
 
 > Packshots, scene swaps, colorways, try-ons and seasonal sets that keep the product itself unchanged.
 
@@ -59,6 +59,8 @@
 - [Tropical Resort Terrace Smartphone Portrait](#product-ecommerce-37)
 - [European Historic Lamppost Menswear Street Style](#product-ecommerce-38)
 - [Cozy Moody Christmas Frame Mockup Scene](#product-ecommerce-39)
+- [Surreal White Rabbit & Frozen Pocket-Watch Lattice](#product-ecommerce-40)
+- [Private Jet Cabin Old-Money Lifestyle Portrait](#product-ecommerce-41)
 
 <a id="product-ecommerce-01"></a>
 ### 1. Flat lay with exact object counts and a 10:42 clock
@@ -752,6 +754,36 @@ A dimly lit holiday interior mockup showcasing a blank wooden wall-art frame on 
 A cozy, moody Christmas mockup for my fellow designers! 🎄 Perfect for showcasing holiday artwork, printable wall art, and illustrations in a warm, festive setting. Easily customize the colors and decor to suit your own designs. Mockup created with Nano Banana 2.1 and generated with 
 👉PROMPT: A vertical, wooden-framed picture frame with a white mat and blank center is centered on a plush, shaggy festive green armchair. The chair has black metal legs and is positioned in a dimly lit living room with dark green walls. In the background, a white Christmas tree with twinkle lights is visible alongside a bookshelf, a floor lamp, and a dark sofa, creating a cozy, moody holiday interior. A strand of white twinkle lights lies on the floor in front of the chair. The lighting is focused on the frame and the chair, highlighting the texture of the faux fur.
 @magnific
+```
+
+<a id="product-ecommerce-40"></a>
+### 40. Surreal White Rabbit & Frozen Pocket-Watch Lattice
+
+by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-40#product-ecommerce-40)** · [Original post](https://x.com/RealLeeForest/status/2115111288955158783)
+
+Renders a colossal white rabbit leaping through a meadow where suspended pocket watches crystallize into bridges of frozen time.
+
+<a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-40#product-ecommerce-40"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/product-ecommerce-40.webp" width="320" alt="Surreal White Rabbit &amp; Frozen Pocket-Watch Lattice – Nano Banana 2.1"></a>
+
+**Prompt:**
+
+```text
+3D render of a colossal white rabbit mid-hop across a meadow, air crystallized into a lattice of suspended pocket watches whose locked gears form permanent bridges and platforms of frozen time, strong material detail and cinematic lighting.
+```
+
+<a id="product-ecommerce-41"></a>
+### 41. Private Jet Cabin Old-Money Lifestyle Portrait
+
+by [@pictsbyai](https://x.com/pictsbyai) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-41#product-ecommerce-41)** · [Original post](https://x.com/pictsbyai/status/2115357400672993667)
+
+Creates a candid vertical smartphone-style portrait of a tanned man in a cobalt linen shirt lounging inside a cream leather private jet.
+
+<a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=product-ecommerce-41#product-ecommerce-41"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/product-ecommerce-41.webp" width="320" alt="Private Jet Cabin Old-Money Lifestyle Portrait – Nano Banana 2.1"></a>
+
+**Prompt:**
+
+```text
+A young adult man with sun-kissed tan skin (#C28B6B) and medium-brown wavy hair in a tousled mid-length shag reaching his mid-ears and upper nape—complete with loose curls, natural temple flyaways, a matte finish, and dark sunglasses pushed atop his head—lounges in a posed-candid medium shot at the center-left. He wears an unbuttoned cobalt royal blue linen shirt (#21468B) with rolled sleeves, ivory white shorts (#EAE6DA), a chest pendant necklace, a silver wristwatch on his left wrist, and two silver Cartier-style bangles on his right wrist. With a calm, direct gaze and neutral eyebrows, he leans right into a pristine cream leather private jet captain's chair with his torso turned 15 degrees, right shoulder dipped, and left leg elevated. His relaxed right hand forms a loose fist against his chin, while his left hand rests on his thigh holding a white triple-lens iPhone Pro in a white MagSafe case with the index finger along the top edge and remaining fingers curled beneath. Surrounding him in deep spatial depth is a luxury aircraft cabin featuring a matte warm-beige microsuede headliner (#D5D0C0) with subtle nap shading, recessed circular reading lights, a metallic sconce, three oval windows showing bright sky, a glossy dark mahogany side console (#3B2219) holding white napkins and a water bottle edge on the right, and rear cream leather seats with seatbelt buckles and a wood bulkhead monitor on the left. Soft 45-degree daylight from the right windows mixes with warm overhead LED cove lighting and cream interior bounce fill, creating medium contrast with short, soft-edged gray shadows along his left cheek, under his chin, and inside shirt folds, paired with blown-out window exteriors and subtle specular highlights on his forehead, cheek, and silver jewelry. Captured in a realistic old-money lifestyle aesthetic on a 24mm–28mm smartphone lens at f/1.8, ISO 160, and 1/120s from a low one-point perspective with deep depth of field, slightly soft sharpness, low digital sensor noise, warm color grading, and lifted shadows, framed in a 9:16 vertical aspect ratio.
 ```
 
 [← Back to the README](../README.md)

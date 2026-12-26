@@ -3,7 +3,7 @@
 <a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # ✏️ Photo editing · Awesome Nano Banana 2.1 Prompts
 
-[← Back to the README](../README.md) · 35 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 38 cases on this page. The prompts are not translated.
 
 > Retouching, restoration, style changes and wallpapers made from a photo you upload.
 
@@ -55,9 +55,12 @@
 - [Modern Arab City Trench Coat Street Portrait](#image-editing-34)
 - [2x2 Modernist Geometric Mathematician Portraits](#image-editing-35)
 - [2x2 Underground Garage Wide-Angle Fashion Grid](#image-editing-36)
+- [Split Photo and Ink Editorial Art Poster](#image-editing-37)
+- [High-Contrast B&W Vogue Editorial Portrait](#image-editing-38)
+- [Sculptural Silhouette Luxury Golden Jewelry Poster](#image-editing-41)
 
 <a id="image-editing-01"></a>
-### 40. Photo dissolving into an ink sketch artbook page
+### 42. Photo dissolving into an ink sketch artbook page
 
 by [@Just_sharon7](https://x.com/Just_sharon7) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-01#image-editing-01)** · [Original post](https://x.com/Just_sharon7/status/2107574724041769179)
 
@@ -90,7 +93,7 @@ Maintain realistic anatomy, natural body proportions, recognizable faces, believ
 ```
 
 <a id="image-editing-02"></a>
-### 41. Glass music player on a rainy bus window
+### 43. Glass music player on a rainy bus window
 
 by [@kaanakz](https://x.com/kaanakz) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-02#image-editing-02)** · [Original post](https://x.com/kaanakz/status/2107540710912033099)
 
@@ -166,7 +169,7 @@ by [@kaanakz](https://x.com/kaanakz) · 1:1 · **[▶ Run on APIKO](https://apik
 ```
 
 <a id="image-editing-03"></a>
-### 42. Character hurling a mech, Dutch angle
+### 44. Character hurling a mech, Dutch angle
 
 by [@Nokosu_kansoku](https://x.com/Nokosu_kansoku) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-03#image-editing-03)** · [Original post](https://x.com/Nokosu_kansoku/status/2107668460012802467)
 
@@ -181,7 +184,7 @@ image1がimage2を持ち上げてダイナミックにぶん投げている画�
 ```
 
 <a id="image-editing-04"></a>
-### 43. Secret shadow on an instant photo
+### 45. Secret shadow on an instant photo
 
 by [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-04#image-editing-04)** · [Original post](https://x.com/AIWithRaza/status/2107548617687130522)
 
@@ -212,7 +215,7 @@ Negative: No extra subjects or props, no colored or detailed shadows, no glow or
 ```
 
 <a id="image-editing-05"></a>
-### 44. Banknote edit: banana phone and new wording
+### 46. Banknote edit: banana phone and new wording
 
 by [@ibexdream](https://x.com/ibexdream) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-05#image-editing-05)** · [Original post](https://x.com/ibexdream/status/2107520955153076621)
 
@@ -227,7 +230,7 @@ Edit this image while preserving the antique engraved banknote style, the philos
 ```
 
 <a id="image-editing-06"></a>
-### 45. Engraved banknote repainted as an oil painting
+### 47. Engraved banknote repainted as an oil painting
 
 by [@ibexdream](https://x.com/ibexdream) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-06#image-editing-06)** · [Original post](https://x.com/ibexdream/status/2107520960370790593)
 
@@ -242,7 +245,7 @@ Transform this image into an ultra-realistic oil painting while preserving the p
 ```
 
 <a id="image-editing-07"></a>
-### 46. Any photo rebuilt from newspaper scraps
+### 48. Any photo rebuilt from newspaper scraps
 
 by [@aimikoda](https://x.com/aimikoda) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-07#image-editing-07)** · [Original post](https://x.com/aimikoda/status/2108682052665290854)
 
@@ -257,7 +260,7 @@ recreate this image as a collage made from newspaper parts.
 ```
 
 <a id="image-editing-08"></a>
-### 47. Natural skin retouch
+### 49. Natural skin retouch
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-08#image-editing-08)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#natural-skin-retouch)
 
@@ -274,7 +277,7 @@ Retouch the skin on the face: reduce temporary redness and small blemishes while
 ```
 
 <a id="image-editing-09"></a>
-### 48. Casual photo to business headshot
+### 50. Casual photo to business headshot
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-09#image-editing-09)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#casual-photo-to-business-headshot)
 
@@ -291,7 +294,7 @@ Turn this into a professional business headshot. Keep the person's face, feature
 ```
 
 <a id="image-editing-10"></a>
-### 49. ID photo on a white background
+### 51. ID photo on a white background
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-10#image-editing-10)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#id-photo-with-white-background)
 
@@ -308,7 +311,7 @@ Turn this into a passport-style ID photo: a front-facing head-and-shoulders crop
 ```
 
 <a id="image-editing-11"></a>
-### 50. Restore a faded old photo
+### 52. Restore a faded old photo
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-11#image-editing-11)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#restore-a-faded-old-photo)
 
@@ -325,7 +328,7 @@ Restore this old photograph: remove the yellow age cast, dust spots, scratches a
 ```
 
 <a id="image-editing-12"></a>
-### 51. Colorize a black-and-white photo
+### 53. Colorize a black-and-white photo
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-12#image-editing-12)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#colorize-a-black-and-white-photo)
 
@@ -342,7 +345,7 @@ Colorize this black-and-white photo with natural, period-accurate colors: realis
 ```
 
 <a id="image-editing-13"></a>
-### 52. Fix blur and noise
+### 54. Fix blur and noise
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-13#image-editing-13)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#fix-blur-and-noise)
 
@@ -359,7 +362,7 @@ Sharpen this blurry, noisy photo: remove motion blur and grain, and recover cris
 ```
 
 <a id="image-editing-14"></a>
-### 53. Brighten an underexposed photo
+### 55. Brighten an underexposed photo
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-14#image-editing-14)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#brighten-an-underexposed-photo)
 
@@ -376,7 +379,7 @@ Fix this underexposed photo: raise the exposure so the faces and the table are c
 ```
 
 <a id="image-editing-15"></a>
-### 54. Your pet as a collectible figure
+### 56. Your pet as a collectible figure
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-15#image-editing-15)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#turn-your-pet-into-a-collectible-figure)
 
@@ -393,7 +396,7 @@ Turn the animal in this photo into a 1/7 scale collectible figure standing on a 
 ```
 
 <a id="image-editing-16"></a>
-### 55. Photo to watercolor illustration
+### 57. Photo to watercolor illustration
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-16#image-editing-16)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#photo-to-watercolor-illustration)
 
@@ -410,7 +413,7 @@ Redraw this photo as a loose watercolor illustration on textured paper, with sof
 ```
 
 <a id="image-editing-17"></a>
-### 56. Photo to 3D clay character
+### 58. Photo to 3D clay character
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-17#image-editing-17)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#photo-to-3d-clay-character)
 
@@ -427,7 +430,7 @@ Transform this photo into a handmade 3D clay animation style, with soft rounded 
 ```
 
 <a id="image-editing-18"></a>
-### 57. Pencil sketch to product render
+### 59. Pencil sketch to product render
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-18#image-editing-18)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#sketch-to-product-render)
 
@@ -444,7 +447,7 @@ Turn this pencil sketch into a photorealistic product render. Follow the sketch'
 ```
 
 <a id="image-editing-19"></a>
-### 58. Borrow the style of a reference image
+### 60. Borrow the style of a reference image
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 4:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-19#image-editing-19)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#borrow-the-style-of-a-reference-image)
 
@@ -461,7 +464,7 @@ Redraw IMG_1 in the visual style of IMG_2: use its color palette, texture and br
 ```
 
 <a id="image-editing-20"></a>
-### 59. Widen a photo into a 3:2 wallpaper
+### 61. Widen a photo into a 3:2 wallpaper
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:2 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-20#image-editing-20)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#widen-a-photo-into-a-phone-wallpaper)
 
@@ -478,7 +481,7 @@ Turn this photo into a wide 3:2 landscape. Keep the main subject exactly as it i
 ```
 
 <a id="image-editing-21"></a>
-### 60. Cinematic film-still wallpaper
+### 62. Cinematic film-still wallpaper
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:2 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-21#image-editing-21)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#cinematic-film-still-wallpaper)
 
@@ -495,7 +498,7 @@ Turn this photo into a wide 3:2 film still: soft directional light, light haze, 
 ```
 
 <a id="image-editing-22"></a>
-### 61. Gouache illustration wallpaper
+### 63. Gouache illustration wallpaper
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:2 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-22#image-editing-22)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#gouache-illustration-wallpaper)
 
@@ -512,7 +515,7 @@ Repaint this photo as a wide 3:2 gouache illustration with visible brush strokes
 ```
 
 <a id="image-editing-23"></a>
-### 62. Minimal gradient wallpaper
+### 64. Minimal gradient wallpaper
 
 by [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:2 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-23#image-editing-23)** · [Original post](https://github.com/lygerone/awesome-nano-banana-prompts#minimal-gradient-wallpaper)
 
@@ -529,7 +532,7 @@ Turn this photo into a calm, minimal wide 3:2 image. Keep the main subject exact
 ```
 
 <a id="image-editing-24"></a>
-### 63. Reverse-angle camera view keeping pose and scene consistent
+### 65. Reverse-angle camera view keeping pose and scene consistent
 
 by [@ai_artworkgen](https://x.com/ai_artworkgen) · 4:5 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-24#image-editing-24)** · [Original post](https://x.com/ai_artworkgen/status/2116217421077848340)
 
@@ -542,7 +545,7 @@ show me the reverse angle shot of this exact scene. keep the subject's position 
 ```
 
 <a id="image-editing-25"></a>
-### 64. 3x3 Trench Coat Fashion Editorial Storyboard
+### 66. 3x3 Trench Coat Fashion Editorial Storyboard
 
 by [@LiEvanna85716](https://x.com/LiEvanna85716) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-25#image-editing-25)** · [Original post](https://x.com/LiEvanna85716/status/1995842040731762845)
 
@@ -565,7 +568,7 @@ Premium fashion editorial tone, clean background, luxury e-commerce style.
 ```
 
 <a id="image-editing-26"></a>
-### 65. Monochrome Portico Streetwear Menswear Portrait
+### 67. Monochrome Portico Streetwear Menswear Portrait
 
 by [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-26#image-editing-26)** · [Original post](https://x.com/pictsbyai/status/2128403363955949588)
 
@@ -580,7 +583,7 @@ A young man stands centered and facing the camera in a confident, deliberately p
 ```
 
 <a id="image-editing-27"></a>
-### 66. Double-Exposure Charcoal Editorial Magazine Poster
+### 68. Double-Exposure Charcoal Editorial Magazine Poster
 
 by [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-27#image-editing-27)** · [Original post](https://x.com/Faeiz4Ai/status/2119547258652024833)
 
@@ -613,7 +616,7 @@ Absolutely NO text, typography, letters, numbers, logos, watermarks, captions, o
 ```
 
 <a id="image-editing-28"></a>
-### 67. Sunlit SoHo Cobblestone Menswear Editorial
+### 69. Sunlit SoHo Cobblestone Menswear Editorial
 
 by [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-28#image-editing-28)** · [Original post](https://x.com/pictsbyai/status/2129860288295981442)
 
@@ -628,7 +631,7 @@ A young man stands centered in a medium street-style portrait, facing the camera
 ```
 
 <a id="image-editing-29"></a>
-### 68. Night Airfield Helicopter Editorial Portrait
+### 70. Night Airfield Helicopter Editorial Portrait
 
 by [@pictsbyai](https://x.com/pictsbyai) · 4:5 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-29#image-editing-29)** · [Original post](https://x.com/pictsbyai/status/2116082175980568841)
 
@@ -643,7 +646,7 @@ A medium-long editorial night portrait of a young handsome man with light brown 
 ```
 
 <a id="image-editing-30"></a>
-### 69. Milanese Industrial Shutter 90s Editorial
+### 71. Milanese Industrial Shutter 90s Editorial
 
 by [@pictsbyai](https://x.com/pictsbyai) · 4:5 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-30#image-editing-30)** · [Original post](https://x.com/pictsbyai/status/2130215302864498943)
 
@@ -658,7 +661,7 @@ Centered in a medium street-style portrait from the mid-thigh up, a young man st
 ```
 
 <a id="image-editing-31"></a>
-### 70. Misty Alpine Pass Luxury Car Streetwear
+### 72. Misty Alpine Pass Luxury Car Streetwear
 
 by [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-31#image-editing-31)** · [Original post](https://x.com/pictsbyai/status/2131664854608237004)
 
@@ -673,7 +676,7 @@ Positioned left of center in a rule-of-thirds composition, a young man stands at
 ```
 
 <a id="image-editing-32"></a>
-### 71. Italian Coastal Harbor Afternoon Menswear Portrait
+### 73. Italian Coastal Harbor Afternoon Menswear Portrait
 
 by [@pictsbyai](https://x.com/pictsbyai) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-32#image-editing-32)** · [Original post](https://x.com/pictsbyai/status/2127678588212162797)
 
@@ -688,7 +691,7 @@ A medium lifestyle portrait centers a young man standing on an Italian coastal h
 ```
 
 <a id="image-editing-34"></a>
-### 72. Modern Arab City Trench Coat Street Portrait
+### 74. Modern Arab City Trench Coat Street Portrait
 
 by [@Faeiz4Ai](https://x.com/Faeiz4Ai) · 9:16 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-34#image-editing-34)** · [Original post](https://x.com/Faeiz4Ai/status/2125124006202200455)
 
@@ -723,7 +726,7 @@ No CGI appearance, no artificial skin, no excessive beauty retouching, no distor
 ```
 
 <a id="image-editing-35"></a>
-### 73. 2x2 Modernist Geometric Mathematician Portraits
+### 75. 2x2 Modernist Geometric Mathematician Portraits
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-35#image-editing-35)** · [Original post](https://x.com/Gdgtify/status/2126280123619897631)
 
@@ -825,7 +828,7 @@ Let construction geometry remain delicate.
 ```
 
 <a id="image-editing-36"></a>
-### 74. 2x2 Underground Garage Wide-Angle Fashion Grid
+### 76. 2x2 Underground Garage Wide-Angle Fashion Grid
 
 by [@92digitalartArt](https://x.com/92digitalartArt) · 1:1 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-36#image-editing-36)** · [Original post](https://x.com/92digitalartArt/status/2116192901864583200)
 
@@ -867,6 +870,214 @@ LAYOUT AND ANATOMY CONSTRAINTS:
 Exactly four panels. Exactly one instance of the same woman per panel. Four distinct poses, no repeated composition. No body parts crossing between panels. Exactly two arms and two legs per woman, anatomically coherent hands, connected shoulders and hips, plausible joint angles. Preserve the same face even when expression and camera angle change.
 
 No extra people, identity drift, outfit changes, duplicated limbs, fused fingers, dislocated joints, stretched faces, plastic skin, CGI rendering, illustration, captions, lettering, logos or watermarks.
+```
+
+<a id="image-editing-37"></a>
+### 77. Split Photo and Ink Editorial Art Poster
+
+by [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 2:3 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-37#image-editing-37)** · [Original post](https://x.com/ChillaiKalan__/status/2110581440085987751)
+
+Combines your uploaded reference photo on the top half with a minimalist black-ink illustration and handwritten diary notes below.
+
+<a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-37#image-editing-37"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/image-editing-37.webp" width="320" alt="Split Photo and Ink Editorial Art Poster – Nano Banana 2.1"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Using the uploaded reference image, create a single high-resolution vertical 2:3 editorial art poster.
+
+Divide the canvas into two perfectly equal horizontal sections, each occupying exactly 50% of the total height. Separate them with a clean, perfectly straight horizontal dividing line.
+
+1. TOP HALF — ORIGINAL REFERENCE PHOTOGRAPH
+
+Use the uploaded reference photograph directly in the upper 50% of the poster.
+
+Preserve its original photographic quality, sharpness, natural lighting, and color relationships.
+
+Allow only subtle, intelligent cropping around the outer edges when necessary, without compromising the main subject.
+
+If required, naturally extend a small portion of the surrounding environment to fit the composition.
+
+Do not redraw, illustrate, stretch, blur, or modify the subject's appearance, structure, or spatial relationships.
+
+Do not introduce black borders, white margins, or empty edges.
+
+2. BOTTOM HALF — MINIMALIST EDITORIAL ILLUSTRATION
+
+Use a warm, near-white ivory paper background with an extremely subtle paper texture.
+
+Analyze the main subject and visual story of the uploaded reference image.
+
+Extract only the primary subject, preserving one or two essential identifying elements.
+
+Remove or heavily simplify all secondary details, including background architecture, crowds, vehicles, fences, signs, trees, and other unnecessary elements.
+
+Transform the primary subject into a sophisticated black-ink editorial illustration.
+
+ILLUSTRATION STYLE:
+
+Use natural, clean pen strokes with varied line weight.
+
+Preserve an authentic hand-drawn appearance with expressive but controlled linework.
+
+Avoid overly precise engraving aesthetics, excessive internal details, and dense cross-hatching.
+
+Place a large, nearly pure-black rectangular ink block behind the illustrated subject.
+
+The rectangular block should have subtly imperfect, handmade print-style edges.
+
+Keep the black background clean, with only fine paper grain and minimal noise.
+
+Avoid obvious hatching, scratches, architectural lines, or complex textures.
+
+ILLUSTRATION SCALE AND COMPOSITION:
+
+The illustrated subject must occupy approximately 72–77% of the canvas width and 58–64% of the bottom section's height.
+
+Maintain a clear visual focal point with generous negative space surrounding the illustration.
+
+3. COLOR RULES
+
+The bottom illustration must follow a strictly black-and-white color palette by default.
+
+Preserve only one localized accent color if the original reference image contains a clearly distinctive, concentrated color element with meaningful narrative importance.
+
+Ordinary blue skies, green vegetation, stone surfaces, skin tones, and environmental colors must not be treated as accent colors.
+
+Any preserved accent color must remain strictly localized to the relevant subject or area.
+
+Never allow accent colors to spread across the entire illustration.
+
+4. TYPOGRAPHY AND EDITORIAL LAYOUT
+
+Automatically generate concise, meaningful English typography based on the content of the uploaded reference photograph.
+
+The typography must resemble handwritten editorial annotations from an independent art publication.
+
+TOP-LEFT CORNER:
+
+Generate a short handwritten title consisting of 2–5 words, arranged across two lines.
+
+Directly beneath the title, include three short English action verbs relevant to the photograph.
+
+TOP-RIGHT CORNER:
+
+Display only two lines of geographic coordinates:
+
+Latitude
+Longitude
+
+Do not include any additional text in this area.
+
+BOTTOM-LEFT CORNER:
+
+Display the location name followed by the word "DIARY."
+
+Directly beneath it, add one short descriptive English sentence inspired by the photograph.
+
+TYPOGRAPHY STYLE:
+
+Use a rough, upright, slightly irregular handwritten typeface.
+
+Maintain subtle imperfections and a natural editorial annotation aesthetic.
+
+Avoid elegant cursive, calligraphy, overly decorative lettering, and excessively polished typography.
+
+5. FINAL ART DIRECTION
+
+The finished poster must combine:
+
+Authentic, high-quality photography.
+Minimalist black-and-white editorial illustration.
+Generous negative space.
+Independent art publication aesthetics.
+Quiet, restrained, sophisticated visual storytelling.
+Natural handwritten typography.
+A balanced relationship between documentary realism and expressive hand-drawn artwork.
+
+The overall result should resemble a carefully designed, collectible editorial art print.
+
+6. FINAL OUTPUT REQUIREMENTS
+
+ASPECT RATIO:
+2:3 vertical.
+
+RESOLUTION:
+High-resolution, sharp, print-quality output.
+
+COMPOSITION:
+
+Exactly 50% original reference photography on top.
+
+Exactly 50% editorial illustration on the bottom.
+
+One perfectly straight horizontal dividing line.
+
+One complete, standalone poster.
+
+RESTRICTIONS:
+
+No collages.
+No multi-poster layouts.
+No combined images.
+No unnecessary decorative elements.
+No modifications to the original subject's identity or appearance.
+No excessive illustration details.
+No changes to the original photograph's natural color relationships.
+
+FINAL GOAL:
+
+Create a sophisticated, visually balanced editorial art poster that faithfully preserves the uploaded reference photograph while transforming its primary subject into an expressive, minimalist black-ink illustration.
+```
+
+<a id="image-editing-38"></a>
+### 78. High-Contrast B&W Vogue Editorial Portrait
+
+by [@MissDelulu9](https://x.com/MissDelulu9) · 4:5 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-38#image-editing-38)** · [Original post](https://x.com/MissDelulu9/status/2113862505504407630)
+
+Generates a dramatic black-and-white studio portrait of a Japanese woman with bold diagonal shadows and 85mm film grain.
+
+<a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-38#image-editing-38"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/image-editing-38.webp" width="320" alt="High-Contrast B&amp;W Vogue Editorial Portrait – Nano Banana 2.1"></a>
+
+**Prompt:**
+
+```text
+Ultra-realistic cinematic black-and-white Vogue editorial portrait of a beautiful Japanese woman. Three-quarter profile pose, shoulders turned away from the camera, head gently tilted upward and looking off-frame with a calm, dreamy expression and softly parted lips. Long, naturally wavy black hair with loose strands flowing across the face. Elegant off-shoulder white satin blouse, delicate sparkling earrings.
+
+Dramatic hard side lighting casting bold diagonal shadows across the eyes and face, high-contrast chiaroscuro, minimal dark studio background. 85mm lens, shallow depth of field, razor-sharp eyes, hyper-detailed natural skin texture, subtle film grain, luxury fashion photography, timeless editorial aesthetic, ultra-photorealistic, 8K.
+```
+
+<a id="image-editing-41"></a>
+### 79. Sculptural Silhouette Luxury Golden Jewelry Poster
+
+by [@ou_zhen599](https://x.com/ou_zhen599) · 4:5 · **[▶ Run on APIKO](https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-41#image-editing-41)** · [Original post](https://x.com/ou_zhen599/status/2112554653724623041)
+
+Creates a museum-grade vertical jewelry campaign poster with a dark silhouetted woman framing three glowing golden gemstones on pale gray.
+
+<a href="https://apiko.app/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=image-editing-41#image-editing-41"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/image-editing-41.webp" width="320" alt="Sculptural Silhouette Luxury Golden Jewelry Poster – Nano Banana 2.1"></a>
+
+**Prompt:**
+
+```text
+A Cannes-level luxury jewelry poster for the fictional fine-jewelry maison AURELUNE, designed as a product-first sculptural editorial portrait that fuses exact tonal discipline, collector-grade gemstone precision, and curator-level restraint. Preserve the original light hierarchy and composition: a frontal centered woman with sleek middle-parted hair and crossed arms, rendered as a near-black sculptural form against a pale gray field, with only the jewelry glowing as warm golden points of light. The image should feel less like fashion portraiture and more like a living monument carrying three concentrated jewels.
+
+Use a full-bleed vertical format with no border or margin, centered and nearly symmetrical. Crop tightly from the top of the head to below the crossed forearms. The woman faces directly forward, still and neutral, hair tightly pulled back from a center part. Her crossed arms form a clean X-like arrangement across the torso, creating broad matte-black organic shapes through the lower half. The pale gray background stays soft, even, and minimally graded, so the dark figure reads as a quiet silhouette. The jewelry provides the only true color accents: one gemstone earring on each side and one matching pendant at the collarbone center. Preserve the severe central balance, restrained negative space, and exact relationship between gray ground, black body, and golden jewel highlights.
+
+The hero set is a minimal high-jewelry trio: two rectangular golden gemstone earrings and one matching rectangular pendant necklace. The stones should feel like rare yellow sapphire, imperial topaz, or honey-gold citrine, cut with crisp vertical geometry and internal warm fire. Their color must remain rich but controlled, never orange or flashy, reading as noble concentrated gold-light within an otherwise monochrome composition. The necklace uses a fine delicate chain with one centered gemstone drop at the throat. The earrings hang from minimal refined hoops or hidden fittings, perfectly balanced and aligned. Metal should feel pale champagne gold or brushed warm gold, crisp and precious, understated enough to let the stones remain the focal glow.
+
+The model remains still, frontal, and iconic, functioning almost as a sculptural pedestal. Chin neutral, gaze direct but subdued behind shadow, neck long, shoulders bare. The arms stay elegantly crossed with smooth transitions from shoulder to forearm, hands mostly hidden and non-distracting. Jewelry placement must be exact: pendant centered on the sternum line, earrings balanced symmetrically to the ear contours and jawline. No extra jewelry, no garment, no props, no ornament. The body serves only as a controlled field of shadow for the gems.
+
+The environment is fully abstract and studio-controlled. The background remains soft pale gray with minimal tonal breathing. Depth comes from the matte-black sculptural contour of the body, slight modeling on face and shoulders, and gemstone glow emerging as concentrated points of light. No scene, architecture, atmosphere, or wall shadows. The result should feel silent, rare, and monumentally calm.
+
+Preserve the original value distribution. Use a disciplined palette of 75% black-to-charcoal shadow on the figure, 20% pale gray background, 4% warm gemstone gold, and 1% subtle skin and metal highlight. Use soft frontal and slightly overhead studio light that keeps the figure low-value and velvety while allowing delicate contour definition at cheekbones, shoulders, collarbones, and crossed arms. The gemstones must carry the richest warmth and clearest highlights in the frame. Skin should remain matte, sculptural, and understated. Shadows must stay soft, breathable, and controlled, never muddy or harsh.
+
+Render with hyper-real editorial beauty photography and polished but restrained retouching. Skin should be refined yet believable; hair sleek and lacquered with a precise highlight on the parting. The gemstones must show thickness, facet clarity, internal golden depth, and controlled reflection. The chain and mounts must feel delicate, crisp, and expensive, with no plastic shine. The whole image should feel like a museum exhibition poster for a jewelry installation: minimal, severe, and immaculate.
+
+Place a minimal maison emblem and the brand name AURELUNE in small refined editorial lettering near the top center or upper-left only if needed. Add an understated headline in the lower negative space only if necessary: Light, Held Still. Add a smaller subline: Golden Stone Collection. Typography must remain tiny, airy, and quiet in soft charcoal or pale gray-gold, never disturbing the tonal balance or jewelry axis.
+
+Full-bleed luxury jewelry poster, product-dominant, exact tonal hierarchy preserved, hyper-real, minimalist, editorial, no border, no empty margin, no extra accessories, no malformed anatomy, no exaggerated facial detail, no muddy gray background, no noisy skin texture, no plastic-looking gemstones, no broken chain, no asymmetrical earring placement, no gibberish text, no clutter, no props, no style drift, no topology collapse.
 ```
 
 [← Back to the README](../README.md)

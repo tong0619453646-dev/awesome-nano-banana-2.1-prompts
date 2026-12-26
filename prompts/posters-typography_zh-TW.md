@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README_zh-TW.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🔤 文字、菜單與海報 · Awesome Nano Banana 2.1 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 26 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 31 則。提示詞保持原文，未翻譯。
 
 > 黑板菜單、報紙、招牌和海報，每個字和價格都要寫對。
 
@@ -46,9 +46,14 @@
 - [未來主義線框科幻海報四宮格](#posters-typography-25)
 - [復古萬聖節黑貓童話詩句海報](#posters-typography-26)
 - [正負形共用輪廓視錯覺海報四宮格](#posters-typography-27)
+- [工程藍圖風黑白極簡字體切分四宮格](#posters-typography-29)
+- [復古奇幻花卉骷髏海報插畫](#posters-typography-30)
+- [秋日窗邊女子與貓咪油畫棒插畫](#posters-typography-31)
+- [保時捷駕駛艙硬閃光燈復古數位抓拍](#posters-typography-32)
+- [瑞士現代主義語義工程實驗字標四宮格](#posters-typography-33)
 
 <a id="posters-typography-01"></a>
-### 75. 維也納咖啡館門口的粉筆菜單
+### 80. 維也納咖啡館門口的粉筆菜單
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-01#posters-typography-01)** · [原帖](https://x.com/EmilioSchwaiger/status/2107639572918124553)
 
@@ -61,7 +66,7 @@ A chalkboard menu outside a tiny Viennese café, handwritten in chalk: "Melange 
 ```
 
 <a id="posters-typography-02"></a>
-### 76. 楓糖漿淋出 SUNDAY 字樣
+### 81. 楓糖漿淋出 SUNDAY 字樣
 
 作者 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-02#posters-typography-02)** · [原帖](https://x.com/EmilioSchwaiger/status/2107579187888287942)
 
@@ -74,7 +79,7 @@ A photo of a tall stack of fluffy pancakes on a diner plate, the maple syrup dri
 ```
 
 <a id="posters-typography-03"></a>
-### 77. 四種文字的咖啡館黑板菜單
+### 82. 四種文字的咖啡館黑板菜單
 
 作者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-03#posters-typography-03)** · [原帖](https://x.com/Dheepanratnam/status/2107534300044316830)
 
@@ -104,7 +109,7 @@ A photo of a tall stack of fluffy pancakes on a diner plate, the maple syrup dri
 ```
 
 <a id="posters-typography-04"></a>
-### 78. 內文可讀的報紙頭版
+### 83. 內文可讀的報紙頭版
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-04#posters-typography-04)** · [原帖](https://x.com/AIWithRaza/status/2107533856601751752)
 
@@ -117,7 +122,7 @@ A photorealistic close-up of a printed newspaper front page lying on a wooden de
 ```
 
 <a id="posters-typography-05"></a>
-### 79. 魔法少女動畫主視覺海報
+### 84. 魔法少女動畫主視覺海報
 
 作者 [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-05#posters-typography-05)** · [原帖](https://x.com/SSSS_CRYPTOMAN/status/2107617855906975865)
 
@@ -130,7 +135,7 @@ A photorealistic close-up of a printed newspaper front page lying on a wooden de
 ```
 
 <a id="posters-typography-06"></a>
-### 80. 聯網搜尋後生成的發表海報
+### 85. 聯網搜尋後生成的發表海報
 
 作者 [@nicekate8888](https://x.com/nicekate8888) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-06#posters-typography-06)** · [原帖](https://x.com/nicekate8888/status/2107507607183478923)
 
@@ -143,7 +148,7 @@ Nano Banana 2.1 已推出，请搜索信息，并生成适合小红书的海报�
 ```
 
 <a id="posters-typography-07"></a>
-### 81. 雨夜市集裡的六種文字招牌
+### 86. 雨夜市集裡的六種文字招牌
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-07#posters-typography-07)** · [原帖](https://x.com/AIWithRaza/status/2107532529070985393)
 
@@ -156,7 +161,7 @@ A photorealistic night photo of a crowded street market in the rain, neon and la
 ```
 
 <a id="posters-typography-08"></a>
-### 82. 雜誌跨頁：巴黎秀場上的盆栽高訂
+### 87. 雜誌跨頁：巴黎秀場上的盆栽高訂
 
 作者 [@PElfines71321](https://x.com/PElfines71321) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-08#posters-typography-08)** · [原帖](https://x.com/PElfines71321/status/2107531113384345668)
 
@@ -169,7 +174,7 @@ A photorealistic night photo of a crowded street market in the rain, neon and la
 ```
 
 <a id="posters-typography-09"></a>
-### 83. 大面積留白的瑞士網格展覽海報
+### 88. 大面積留白的瑞士網格展覽海報
 
 作者 [@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-09#posters-typography-09)** · [原帖](https://x.com/ProofOfVibe_HQ/status/2107808924871389588)
 
@@ -185,7 +190,7 @@ Avant-garde editorial exhibition poster, 9:16 vertical. Swiss Modernism layout. 
 ```
 
 <a id="posters-typography-10"></a>
-### 84. 半張臉加由五官拼出的名字
+### 89. 半張臉加由五官拼出的名字
 
 作者 [@Emmma___0](https://x.com/Emmma___0) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-10#posters-typography-10)** · [原帖](https://x.com/Emmma___0/status/2108777847800426542)
 
@@ -202,7 +207,7 @@ Transform the uploaded image into a modern studio portrait. Preserve the subject
 ```
 
 <a id="posters-typography-11"></a>
-### 85. 商品圖變促銷海報
+### 90. 商品圖變促銷海報
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-11#posters-typography-11)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#turn-a-product-photo-into-a-sale-poster)
 
@@ -219,7 +224,7 @@ Turn this product photo into a sale poster. Keep the product unchanged and cente
 ```
 
 <a id="posters-typography-12"></a>
-### 86. 改掉促銷圖上的折扣數字
+### 91. 改掉促銷圖上的折扣數字
 
 作者 [@lygerone](https://github.com/lygerone/awesome-nano-banana-prompts) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-12#posters-typography-12)** · [原帖](https://github.com/lygerone/awesome-nano-banana-prompts#update-the-discount-on-a-promo-graphic)
 
@@ -236,7 +241,7 @@ Change the discount to "35% OFF" wherever it appears. Keep the typeface, colors,
 ```
 
 <a id="posters-typography-13"></a>
-### 87. 漫畫科普與 3D 隱喻四宮格海報
+### 92. 漫畫科普與 3D 隱喻四宮格海報
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-13#posters-typography-13)** · [原帖](https://x.com/Gdgtify/status/2112129130799968578)
 
@@ -308,7 +313,7 @@ A hybrid concept-poster for $ SUBJECT that combines infographic clarity, editori
 ```
 
 <a id="posters-typography-14"></a>
-### 88. 雙層日文與動漫少女影片縮圖
+### 93. 雙層日文與動漫少女影片縮圖
 
 作者 [@komaki_s60](https://x.com/komaki_s60) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-14#posters-typography-14)** · [原帖](https://x.com/komaki_s60/status/2112453261861191791)
 
@@ -321,7 +326,7 @@ A hybrid concept-poster for $ SUBJECT that combines infographic clarity, editori
 ```
 
 <a id="posters-typography-15"></a>
-### 89. 上實拍下插畫的雙拼雜誌風排版海報
+### 94. 上實拍下插畫的雙拼雜誌風排版海報
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-15#posters-typography-15)** · [原帖](https://x.com/ChillaiKalan__/status/2111332272670417236)
 
@@ -342,7 +347,7 @@ Avoid clutter, excessive text, distorted anatomy, inconsistent facial features, 
 ```
 
 <a id="posters-typography-16"></a>
-### 90. 棕褐拼貼與單色點綴的復古海報
+### 95. 棕褐拼貼與單色點綴的復古海報
 
 作者 [@iamrealsnow](https://x.com/iamrealsnow) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-16#posters-typography-16)** · [原帖](https://x.com/iamrealsnow/status/2109137161828401408)
 
@@ -361,7 +366,7 @@ Vintage travel poster, tall portrait 4:5. Sand-colored aged paper with grain and
 ```
 
 <a id="posters-typography-17"></a>
-### 91. 生活攝影無縫轉淡彩手繪的直式海報
+### 96. 生活攝影無縫轉淡彩手繪的直式海報
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-17#posters-typography-17)** · [原帖](https://x.com/saniaspeaks_/status/2113118463824671218)
 
@@ -386,7 +391,7 @@ Do not introduce unnecessary text, dramatic borders, oversaturated colors, visua
 ```
 
 <a id="posters-typography-18"></a>
-### 92. 實拍過渡到水彩插畫的雜誌海報範本
+### 97. 實拍過渡到水彩插畫的雜誌海報範本
 
 作者 [@Aqsahere_](https://x.com/Aqsahere_) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-18#posters-typography-18)** · [原帖](https://x.com/Aqsahere_/status/2113482539570716831)
 
@@ -411,7 +416,7 @@ Avoid visual clutter, excessive typography, thick borders, harsh saturation, dis
 ```
 
 <a id="posters-typography-19"></a>
-### 93. 2D 漫畫頁長出 3D 黏土微縮
+### 98. 2D 漫畫頁長出 3D 黏土微縮
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-19#posters-typography-19)** · [原帖](https://x.com/Gdgtify/status/2109953794931134838)
 
@@ -448,7 +453,7 @@ SEMANTIC_VARIABLES (AI infers from {{SUBJECT}}):
 ```
 
 <a id="posters-typography-21"></a>
-### 94. 拍立得照片：影子演出了內心隱藏的願望
+### 99. 拍立得照片：影子演出了內心隱藏的願望
 
 作者 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-21#posters-typography-21)** · [原帖](https://x.com/AIWithRaza/status/2107548877629088059)
 
@@ -477,7 +482,7 @@ Negative: No extra subjects or props, no colored or detailed shadows, no glow or
 ```
 
 <a id="posters-typography-22"></a>
-### 95. 龐克搖滾剪報拼貼字體海報
+### 100. 龐克搖滾剪報拼貼字體海報
 
 作者 [@CoopandKCmom](https://x.com/CoopandKCmom) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-22#posters-typography-22)** · [原帖](https://x.com/CoopandKCmom/status/2124727709351715301)
 
@@ -492,7 +497,7 @@ A high-contrast, black-and-white punk rock aesthetic poster featuring the text [
 ```
 
 <a id="posters-typography-23"></a>
-### 96. 四宮格極簡敘事藝術字海報
+### 101. 四宮格極簡敘事藝術字海報
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-23#posters-typography-23)** · [原帖](https://x.com/Gdgtify/status/2116533148255236104)
 
@@ -507,7 +512,7 @@ A high-contrast, black-and-white punk rock aesthetic poster featuring the text [
 ```
 
 <a id="posters-typography-24"></a>
-### 97. 鉤針毛線萬聖節鬼屋微縮場景
+### 102. 鉤針毛線萬聖節鬼屋微縮場景
 
 作者 [@RenRose321](https://x.com/RenRose321) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-24#posters-typography-24)** · [原帖](https://x.com/RenRose321/status/2116241175355052464)
 
@@ -524,7 +529,7 @@ A crochet-amigurumi Halloween diorama inspired by the Cancer Moon and Scorpio Su
 ```
 
 <a id="posters-typography-25"></a>
-### 98. 未來主義線框科幻海報四宮格
+### 103. 未來主義線框科幻海報四宮格
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-25#posters-typography-25)** · [原帖](https://x.com/Gdgtify/status/2128402861251846145)
 
@@ -548,7 +553,7 @@ WHERE subject = '[TOPIC]';
 ```
 
 <a id="posters-typography-26"></a>
-### 99. 復古萬聖節黑貓童話詩句海報
+### 104. 復古萬聖節黑貓童話詩句海報
 
 作者 [@heathergreen](https://x.com/heathergreen) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-26#posters-typography-26)** · [原帖](https://x.com/heathergreen/status/2115006337767907690)
 
@@ -563,7 +568,7 @@ A spooky, richly detailed vintage Halloween storybook illustration. Across the t
 ```
 
 <a id="posters-typography-27"></a>
-### 100. 正負形共用輪廓視錯覺海報四宮格
+### 105. 正負形共用輪廓視錯覺海報四宮格
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-27#posters-typography-27)** · [原帖](https://x.com/Gdgtify/status/2126018398740246960)
 
@@ -687,6 +692,296 @@ two distinct meanings within one inseparable shape.
 Extreme simplicity. Maximum semantic depth.
 Single edge-to-edge composition.
 Adapt aspect ratio to the dominant shared contour.
+```
+
+<a id="posters-typography-29"></a>
+### 106. 工程藍圖風黑白極簡字體切分四宮格
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-29#posters-typography-29)** · [原帖](https://x.com/Gdgtify/status/2114640426112303535)
+
+生成 2x2 純黑白向量標誌網格，將主題剪影負空間切入粗體無襯線字母，並搭配精密工程製圖細線。
+
+<a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-29#posters-typography-29"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/posters-typography-29.webp" width="480" alt="工程藍圖風黑白極簡字體切分四宮格 – Nano Banana 2.1"></a>
+
+**提示詞:**
+
+```text
+2x2 grid, 16:9, do this for 4 famous philosophers: class Engineering_Blueprint_Logo:
+    def __init__(self, subject="[NAME]", invention="[INVENTION/CONCEPT]"):
+        self.canvas = "Pure white background, 1-bit monochrome black ink graphic design"
+        self.layout_engine = "AI_INFER(Determine if the layout should be Orbital, Vertical, or Horizontal based on the physics of the invention)"
+        
+    def generate_schematic(self):
+        # AI INFERENCE: Deduce the heavy typography
+        typography = f"Massive, bold, sans-serif block letters spelling '{subject}'. The text structure aligns with the {self.layout_engine}."
+        
+        # The Splicing Illusion
+        cutout = f"A flat, minimalist silhouette of {invention} slices directly through the typography. Where it overlaps the black text, it is drawn in pure white negative space."
+        
+        # The Hairline Details
+        drafting_marks = "Hundreds of razor-thin (0.25pt) technical lines, crosshairs, orbital arcs, and measurement nodes intersecting the letters."
+        
+        return [typography, cutout, drafting_marks, self.canvas]
+
+# EXECUTE: Render as a flawless, scalable vector logo. The contrast between thick letterforms and delicate drafting lines is paramount.
+```
+
+<a id="posters-typography-30"></a>
+### 107. 復古奇幻花卉骷髏海報插畫
+
+作者 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-30#posters-typography-30)** · [原帖](https://x.com/heathergreen/status/2113435240056185335)
+
+粉紫橙黃暖白復古色調插畫，描繪眼眶綻放花朵、頭頂長出蘑菇與毛茸小生物的奇趣骷髏，兼具粗線輪廓與紙張印刷肌理。
+
+<a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-30#posters-typography-30"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/posters-typography-30.webp" width="320" alt="復古奇幻花卉骷髏海報插畫 – Nano Banana 2.1"></a>
+
+**提示詞:**
+
+```text
+A retro-inspired illustration in a palette of pink, purple, yellow, orange, and warm off-white, featuring a whimsical skull with flowers blooming from its eye sockets, mushrooms sprouting from the top of its head, and tiny furry creatures climbing over it. Centered, balanced composition with bold hand-drawn outlines, playful vintage poster styling, subtle print texture and gentle grain, rich decorative details, and a warm, nostalgic mood.
+```
+
+<a id="posters-typography-31"></a>
+### 108. 秋日窗邊女子與貓咪油畫棒插畫
+
+作者 [@heathergreen](https://x.com/heathergreen) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-31#posters-typography-31)** · [原帖](https://x.com/heathergreen/status/2114114713890230723)
+
+從背後視角描繪窗邊喝熱飲的女子與虎斑白貓共賞金秋落葉，厚重紋理紙上的油畫棒筆觸溫暖療癒。
+
+<a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-31#posters-typography-31"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/posters-typography-31.webp" width="480" alt="秋日窗邊女子與貓咪油畫棒插畫 – Nano Banana 2.1"></a>
+
+**提示詞:**
+
+```text
+A cozy autumn afternoon, viewed from behind a woman sitting on the floor beside a tall window, quietly enjoying a warm drink while her cat sits beside her, both gazing out at the fall scenery. The woman has shoulder-length auburn hair, wears a soft cream oversized sweater, rust-colored leggings, and warm tan socks. A brown tabby-and-white cat sits close beside her, its tail curled comfortably around its paws.
+
+Outside the window, a large golden-yellow tree with loose, windswept branches sheds amber, ochre, and muted red leaves. A few pumpkins rest near the windowsill, and a simple strand of warm white round bulb fairy lights drapes casually along the window frame. Soft autumn sunlight filters through the glass, casting gentle, imperfect shadows across the floor.
+
+Rendered in expressive oil pastel artwork on textured heavyweight paper, with visible pastel strokes, layered pigment, softly smudged edges, broken color, and tactile chalky texture. Warm earthy palette of burnt sienna, rust, ochre, golden mustard, cream, olive green, and charcoal. Intimate, peaceful, slightly nostalgic mood, charming imperfect details, artistic mark-making, beautiful composition, rich tactile surfaces, handmade fine-art feel. Portrait-oriented composition, no text, no lettering, no watermark.
+```
+
+<a id="posters-typography-32"></a>
+### 109. 保時捷駕駛艙硬閃光燈復古數位抓拍
+
+作者 [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-32#posters-typography-32)** · [原帖](https://x.com/pictsbyai/status/2115719788748042652)
+
+還原千禧年數位相機硬閃光燈質感，藍白條紋襯衫青年坐在保時捷 718 GTS 麂皮駕駛座上回頭凝視，氛圍高級冷冽。
+
+<a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-32#posters-typography-32"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/posters-typography-32.webp" width="320" alt="保時捷駕駛艙硬閃光燈復古數位抓拍 – Nano Banana 2.1"></a>
+
+**提示詞:**
+
+```text
+A young handsome male in his early 20s sits right of center in the driver's bucket seat of a Porsche 718 GTS, wearing a cornflower blue (#5C82B8) and white vertical-striped button-down shirt—unbuttoned at the collar with a navy embroidered polo logo on the left chest—paired with baggy light acid-wash denim jeans (#9EB5C4). His medium-length, wavy light-brown hair reaches mid-ear and the nape of the neck, parted slightly left of center in a tousled flow with upward-swept curtain bangs, a natural matte finish, and loose flyaway strands at the crown and temple. With his torso angled 45 degrees toward the wheel, right shoulder extended forward, and left shoulder pulled back, he turns his head in near-full profile to his left, looking sharply backward with wide, alert eyes, relaxed eyebrows, and slightly parted lips in a candid, focused expression. His right hand grips the 11 o'clock position of the black Alcantara steering wheel with fingers wrapped over the rim and thumb tucked behind, while his relaxed left hand rests on the black Alcantara center console with curled index and middle fingertips lightly touching the edge, displaying a stainless steel link watch with a black dial on his wrist. In the foreground, a pristine black leather and Alcantara passenger bucket seat with crimson red (#B81D24) contrast stitching and a red seatbelt buckle frames the bottom-right, while the midground features the Porsche crest steering wheel, a red nylon door pull loop, an instrument hood with red stitching, and a sloped center console housing a silver metallic shift knob, leather boot, glossy black sans-serif labeled buttons alongside faint red GTS headrest embroidery. Beyond the driver's window, an aged utilitarian garage wall of unfinished, patchy matte olive-brown and beige-gray plaster shows vertical dark stains, weathered streaks, and a dimly visible electrical box and pipes. A single, hard, camera-mounted flash fires from the passenger side in a high-contrast, low-key setup, casting short, harsh, deep jet-black (#0B0B0D) shadows against the headrest and into the cabin while creating crisp specular highlights across his warm peach skin (#DFA389) at the forehead, nose bridge, and cheek, as well as the shift knob and watch bezel, evoking a sophisticated yet candid late-night atmosphere. Captured from a slightly high angle on the passenger side using a 35mm lens at f/4, 1/60s, and ISO 400, this realistic digital photograph features tack-sharp focus, deep depth of field, minimal shadow noise, crushed blacks, warmed skin tones, and a 2000s digicam and old-money aesthetic, framed in a 3:4 vertical aspect ratio.
+```
+
+<a id="posters-typography-33"></a>
+### 110. 瑞士現代主義語義工程實驗字標四宮格
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-33#posters-typography-33)** · [原帖](https://x.com/Gdgtify/status/2113000873714442552)
+
+以純黑白瑞士極簡主義構圖生成 2x2 概念字標，將科學圖譜、平行線與符號巧思直接融入大寫字母結構之中。
+
+<a href="https://apiko.app/zh-tw/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-33#posters-typography-33"><img src="https://media.apiko.app/prompts/nano-banana-2-1-prompts/posters-typography-33.webp" width="480" alt="瑞士現代主義語義工程實驗字標四宮格 – Nano Banana 2.1"></a>
+
+**提示詞:**
+
+```text
+2x2 grid, 16:9, do this for 4 famous scientists: CONCEPT ANCHOR 1:
+"Experimental geometric wordmark — custom-built uppercase
+letterforms, monoline geometry, alternating thick and thin
+strokes, deliberately interrupted character segments,
+mechanically precise shapes, optical alignment,
+architectural negative space."
+
+::
+
+CONCEPT ANCHOR 2:
+"Semantic symbol typography — recognizable visual symbols
+integrated directly into the anatomy of letters, including
+modified counters, transformed stems, symbolic crossbars,
+illustrative terminals, and conceptual ligatures."
+
+::
+
+CONCEPT ANCHOR 3:
+"Vintage scientific and engineering lettering — parallel
+technical lines, concentric rings, rotational diagrams,
+rhythmic stroke repetition, exploded mechanical shapes,
+technical-drawing precision, scientific schematic clarity."
+
+::
+
+CONCEPT ANCHOR 4:
+"Swiss modernist minimalist identity — immaculate white
+background, pure black graphic elements, striking negative
+space, precisely controlled typography, asymmetrical visual
+balance, intellectually playful reduction."
+
+INSTRUCTION:
+
+Find the precise visual intersection of these four concepts.
+
+Ignore the literal technological terminology
+and subject matter in the references.
+
+Extract only their visual design DNA.
+
+Create an extraordinary experimental typographic
+wordmark for $ SUBJECT.
+
+The letters must become an intelligent visual
+expression of the subject's defining meaning.
+
+This is not ordinary text decorated with icons.
+
+The word itself must transform into a symbolic
+piece of visual engineering.
+
+SUBJECT ANALYSIS:
+
+First determine:
+
+1. The most recognizable word or short phrase
+   representing $ SUBJECT.
+
+2. Its strongest defining visual characteristic.
+
+3. Its dominant conceptual properties.
+
+4. Three to five relevant visual symbols.
+
+5. The geometric behaviors that best communicate
+   the subject.
+
+6. Which letters offer the most promising
+   opportunities for transformation.
+
+SEMANTIC TRANSFORMATION:
+
+If the subject represents:
+
+MOTION:
+Use directional strokes, displacement, repeated
+contours, kinetic breaks, and rhythmic geometry.
+
+NATURE:
+Translate growth, branching, organic repetition,
+and environmental forms into letter anatomy.
+
+SCIENCE:
+Use scientific geometry, orbital paths, schematic
+forms, diagrams, and precision linework.
+
+MUSIC:
+Incorporate visual rhythm, wave structures,
+oscillations, and musical relationships.
+
+ARCHITECTURE:
+Transform stems and counters into arches,
+structural supports, beams, and architectural voids.
+
+TECHNOLOGY:
+Use mechanical precision, circuitry, modular
+systems, communication patterns, or interface geometry.
+
+EMOTION:
+Use spatial tension, expansion, compression,
+contrast, distortion, or expressive continuity.
+
+HISTORY:
+Use carefully selected era-specific geometric
+or typographic influences.
+
+ABSTRACT CONCEPTS:
+Invent a meaningful visual metaphor and
+translate it into letter construction.
+
+OTHER SUBJECTS:
+Infer a unique transformation appropriate
+to the subject's actual meaning.
+
+LETTERFORM CONSTRUCTION:
+
+Start with a custom geometric uppercase wordmark.
+
+Transform selected characters through:
+
+- parallel stroke multiplication
+- interrupted or fragmented stems
+- negative-space symbols
+- custom ligatures
+- extended horizontal bars
+- geometric letter substitutions
+- contour-line repetition
+- directional stroke bending
+- optical illusion effects
+- embedded subject-specific pictograms
+- carefully controlled line thickness
+- mathematical relationships between shapes
+
+Preserve character recognition.
+
+At least two characters should exhibit
+meaningful custom transformations.
+
+Every transformation must serve the
+concept rather than exist as decoration.
+
+COMPOSITION:
+
+Present ONE unified wordmark centered within
+a generous white canvas.
+
+Use a horizontal composition for longer names.
+
+Use a compact stacked lockup when the text
+naturally benefits from multiple lines.
+
+Allow selected characters to extend beyond
+the standard letter height when necessary.
+
+Maintain carefully balanced optical spacing.
+
+Let negative space contribute as much
+as the black geometry.
+
+VISUAL STYLE:
+
+- pure black lettering
+- clean white background
+- high-contrast vector-like precision
+- crisp geometric contours
+- controlled thin parallel lines
+- variable stroke density
+- subject-driven symbolic elements
+- elegant modular structure
+- visually clever typographic surprises
+
+STRICT RULES:
+
+No unnecessary illustrations.
+No photographic objects.
+No gradients.
+No 3D extrusion.
+No decorative backgrounds.
+No mockups.
+No unrelated symbols.
+No default electrical motifs.
+
+Do not sacrifice readability for cleverness.
+
+OUTPUT:
+
+A visually ingenious minimalist typographic
+identity for $ SUBJECT where the wordmark itself
+becomes a symbolic machine, diagram, sculpture,
+or optical expression of the subject.
+
+Elegant from far away.
+Surprisingly intelligent up close.
+Immediately recognizable.
+Distinctly original.
 ```
 
 [← 回到 README](../README_zh-TW.md)

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="assets/banner.jpg" alt="Awesome Nano Banana 2.1 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](README_ko.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/ko/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 소개
 
-**Nano Banana 2.1 프롬프트: 결과 이미지와 함께 바로 복사할 수 있는 예시 193개. 제품 사진, 사진 편집, 다국어 메뉴, 포스터, 인물까지.**
+**Nano Banana 2.1 프롬프트: 결과 이미지와 함께 바로 복사할 수 있는 예시 206개. 제품 사진, 사진 편집, 다국어 메뉴, 포스터, 인물까지.**
 
 프롬프트마다 실제로 만들어진 이미지가 있습니다. 그대로 복사하거나 플레이그라운드로 보내 세부만 바꿔 보세요.
 
@@ -83,10 +83,10 @@ done
 ## 📑 목차
 
 - [⭐ 추천](#featured) (6)
-- [🛍️ 제품·이커머스](prompts/product-ecommerce_ko.md) (39) — 흰 배경 컷, 배경 교체, 컬러 미리보기, 가상 피팅, 시즌 연출. 제품 자체는 그대로 둡니다.
-- [✏️ 사진 편집](prompts/image-editing_ko.md) (35) — 업로드한 사진으로 보정, 복원, 스타일 변환, 배경화면을 만듭니다.
-- [🔤 글자·메뉴·포스터](prompts/posters-typography_ko.md) (26) — 칠판 메뉴, 신문, 간판, 포스터처럼 글자와 가격이 정확해야 하는 이미지.
-- [📷 인물·사진](prompts/portrait-photography_ko.md) (41) — 폰 스냅, 화보, 필름 감성 인물. 일부는 참고 사진 속 얼굴을 고정합니다.
+- [🛍️ 제품·이커머스](prompts/product-ecommerce_ko.md) (41) — 흰 배경 컷, 배경 교체, 컬러 미리보기, 가상 피팅, 시즌 연출. 제품 자체는 그대로 둡니다.
+- [✏️ 사진 편집](prompts/image-editing_ko.md) (38) — 업로드한 사진으로 보정, 복원, 스타일 변환, 배경화면을 만듭니다.
+- [🔤 글자·메뉴·포스터](prompts/posters-typography_ko.md) (31) — 칠판 메뉴, 신문, 간판, 포스터처럼 글자와 가격이 정확해야 하는 이미지.
+- [📷 인물·사진](prompts/portrait-photography_ko.md) (44) — 폰 스냅, 화보, 필름 감성 인물. 일부는 참고 사진 속 얼굴을 고정합니다.
 - [🎨 일러스트·아트](prompts/illustration-art_ko.md) (32) — 캐릭터 시트, 만화, 그림책 생물, 자수, 페이퍼 크래프트, 착시.
 - [🏙️ 장면·풍경](prompts/scenes-places_ko.md) (20) — 풍경, 거리, 실내, 그리고 개수·시계·손을 시험하는 장면.
 - [❓ 자주 묻는 질문](#faq)
@@ -96,7 +96,7 @@ done
 ## ⭐ 추천
 
 <a id="illustration-art-05"></a>
-### 146. 앵무조개 껍데기 속 인류의 역사
+### 159. 앵무조개 껍데기 속 인류의 역사
 
 작성자 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-05#illustration-art-05)** · [원본 게시물](https://x.com/AIWithRaza/status/2107539621169016910)
 
@@ -109,7 +109,7 @@ A breathtaking macro photograph of a chambered nautilus shell cut in half, resti
 ```
 
 <a id="scenes-places-06"></a>
-### 179. 위에서 보면 해골이 되는 튤립 공원
+### 192. 위에서 보면 해골이 되는 튤립 공원
 
 작성자 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-06#scenes-places-06)** · [원본 게시물](https://x.com/AIWithRaza/status/2107541381153493327)
 
@@ -122,7 +122,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="posters-typography-03"></a>
-### 77. 네 가지 문자로 쓴 카페 칠판 메뉴
+### 82. 네 가지 문자로 쓴 카페 칠판 메뉴
 
 작성자 [@Dheepanratnam](https://x.com/Dheepanratnam) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=posters-typography-03#posters-typography-03)** · [원본 게시물](https://x.com/Dheepanratnam/status/2107534300044316830)
 
@@ -152,7 +152,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="scenes-places-08"></a>
-### 181. 텅 빈 아케이드의 거대 종이접기 잉어
+### 194. 텅 빈 아케이드의 거대 종이접기 잉어
 
 작성자 [@Aki_LIG](https://x.com/Aki_LIG) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-08#scenes-places-08)** · [원본 게시물](https://x.com/Aki_LIG/status/2107971985640956014)
 
@@ -165,7 +165,7 @@ Photograph an extraordinary original art installation in an empty old Japanese s
 ```
 
 <a id="illustration-art-10"></a>
-### 151. 자수로 놓은 설산 야간열차
+### 164. 자수로 놓은 설산 야간열차
 
 작성자 [@Aki_LIG](https://x.com/Aki_LIG) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-10#illustration-art-10)** · [원본 게시물](https://x.com/Aki_LIG/status/2107842447577321841)
 
@@ -194,10 +194,10 @@ An exquisite original hand-embroidered textile artwork photographed in rich macr
 Keep the product unchanged. Place it standing in shallow, crystal-clear turquoise pool water, with dancing sunlight caustics across the product and gentle ripples around its base. Bright tropical sunlight, refreshing summer campaign look.
 ```
 
-- **[🛍️ 제품·이커머스 전체 39개 보기](prompts/product-ecommerce_ko.md)**
-- **[✏️ 사진 편집 전체 35개 보기](prompts/image-editing_ko.md)**
-- **[🔤 글자·메뉴·포스터 전체 26개 보기](prompts/posters-typography_ko.md)**
-- **[📷 인물·사진 전체 41개 보기](prompts/portrait-photography_ko.md)**
+- **[🛍️ 제품·이커머스 전체 41개 보기](prompts/product-ecommerce_ko.md)**
+- **[✏️ 사진 편집 전체 38개 보기](prompts/image-editing_ko.md)**
+- **[🔤 글자·메뉴·포스터 전체 31개 보기](prompts/posters-typography_ko.md)**
+- **[📷 인물·사진 전체 44개 보기](prompts/portrait-photography_ko.md)**
 - **[🎨 일러스트·아트 전체 32개 보기](prompts/illustration-art_ko.md)**
 - **[🏙️ 장면·풍경 전체 20개 보기](prompts/scenes-places_ko.md)**
 

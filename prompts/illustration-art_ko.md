@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README_ko.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/ko/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -54,7 +54,7 @@
 - [하트 책 배열 3D 굿즈 프린트 일러스트](#illustration-art-34)
 
 <a id="illustration-art-01"></a>
-### 142. 얼굴 하나만 둔 헤드리스 턴어라운드
+### 155. 얼굴 하나만 둔 헤드리스 턴어라운드
 
 작성자 [@jackson99ai](https://x.com/jackson99ai) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-01#illustration-art-01)** · [원본 게시물](https://x.com/jackson99ai/status/2107635724480610563)
 
@@ -67,7 +67,7 @@ Wide 16:9 character model sheet in HEADLESS TURNAROUND layout. Left third: ONE l
 ```
 
 <a id="illustration-art-02"></a>
-### 143. 달빛 호숫가의 복슬복슬 모스맨
+### 156. 달빛 호숫가의 복슬복슬 모스맨
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-02#illustration-art-02)** · [원본 게시물](https://x.com/heathergreen/status/2107591740647416041)
 
@@ -80,7 +80,7 @@ An adorably cute Mothman cryptid creature with soft, fluffy details and oversize
 ```
 
 <a id="illustration-art-03"></a>
-### 144. 꼬마전구에 감긴 크리스마스 공룡
+### 157. 꼬마전구에 감긴 크리스마스 공룡
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-03#illustration-art-03)** · [원본 게시물](https://x.com/heathergreen/status/2107577675304853789)
 
@@ -93,7 +93,7 @@ A cute green dinosaur wearing a Santa hat is sitting and tangled in colorful Chr
 ```
 
 <a id="illustration-art-04"></a>
-### 145. 미로로 열리는 철학자 지폐
+### 158. 미로로 열리는 철학자 지폐
 
 작성자 [@ibexdream](https://x.com/ibexdream) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-04#illustration-art-04)** · [원본 게시물](https://x.com/ibexdream/status/2107520949557875182)
 
@@ -108,7 +108,7 @@ Copperplate engraving, muted ivory stock, deep navy and fluorescent coral inks, 
 ```
 
 <a id="illustration-art-05"></a>
-### 146. 앵무조개 껍데기 속 인류의 역사
+### 159. 앵무조개 껍데기 속 인류의 역사
 
 작성자 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-05#illustration-art-05)** · [원본 게시물](https://x.com/AIWithRaza/status/2107539621169016910)
 
@@ -121,7 +121,7 @@ A breathtaking macro photograph of a chambered nautilus shell cut in half, resti
 ```
 
 <a id="illustration-art-06"></a>
-### 147. 같은 네 캐릭터의 4컷 만화
+### 160. 같은 네 캐릭터의 4컷 만화
 
 작성자 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-06#illustration-art-06)** · [원본 게시물](https://x.com/AIWithRaza/status/2107534561685221433)
 
@@ -134,7 +134,7 @@ A 4-panel comic strip in a clean modern style. The same four characters appear i
 ```
 
 <a id="illustration-art-07"></a>
-### 148. 물감 튜브에서 솟는 네 점의 부조화
+### 161. 물감 튜브에서 솟는 네 점의 부조화
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-07#illustration-art-07)** · [원본 게시물](https://x.com/Gdgtify/status/2108132040474280332)
 
@@ -151,7 +151,7 @@ Output: 2x2 grid, each grid with a different painting
 ```
 
 <a id="illustration-art-08"></a>
-### 149. 2×2 그리드 라인 필드 착시
+### 162. 2×2 그리드 라인 필드 착시
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-08#illustration-art-08)** · [원본 게시물](https://x.com/Gdgtify/status/2108231697171169618)
 
@@ -214,7 +214,7 @@ maximize(
 ```
 
 <a id="illustration-art-09"></a>
-### 150. 달빛 숲의 빛나는 버섯
+### 163. 달빛 숲의 빛나는 버섯
 
 작성자 [@Shinebynous](https://x.com/Shinebynous) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-09#illustration-art-09)** · [원본 게시물](https://x.com/Shinebynous/status/2108096230211412085)
 
@@ -227,7 +227,7 @@ Mysterious mushroom-shaped creatures, glowing pink spores, a fantasy forest sett
 ```
 
 <a id="illustration-art-10"></a>
-### 151. 자수로 놓은 설산 야간열차
+### 164. 자수로 놓은 설산 야간열차
 
 작성자 [@Aki_LIG](https://x.com/Aki_LIG) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-10#illustration-art-10)** · [원본 게시물](https://x.com/Aki_LIG/status/2107842447577321841)
 
@@ -240,7 +240,7 @@ An exquisite original hand-embroidered textile artwork photographed in rich macr
 ```
 
 <a id="illustration-art-11"></a>
-### 152. 은하 호수 위 소녀와 오로라 연꽃
+### 165. 은하 호수 위 소녀와 오로라 연꽃
 
 작성자 [@ryoiwa24](https://x.com/ryoiwa24) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-11#illustration-art-11)** · [원본 게시물](https://x.com/ryoiwa24/status/2107776204766134593)
 
@@ -255,7 +255,7 @@ An exquisite original hand-embroidered textile artwork photographed in rich macr
 ```
 
 <a id="illustration-art-12"></a>
-### 153. HUD가 있는 요새 건설 게임 화면
+### 166. HUD가 있는 요새 건설 게임 화면
 
 작성자 [@LeeLeepenkman](https://x.com/LeeLeepenkman) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-12#illustration-art-12)** · [원본 게시물](https://x.com/LeeLeepenkman/status/2107707838365872365)
 
@@ -268,7 +268,7 @@ game where you design fortresses nice cool aesthetic peaceful nice castle nice g
 ```
 
 <a id="illustration-art-13"></a>
-### 154. 빅풋 손바닥 위 노란 새
+### 167. 빅풋 손바닥 위 노란 새
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-13#illustration-art-13)** · [원본 게시물](https://x.com/heathergreen/status/2107954121550750088)
 
@@ -281,7 +281,7 @@ An adorably cute, gentle Bigfoot peeks playfully from behind a moss-covered tree
 ```
 
 <a id="illustration-art-14"></a>
-### 155. 칠보와 금세공의 맥시멀 혼천의
+### 168. 칠보와 금세공의 맥시멀 혼천의
 
 작성자 [@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-14#illustration-art-14)** · [원본 게시물](https://x.com/ProofOfVibe_HQ/status/2107808924871389588)
 
@@ -297,7 +297,7 @@ Maximalist imperial mechanical armillary sphere sculpture, 9:16 vertical poster.
 ```
 
 <a id="illustration-art-15"></a>
-### 156. 초록 후디의 기하학 패션 일러스트
+### 169. 초록 후디의 기하학 패션 일러스트
 
 작성자 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-15#illustration-art-15)** · [원본 게시물](https://x.com/ChillaiKalan__/status/2109123213351632977)
 
@@ -312,7 +312,7 @@ Use a warm ivory background with plenty of negative space, soft ground shadows, 
 ```
 
 <a id="illustration-art-16"></a>
-### 157. 첨부 캐릭터 테마의 손바닥 위 가을 미니어처 돌하우스
+### 170. 첨부 캐릭터 테마의 손바닥 위 가을 미니어처 돌하우스
 
 작성자 [@OoChihiroOO](https://x.com/OoChihiroOO) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-16#illustration-art-16)** · [원본 게시물](https://x.com/OoChihiroOO/status/2113056534397956149)
 
@@ -335,7 +335,7 @@ Use a warm ivory background with plenty of negative space, soft ground shadows, 
 ```
 
 <a id="illustration-art-17"></a>
-### 158. 가을 음료를 담은 머그컵 마커 일러스트
+### 171. 가을 음료를 담은 머그컵 마커 일러스트
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-17#illustration-art-17)** · [원본 게시물](https://x.com/heathergreen/status/2114886547958804844)
 
@@ -352,7 +352,7 @@ Drawn entirely with alcohol art markers on lightly textured paper, featuring bol
 ```
 
 <a id="illustration-art-18"></a>
-### 159. 매트 3D 플랫레이: 미니 호박과 가을 단풍
+### 172. 매트 3D 플랫레이: 미니 호박과 가을 단풍
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-18#illustration-art-18)** · [원본 게시물](https://x.com/heathergreen/status/2115247182060380565)
 
@@ -371,7 +371,7 @@ Straight-down overhead camera angle, evenly distributed composition, soft cinema
 ```
 
 <a id="illustration-art-19"></a>
-### 160. 컬러 블록 패턴의 3D 페이퍼컷 패션 일러스트
+### 173. 컬러 블록 패턴의 3D 페이퍼컷 패션 일러스트
 
 작성자 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-19#illustration-art-19)** · [원본 게시물](https://x.com/ChillaiKalan__/status/2109534297367724221)
 
@@ -384,7 +384,7 @@ Create a high-end editorial fashion illustration of a stylish woman wearing a bo
 ```
 
 <a id="illustration-art-20"></a>
-### 161. 선글라스와 백을 매치한 입체 페이퍼컷 패션 인물
+### 174. 선글라스와 백을 매치한 입체 페이퍼컷 패션 인물
 
 작성자 [@Tech_Apex0](https://x.com/Tech_Apex0) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-20#illustration-art-20)** · [원본 게시물](https://x.com/Tech_Apex0/status/2109687049666347113)
 
@@ -397,7 +397,7 @@ Create a high-end editorial fashion illustration of a stylish woman wearing a bo
 ```
 
 <a id="illustration-art-21"></a>
-### 162. 큰 머리 비율과 짝꿍 동물의 혼합 매체 동화책 일러스트
+### 175. 큰 머리 비율과 짝꿍 동물의 혼합 매체 동화책 일러스트
 
 작성자 [@MissDelulu9](https://x.com/MissDelulu9) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-21#illustration-art-21)** · [원본 게시물](https://x.com/MissDelulu9/status/2112461761266032799)
 
@@ -410,7 +410,7 @@ Extreme close-up mixed-media storybook illustration of [HUMAN] with [ANIMAL] bes
 ```
 
 <a id="illustration-art-22"></a>
-### 163. 카메라를 가리키는 두 친구의 기하학 패션 일러스트
+### 176. 카메라를 가리키는 두 친구의 기하학 패션 일러스트
 
 작성자 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-22#illustration-art-22)** · [원본 게시물](https://x.com/saniaspeaks_/status/2110940513209549117)
 
@@ -437,7 +437,7 @@ No coffee cup, no drink, no object in the left girl's free hand, no extra people
 ```
 
 <a id="illustration-art-23"></a>
-### 164. 망토를 두른 동화풍 동물 캐릭터 삼총사
+### 177. 망토를 두른 동화풍 동물 캐릭터 삼총사
 
 작성자 [@iamrealsnow](https://x.com/iamrealsnow) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-23#illustration-art-23)** · [원본 게시물](https://x.com/iamrealsnow/status/2113141068929826897)
 
@@ -457,7 +457,7 @@ A cute cream-colored rabbit character with tall ears, wearing a simple plum cape
 ```
 
 <a id="illustration-art-25"></a>
-### 165. 하늘을 헤엄치는 거대 바다거북과 영화 스튜디오 섬
+### 178. 하늘을 헤엄치는 거대 바다거북과 영화 스튜디오 섬
 
 작성자 [@wilzap](https://x.com/wilzap) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-25#illustration-art-25)** · [원본 게시물](https://x.com/wilzap/status/2112169111291908222)
 
@@ -470,7 +470,7 @@ A stylized 3D cartoon fantasy scene of a giant ancient sea turtle swimming throu
 ```
 
 <a id="illustration-art-26"></a>
-### 166. 백금발 소녀의 회화풍 애니메이션 캐릭터 시트
+### 179. 백금발 소녀의 회화풍 애니메이션 캐릭터 시트
 
 작성자 [@0xjaimes_](https://x.com/0xjaimes_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-26#illustration-art-26)** · [원본 게시물](https://x.com/0xjaimes_/status/2109529856731935196)
 
@@ -523,7 +523,7 @@ STRICT CONSISTENCY RULES
 ```
 
 <a id="illustration-art-28"></a>
-### 167. 머리 위에 낙엽을 얹은 연필·수채화 올빼미
+### 180. 머리 위에 낙엽을 얹은 연필·수채화 올빼미
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-28#illustration-art-28)** · [원본 게시물](https://x.com/heathergreen/status/2115609565324845383)
 
@@ -536,7 +536,7 @@ A charming hand-drawn owl perched on a delicate branch, gazing upward as a singl
 ```
 
 <a id="illustration-art-29"></a>
-### 168. 여섯 마리 패턴 고양이를 쌓아 올린 포크아트 과슈
+### 181. 여섯 마리 패턴 고양이를 쌓아 올린 포크아트 과슈
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-29#illustration-art-29)** · [원본 게시물](https://x.com/heathergreen/status/2121392669242863664)
 
@@ -549,7 +549,7 @@ A whimsical, folk-art style illustration featuring a vertical stack of six styli
 ```
 
 <a id="illustration-art-30"></a>
-### 169. 쿠키를 훔쳐 먹는 50년대 빈티지 만화풍 엘프 너구리
+### 182. 쿠키를 훔쳐 먹는 50년대 빈티지 만화풍 엘프 너구리
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-30#illustration-art-30)** · [원본 게시물](https://x.com/heathergreen/status/2113556045121384836)
 
@@ -564,7 +564,7 @@ PROMPT: Illustrate a hilariously untrustworthy raccoon dressed as a Christmas el
 ```
 
 <a id="illustration-art-31"></a>
-### 170. 치비 컬렉터블 문화 마스코트 캐릭터
+### 183. 치비 컬렉터블 문화 마스코트 캐릭터
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-31#illustration-art-31)** · [원본 게시물](https://x.com/Gdgtify/status/2115861723639132498)
 
@@ -579,7 +579,7 @@ Cute chibi cultural character — oversized head, simplified features, toy-like 
 ```
 
 <a id="illustration-art-32"></a>
-### 171. 유선형 중첩 페이퍼 퀼링 금박 조각
+### 184. 유선형 중첩 페이퍼 퀼링 금박 조각
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-32#illustration-art-32)** · [원본 게시물](https://x.com/Gdgtify/status/2115058179193381063)
 
@@ -604,7 +604,7 @@ Cute chibi cultural character — oversized head, simplified features, toy-like 
 ```
 
 <a id="illustration-art-33"></a>
-### 172. 반짝이는 3D 겨울 숲 산타 동화 일러스트
+### 185. 반짝이는 3D 겨울 숲 산타 동화 일러스트
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-33#illustration-art-33)** · [원본 게시물](https://x.com/heathergreen/status/2129576594909925655)
 
@@ -619,7 +619,7 @@ glittery 3D winter wonderland illustration, Santa standing among snow-laden ever
 ```
 
 <a id="illustration-art-34"></a>
-### 173. 하트 책 배열 3D 굿즈 프린트 일러스트
+### 186. 하트 책 배열 3D 굿즈 프린트 일러스트
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=illustration-art-34#illustration-art-34)** · [원본 게시물](https://x.com/heathergreen/status/2128423034847404392)
 

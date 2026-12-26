@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-nano-banana-2.1-prompts"><img src="../assets/banner.jpg" alt="Awesome Nano Banana 2.1 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-193_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-206_cases-111111)](../README_ko.md#menu)
 [![Try Nano Banana 2.1 on APIKO](https://img.shields.io/badge/Try_Nano_Banana_2.1-on_APIKO-4F46E5)](https://apiko.app/ko/models/nano-banana-2.1?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=model_try)
 [![Nano Banana 2.1 API docs](https://img.shields.io/badge/Nano_Banana_2.1-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/nano-banana-2.1/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=docs)
 
@@ -42,7 +42,7 @@
 - [전시 케이스 속 스트라디바리우스 바이올린 현장 보도 사진](#scenes-places-20)
 
 <a id="scenes-places-01"></a>
-### 174. 거울 같은 소금사막 위 빨간 우산
+### 187. 거울 같은 소금사막 위 빨간 우산
 
 작성자 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-01#scenes-places-01)** · [원본 게시물](https://x.com/EmilioSchwaiger/status/2107669756845191508)
 
@@ -55,7 +55,7 @@ A minimal photograph of a single red umbrella on an endless pale salt flat under
 ```
 
 <a id="scenes-places-02"></a>
-### 175. 남빛 황혼 아래 능선의 실루엣
+### 188. 남빛 황혼 아래 능선의 실루엣
 
 작성자 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-02#scenes-places-02)** · [원본 게시물](https://x.com/EmilioSchwaiger/status/2107609368434754002)
 
@@ -68,7 +68,7 @@ A vast gradient sky from deep indigo to soft apricot at dusk, a tiny lone figure
 ```
 
 <a id="scenes-places-03"></a>
-### 176. 우주에서 본 인도 위 지평선
+### 189. 우주에서 본 인도 위 지평선
 
 작성자 [@vedthinks](https://x.com/vedthinks) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-03#scenes-places-03)** · [원본 게시물](https://x.com/vedthinks/status/2107556452651118988)
 
@@ -81,7 +81,7 @@ Create the high quality 4k res picture of a earth horizon short from the space a
 ```
 
 <a id="scenes-places-04"></a>
-### 177. 보스포루스 밤의 쾨프테 트레일러
+### 190. 보스포루스 밤의 쾨프테 트레일러
 
 작성자 [@ozansihay](https://x.com/ozansihay) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-04#scenes-places-04)** · [원본 게시물](https://x.com/ozansihay/status/2107544398531637407)
 
@@ -94,7 +94,7 @@ Ultra-realistic night street photograph on the Istanbul Bosphorus waterfront. A 
 ```
 
 <a id="scenes-places-05"></a>
-### 178. 바랜 벽화 아래 꽃을 놓는 소년
+### 191. 바랜 벽화 아래 꽃을 놓는 소년
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-05#scenes-places-05)** · [원본 게시물](https://x.com/bmx_ai13/status/2107528919838867531)
 
@@ -107,7 +107,7 @@ At sunrise in an old Indian neighborhood, a young barefoot boy sits on a low sto
 ```
 
 <a id="scenes-places-06"></a>
-### 179. 위에서 보면 해골이 되는 튤립 공원
+### 192. 위에서 보면 해골이 되는 튤립 공원
 
 작성자 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-06#scenes-places-06)** · [원본 게시물](https://x.com/AIWithRaza/status/2107541381153493327)
 
@@ -120,7 +120,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="scenes-places-07"></a>
-### 180. 카페 테스트: 왼손 글씨와 가득 찬 잔
+### 193. 카페 테스트: 왼손 글씨와 가득 찬 잔
 
 작성자 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-07#scenes-places-07)** · [원본 게시물](https://x.com/AIWithRaza/status/2107533432154964187)
 
@@ -133,7 +133,7 @@ A photorealistic photo of a cozy café interior in soft afternoon window light, 
 ```
 
 <a id="scenes-places-08"></a>
-### 181. 텅 빈 아케이드의 거대 종이접기 잉어
+### 194. 텅 빈 아케이드의 거대 종이접기 잉어
 
 작성자 [@Aki_LIG](https://x.com/Aki_LIG) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-08#scenes-places-08)** · [원본 게시물](https://x.com/Aki_LIG/status/2107971985640956014)
 
@@ -146,7 +146,7 @@ Photograph an extraordinary original art installation in an empty old Japanese s
 ```
 
 <a id="scenes-places-09"></a>
-### 182. 안개 호수의 작은 배와 캡션
+### 195. 안개 호수의 작은 배와 캡션
 
 작성자 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-09#scenes-places-09)** · [원본 게시물](https://x.com/EmilioSchwaiger/status/2107790561126010965)
 
@@ -159,7 +159,7 @@ A tiny wooden rowing boat on a perfectly still misty lake at blue hour, muted gr
 ```
 
 <a id="scenes-places-10"></a>
-### 183. 백플립하는 켄타우로스 셋
+### 196. 백플립하는 켄타우로스 셋
 
 작성자 [@HarshithLucky3](https://x.com/HarshithLucky3) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-10#scenes-places-10)** · [원본 게시물](https://x.com/HarshithLucky3/status/2107215302320947424)
 
@@ -172,7 +172,7 @@ A tiny wooden rowing boat on a perfectly still misty lake at blue hour, muted gr
 ```
 
 <a id="scenes-places-11"></a>
-### 184. 체스 말 그림자로 그린 도시 스카이라인
+### 197. 체스 말 그림자로 그린 도시 스카이라인
 
 작성자 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-11#scenes-places-11)** · [원본 게시물](https://x.com/EmilioSchwaiger/status/2107699973869494754)
 
@@ -185,7 +185,7 @@ A top-down photo of a chessboard mid-game, the long shadows of the pieces cast b
 ```
 
 <a id="scenes-places-12"></a>
-### 185. 정확히 4시 37분인 카페 시계
+### 198. 정확히 4시 37분인 카페 시계
 
 작성자 [@EmilioSchwaiger](https://x.com/EmilioSchwaiger) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-12#scenes-places-12)** · [원본 게시물](https://x.com/EmilioSchwaiger/status/2107916406498984411)
 
@@ -198,7 +198,7 @@ A sunlit Viennese café wall with a brass station clock reading exactly 4:37, a 
 ```
 
 <a id="scenes-places-13"></a>
-### 186. 평원 적운 아래 말 탄 카우보이
+### 199. 평원 적운 아래 말 탄 카우보이
 
 작성자 [@im_shahid7](https://x.com/im_shahid7) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-13#scenes-places-13)** · [원본 게시물](https://x.com/im_shahid7/status/2109289268107776324)
 
@@ -211,7 +211,7 @@ Vertical landscape photography, vast grassland horizon, a cowboy with black wide
 ```
 
 <a id="scenes-places-14"></a>
-### 187. 2000년대 초반 PC방 웹캠으로 찍은 커플 스냅
+### 200. 2000년대 초반 PC방 웹캠으로 찍은 커플 스냅
 
 작성자 [@favprompt](https://x.com/favprompt) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-14#scenes-places-14)** · [원본 게시물](https://x.com/favprompt/status/2112947693710360593)
 
@@ -234,7 +234,7 @@ Format: "4:3 landscape"
 ```
 
 <a id="scenes-places-15"></a>
-### 188. 노을 진 코모 호수 테라스에서 커피를 마시는 턱시도 인물
+### 201. 노을 진 코모 호수 테라스에서 커피를 마시는 턱시도 인물
 
 작성자 [@pictsbyai](https://x.com/pictsbyai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-15#scenes-places-15)** · [원본 게시물](https://x.com/pictsbyai/status/2114995012962234778)
 
@@ -249,7 +249,7 @@ A young handsome man with light stubble along his jawline stands in profile on t
 ```
 
 <a id="scenes-places-16"></a>
-### 189. 호텔 스위트룸에서 거친 모션 블러로 회전하는 스릴러 스틸
+### 202. 호텔 스위트룸에서 거친 모션 블러로 회전하는 스릴러 스틸
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-16#scenes-places-16)** · [원본 게시물](https://x.com/bmx_ai13/status/2108420943857029552)
 
@@ -262,7 +262,7 @@ Cinematic film still, a Korean woman in a luxury hotel suite, head tilted back, 
 ```
 
 <a id="scenes-places-17"></a>
-### 190. 여섯 개 언어 간판이 선명한 비 오는 밤 야시장
+### 203. 여섯 개 언어 간판이 선명한 비 오는 밤 야시장
 
 작성자 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-17#scenes-places-17)** · [원본 게시물](https://x.com/AIWithRaza/status/2107532293732790541)
 
@@ -275,7 +275,7 @@ A photorealistic night photo of a crowded street market in the rain, neon and la
 ```
 
 <a id="scenes-places-18"></a>
-### 191. 반으로 자른 앵무조개 방마다 담긴 인류사 여덟 시대
+### 204. 반으로 자른 앵무조개 방마다 담긴 인류사 여덟 시대
 
 작성자 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-18#scenes-places-18)** · [원본 게시물](https://x.com/AIWithRaza/status/2107539688760222070)
 
@@ -288,7 +288,7 @@ A breathtaking macro photograph of a chambered nautilus shell cut in half, resti
 ```
 
 <a id="scenes-places-19"></a>
-### 192. 하늘에서 내려다보면 해골 모양이 되는 튤립 축제 공원
+### 205. 하늘에서 내려다보면 해골 모양이 되는 튤립 축제 공원
 
 작성자 [@AIWithRaza](https://x.com/AIWithRaza) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-19#scenes-places-19)** · [원본 게시물](https://x.com/AIWithRaza/status/2107541646686740941)
 
@@ -301,7 +301,7 @@ A breathtaking aerial drone photo, looking straight down, of a giant flower fest
 ```
 
 <a id="scenes-places-20"></a>
-### 193. 전시 케이스 속 스트라디바리우스 바이올린 현장 보도 사진
+### 206. 전시 케이스 속 스트라디바리우스 바이올린 현장 보도 사진
 
 작성자 [@PElfines71321](https://x.com/PElfines71321) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/nano-banana-2-1-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-nano-banana-2.1-prompts&utm_content=scenes-places-20#scenes-places-20)** · [원본 게시물](https://x.com/PElfines71321/status/2107522248508850395)
 
